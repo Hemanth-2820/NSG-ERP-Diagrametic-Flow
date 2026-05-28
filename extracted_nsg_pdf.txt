@@ -1,0 +1,293 @@
+=== PDF FILE: nsg_pdf.pdf ===
+=== TOTAL PAGES: 10 ===
+
+--- PAGE 1 ---
+ 
+📄 NSG SOLUTIONS – FULL PROJECT 
+DOCUMENT (FINAL) 
+ 
+1. 📄 Project Overview 
+Project Name 
+NSG Solutions – Corporate Website & Digital Platform 
+Project Type 
+Corporate Website + Client System + Job Portal + Solutions Showcase 
+Objective 
+To build a professional, scalable, and high-performance website that: 
+ Showcases NSG Solutions services and projects  
+ Generates business leads  
+ Provides client review system  
+ Includes job portal for hiring  
+ Integrates NSG Publishers (separate platform)  
+ 
+2. 📄 Company Overview 
+NSG Solutions is a fast-growing technology and creative services company delivering high-quality, 
+innovative, and cost-effective solutions. Led by its Founder & CEO, the company focuses on 
+helping businesses grow through IT services, digital solutions, and creative services. 
+With 50+clients and 200+ completed projects, NSG Solutions has built a reputation for reliability, 
+quality, and customer satisfaction. 
+ 
+3. 📄 Mission & Vision 
+Mission 
+To deliver innovative, high-quality, and affordable digital solutions. 
+
+--- PAGE 2 ---
+Vision 
+To become a trusted global technology partner. 
+ 
+4. 📄 Core Values 
+ Innovation  
+ Quality  
+ Integrity  
+ Customer Focus  
+ Collaboration  
+ 
+5. 📄 User Roles 
+Admin 
+ Manage services, jobs, reviews, blogs  
+ Approve client reviews  
+ View applicants  
+Client 
+ Login  
+ Submit reviews  
+ Rate services  
+Candidate 
+ Register  
+ Create profile  
+ Apply for jobs  
+Public User 
+ View website content  
+ 
+6. 📄 Website Navigation
+Home | About | Services ▼ | Solutions | Portfolio | Blog | Contact | Careers
+ 
+
+--- PAGE 3 ---
+7. 📄 Services Structure 
+1. IT Services 
+ Software Development  
+ Cloud Services  
+ AI & Data Analytics  
+ IT Consulting  
+ E-commerce Solutions  
+2. Video Production 
+ Corporate Films  
+ Ad Films  
+ Short Films  
+ Product Films  
+ Promotional Videos  
+ Training Videos  
+ Awareness Videos  
+3. Digital Media Marketing 
+ Brand Building  
+ Increasing Brand Value  
+ Social Media Marketing  
+ Performance Marketing  
+4. Publishing (External) 
+ NSG Research & Community  
+ Redirect to: nsgpublishers.com  
+ 
+8. 📄 Solutions 
+ AI Farming Assistant Chatbot  
+ MBA Portal  
+ EduQuiz  
+ Smart Classroom  
+ Preventive Healthcare  
+ EAMCET Platform  
+ Realtors Media  
+ Video Surveillance  
+
+--- PAGE 4 ---
+Each solution includes: 
+ Description  
+ Features  
+ Use cases  
+ 
+9. 📄 Portfolio 
+ 30+ Projects  
+ Display as cards  
+ Include project description & tech  
+ 
+10. ⭐ Client Review System 
+Features: 
+ Client login  
+ Submit rating (1–5)  
+ Write review  
+ Admin approval  
+Flow:
+Client → Login → Submit Review → Admin Approves → Display
+ 
+11. 📄 Job Portal (Careers) 
+Features: 
+ Job listings  
+ Apply button  
+ Candidate registration  
+ Profile creation  
+ Resume upload  
+Flow:
+Apply → Register → Complete Profile → Apply Job
+ 
+
+--- PAGE 5 ---
+12. 📄 Blog System 
+ Admin can post blogs  
+ Categories (AI, Tech, Marketing)  
+ SEO optimized  
+ 
+13. 📄 Contact 
+ Email: connect@nsgsolutions.in  
+ Phone: 9676003000, 7349525471, 8688009269  
+ Social: Facebook, Instagram, WhatsApp, LinkedIn, YouTube  
+ 
+14. 📄 System Architecture 
+Tech Stack 
+Frontend:  
+Backend:  
+Database:  
+Flow
+User → Frontend → Backend → Database
+ 
+15. 📄 Database Design 
+Users (Clients/Admin) 
+ id  
+ name  
+ email  
+ password  
+Reviews 
+ id  
+ client_id  
+ rating  
+ review  
+ status  
+
+--- PAGE 6 ---
+Jobs 
+ id  
+ title  
+ description  
+ skills  
+Candidates 
+ id  
+ name  
+ email  
+Applications 
+ id  
+ job_id  
+ candidate_id  
+ 
+16. 📄 API Design 
+ POST /auth/login  
+ POST /auth/register  
+ GET /services  
+ POST /reviews  
+ GET /reviews  
+ GET /jobs  
+ POST /applications  
+ 
+17. 📄 UI/UX Guidelines 
+ Clean modern UI  
+ Mobile responsive  
+ Fast loading  
+ Multi-level dropdown  
+ Sticky header  
+ 
+
+--- PAGE 7 ---
+18. 📄 Development Plan 
+Week 1 
+ UI Design  
+ Project setup  
+ Frontend pages  
+Week 2 
+ Backend APIs  
+ Testing + Deployment  
+ 
+19. 📄 Security 
+ JWT authentication  
+ Password hashing  
+ Input validation  
+ 
+20. 📄 Risks 
+Risk Solution 
+Delay Agile sprints 
+Bugs Testing 
+Performance Optimization 
+ 
+21. 📄 Future Enhancements 
+ Admin dashboard  
+ AI chatbot  
+ Analytics dashboard  
+ Multi-language  
+ 
+
+--- PAGE 8 ---
+22. 📄📄 Team Roles 
+Project Manager 
+ Planning  
+ Coordination  
+ Delivery  
+UI/UX Designer 
+ Design layouts  
+Frontend Developer 
+ UI implementation  
+Backend Developer 
+ APIs & DB  
+QA Tester 
+ Testing 
+ 
+ 
+NSG Solutions – Image Requirements 
+Document 
+1. Home Page 
+Hero Banner (1920x1080) – Technology/Innovation theme 
+Stats Icons – Clients, Projects, Experience 
+Client Testimonials – Client photos or company logos (add dummy content for now, I will collect 
+the testimonials from clients) 
+2. About Page 
+Team photo 
+Founder and CEO image 
+Office/work environment images 
+(Add only content for now, photos can be added later) 
+
+--- PAGE 9 ---
+3. Services 
+IT Services – Coding, AI, Cloud images 
+Video Production – Camera, shooting, editing visuals 
+Digital Marketing – Social media, analytics, branding images 
+4. Solutions 
+AI Farming 
+EduQuiz 
+Smart Classroom 
+Healthcare 
+Surveillance 
+(1 image per solution) 
+5. Portfolio 
+Project screenshots 
+UI/UX mockups 
+Application dashboards 
+6. Blog 
+Featured image for each blog (technology-related visuals) 
+7. Careers 
+Office environment 
+Team collaboration 
+Hiring visuals 
+8. Contact 
+Contact illustration 
+Office/building image 
+Map/location visual 
+Design Guidelines 
+Use HD images 
+Maintain consistent style 
+Prefer blue/tech theme 
+Avoid low-quality images 
+Final Checklist 
+Hero Banner – 1 
+About Images – 3-4 
+Services Images – 10-15 
+Solutions Images – 6-8 
+
+--- PAGE 10 ---
+Portfolio Images – 10+ 
+Blog Images – 5-10 
+Career Images – 3-4 
+Contact Images – 2-3 
+

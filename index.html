@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NSG ERP — Complete Flow Diagram</title>
+  <meta name="description" content="NSG ERP complete diagrammatic flow covering System, CEO, HR, Team Lead, Employee, Attendance, Leave, Payroll, Timesheet, Projects, Communication, Reports and Department flows."/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- TOP NAV -->
+<nav id="topNav">
+  <div class="nav-logo">NSG <span>ERP</span></div>
+  <div class="nav-divider"></div>
+  <button class="nav-btn active" data-page="brief">📋 ERP Flow Summary</button>
+  <button class="nav-btn" data-page="overview">🗺️ Overview</button>
+  <button class="nav-btn" data-page="sidebars">🧭 Role Sidebars</button>
+  <button class="nav-btn" data-page="sec1">🔐 System</button>
+  <button class="nav-btn" data-page="sec2">👑 CEO</button>
+  <button class="nav-btn" data-page="sec3">🧑‍💼 HR</button>
+  <button class="nav-btn" data-page="sec4">👨‍💻 Team Lead</button>
+  <button class="nav-btn" data-page="sec5">👷 Employee</button>
+  <button class="nav-btn" data-page="sec6">🕐 Attendance</button>
+  <button class="nav-btn" data-page="sec7">🏖️ Leave</button>
+  <button class="nav-btn" data-page="sec8">💰 Payroll</button>
+  <button class="nav-btn" data-page="sec9">📋 Timesheet &amp; Projects</button>
+  <button class="nav-btn" data-page="sec10">🏢 Departments</button>
+  <button class="nav-btn" data-page="sec11">📦 Additional Modules</button>
+  <button class="nav-btn" data-page="sec12">💡 Best Practices</button>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div id="main">
+
+<!-- ══════════════════════════════════════════════════
+     PAGE: MANAGER BRIEF
+══════════════════════════════════════════════════ -->
+<div class="flow-page active" id="brief">
+
+  <div class="overview-banner" style="background:linear-gradient(135deg,#1e1b4b 0%,#312e81 50%,#1e1b4b 100%)">
+    <h1>NSG ERP — Flow Summary</h1>
+    <p style="max-width:640px;margin:0 auto">Complete ERP system overview. Every role, every module, every flow — how the entire system works from start to finish.</p>
+    <div class="overview-stats">
+      <div class="ostat"><div class="num">5</div><div class="lbl">Roles</div></div>
+      <div class="ostat"><div class="num">12</div><div class="lbl">Modules</div></div>
+      <div class="ostat"><div class="num">30+</div><div class="lbl">Flows</div></div>
+      <div class="ostat"><div class="num">6</div><div class="lbl">To Build</div></div>
+    </div>
+  </div>
+
+  <!-- MASTER FLOW -->
+  <div class="flow-sub-title" style="margin-top:28px">🔁 End-to-End ERP Lifecycle — How the System Works</div>
+  <div class="pipeline">
+    <div class="pipeline-title">From Day 1 Setup → Daily Operations → Month End → Employee Exit</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">👑 CEO<br>Setup</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">🧑‍💼 HR Adds<br>Employees</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#a78bfa">🔐 Login &amp;<br>2FA</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">🕐 Daily<br>Attendance</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#38bdf8">📋 Log<br>Timesheet</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#4ade80">🏖️ Leave<br>Requests</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">💰 Payroll<br>Run</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Month<br>Closed</div></div>
+    </div>
+  </div>
+
+  <!-- ROLE CARDS -->
+  <div class="flow-sub-title">👥 Who Does What — All 5 Roles at a Glance</div>
+  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+
+    <div class="info-card" style="--card-color:#fbbf24;border-top:4px solid #fbbf24">
+      <h3>👑 CEO / Admin</h3>
+      <ul>
+        <li>Configure company, departments, designations</li>
+        <li>Set salary structures &amp; leave policy</li>
+        <li>Approve payroll, budgets, resignations</li>
+        <li>View executive dashboard &amp; reports</li>
+        <li>Override any escalated decision</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#f87171;border-top:4px solid #f87171">
+      <h3>🧑‍💼 HR</h3>
+      <ul>
+        <li>Add employees, assign roles, onboard</li>
+        <li>Manage leave policies &amp; holiday calendar</li>
+        <li>Run monthly payroll (maker-checker)</li>
+        <li>Handle transfers, appraisals, exits</li>
+        <li>Resolve attendance exceptions</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#60a5fa;border-top:4px solid #60a5fa">
+      <h3>👨‍💻 Team Lead</h3>
+      <ul>
+        <li>Create sprints, assign tasks to team</li>
+        <li>Approve leave, WFH, attendance corrections</li>
+        <li>Review &amp; approve timesheets</li>
+        <li>Escalate blockers to CEO/HR</li>
+        <li>Track sprint progress &amp; milestones</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#34d399;border-top:4px solid #34d399">
+      <h3>👷 Employee (ESS)</h3>
+      <ul>
+        <li>Clock in/out, log daily timesheets</li>
+        <li>Apply for leave, view balance</li>
+        <li>Submit tasks, update progress</li>
+        <li>Download payslips, apply for loans</li>
+        <li>Submit resignation through ERP</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#a78bfa;border-top:4px solid #a78bfa">
+      <h3>🔐 System (Auto)</h3>
+      <ul>
+        <li>Send welcome email + temp password</li>
+        <li>Auto-escalate after 48h no response</li>
+        <li>Auto-mark absent if no clock-in</li>
+        <li>Lock payroll on cut-off date</li>
+        <li>Log every action in audit trail</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- MODULE SUMMARY TABLE -->
+  <div class="flow-sub-title">📦 All 12 Modules — What Each Does</div>
+  <table class="flow-table">
+    <thead>
+      <tr><th>Module</th><th>Key Function</th><th>Who Uses It</th><th>Key Rule</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>🔐 System &amp; Security</td><td>Login, 2FA, OTP, session timeout, RBAC</td><td>All roles</td><td>Every login requires 2FA</td></tr>
+      <tr><td>👑 CEO / Admin</td><td>Company setup, policy, budget approvals</td><td>CEO</td><td>CEO approves — HR executes</td></tr>
+      <tr><td>🧑‍💼 HR</td><td>Recruitment, onboarding, payroll, appraisals</td><td>HR</td><td>Maker-checker for all payroll</td></tr>
+      <tr><td>👨‍💻 Team Lead</td><td>Sprints, tasks, 4-queue approvals</td><td>Team Lead</td><td>48h to respond or auto-escalate</td></tr>
+      <tr><td>👷 Employee ESS</td><td>Clock-in, leave, tasks, payslips, exit</td><td>Employee</td><td>All daily actions &lt; 3 clicks</td></tr>
+      <tr><td>🕐 Attendance</td><td>Clock-in (office/WFH/GPS), missed punch</td><td>All staff</td><td>WFH needs approval before clock-in</td></tr>
+      <tr><td>🏖️ Leave</td><td>Apply, approve, balance, year-end reset</td><td>All staff</td><td>&gt;5 days needs HR co-approval</td></tr>
+      <tr><td>💰 Payroll</td><td>Monthly run, payslips, TDS, loans, FnF</td><td>HR + CEO</td><td>Two people must sign off payroll</td></tr>
+      <tr><td>📋 Timesheet</td><td>Log hours per task, multi-entry per day</td><td>Employee + TL</td><td>Lock date — no past edits allowed</td></tr>
+      <tr><td>📁 Projects</td><td>Sprint lifecycle, budget, closure, sign-off</td><td>TL + CEO</td><td>Progress % auto-calculated</td></tr>
+      <tr><td>🏢 Departments</td><td>IT, Marketing, Sales GPS, Operations SLA</td><td>Dept-specific</td><td>SLA breach auto-notifies TL</td></tr>
+      <tr><td>💡 Best Practices</td><td>Audit trail, RBAC, 48h SLA, mobile-first</td><td>Entire system</td><td>Every change is logged forever</td></tr>
+    </tbody>
+  </table>
+
+  <!-- KEY APPROVAL FLOWS -->
+  <div class="flow-sub-title">✅ 6 Key Approval Flows</div>
+  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+
+    <div class="info-card" style="--card-color:#4ade80;border-top:3px solid #4ade80">
+      <h3>🏖️ Leave Approval</h3>
+      <ul>
+        <li>Employee applies → TL reviews team calendar</li>
+        <li>≤ 5 days: TL approves alone</li>
+        <li>&gt; 5 days: TL + HR both must approve</li>
+        <li>No response in 48h → auto goes to HR</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#38bdf8;border-top:3px solid #38bdf8">
+      <h3>📋 Timesheet Approval</h3>
+      <ul>
+        <li>Employee logs hours per task (multiple per day)</li>
+        <li>Submits weekly to TL for review</li>
+        <li>TL approves or rejects with reason</li>
+        <li>Rejection: employee edits and resubmits within 48h</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#facc15;border-top:3px solid #facc15">
+      <h3>💰 Payroll Approval</h3>
+      <ul>
+        <li>HR1 locks attendance &amp; leave → runs payroll</li>
+        <li>HR2 or CEO verifies all figures</li>
+        <li>Approved → payslips generated → bank transfer</li>
+        <li>No single person can do both steps</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#fb923c;border-top:3px solid #fb923c">
+      <h3>🕐 Attendance Correction</h3>
+      <ul>
+        <li>Employee missed punch → submits regularization request</li>
+        <li>TL reviews &amp; approves → record auto-updates</li>
+        <li>Both employee &amp; TL get confirmation</li>
+        <li>HR only for special/escalated cases</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#e879f9;border-top:3px solid #e879f9">
+      <h3>📁 Budget Approval</h3>
+      <ul>
+        <li>TL raises budget request for project resource</li>
+        <li>HR/Finance checks available allocation</li>
+        <li>CEO approves or rejects with comment</li>
+        <li>Amount allocated to project. Audit log created.</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#f87171;border-top:3px solid #f87171">
+      <h3>🚪 Exit / Resignation</h3>
+      <ul>
+        <li>Employee submits resignation in ERP</li>
+        <li>TL starts handover checklist</li>
+        <li>HR runs exit formalities + FnF calculation</li>
+        <li>CEO approves early relieving if needed</li>
+        <li>Account deactivated on last day</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- GOLDEN RULES -->
+  <div class="flow-sub-title">🏆 5 Golden Rules of This ERP</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Non-Negotiable System Rules</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#86efac">⏰ 48h<br>Rule</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#86efac">📋 Audit<br>Trail</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#86efac">✅ Maker<br>Checker</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#86efac">🔒 Role<br>Based Access</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#86efac">📱 Mobile<br>First</div></div>
+    </div>
+  </div>
+  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:12px">
+    <div class="info-card" style="--card-color:#86efac"><h3>⏰ 48h Rule</h3><ul><li>Every approval — leave, timesheet, expense — must be acted on within 48 hours or the system auto-escalates to the next level</li></ul></div>
+    <div class="info-card" style="--card-color:#86efac"><h3>📋 Audit Trail</h3><ul><li>Every action by every user is permanently logged — who did it, what changed, and when. Cannot be deleted.</li></ul></div>
+    <div class="info-card" style="--card-color:#86efac"><h3>✅ Maker-Checker</h3><ul><li>The person who creates a transaction can never be the same person who approves it. Critical for payroll and budget.</li></ul></div>
+    <div class="info-card" style="--card-color:#86efac"><h3>🔒 Role-Based Access</h3><ul><li>Team Lead cannot see salaries. Employee cannot see other employees. Each role sees only what they need.</li></ul></div>
+    <div class="info-card" style="--card-color:#86efac"><h3>📱 Mobile First</h3><ul><li>Clock-in, leave apply, timesheet, task update — all must work on mobile browser without installing an app.</li></ul></div>
+  </div>
+
+  <!-- 6 MODULES TO BUILD -->
+  <div class="flow-sub-title">🚀 6 Modules to Build Next</div>
+  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+    <div class="info-card" style="--card-color:#a78bfa;border-left:4px solid #a78bfa"><h3>🔍 Recruitment &amp; ATS</h3><ul><li>Source → Interview → Offer → Onboard</li><li>Links to HR employee creation</li></ul></div>
+    <div class="info-card" style="--card-color:#fbbf24;border-left:4px solid #fbbf24"><h3>⭐ Performance Reviews</h3><ul><li>Goal setting → Self assessment → TL rating → CEO approval</li><li>Links to Payroll increment</li></ul></div>
+    <div class="info-card" style="--card-color:#60a5fa;border-left:4px solid #60a5fa"><h3>💻 Asset Management</h3><ul><li>Issue laptop/phone on joining</li><li>Return verified before FnF</li></ul></div>
+    <div class="info-card" style="--card-color:#fb923c;border-left:4px solid #fb923c"><h3>🧾 Expense &amp; Claims</h3><ul><li>Employee submits receipt → TL approves → added to payslip</li><li>Critical for Sales staff</li></ul></div>
+    <div class="info-card" style="--card-color:#f472b6;border-left:4px solid #f472b6"><h3>🎫 Grievance &amp; Helpdesk</h3><ul><li>IT support tickets + HR complaints</li><li>SLA tracking + resolution notes</li></ul></div>
+    <div class="info-card" style="--card-color:#34d399;border-left:4px solid #34d399"><h3>📜 Statutory Compliance</h3><ul><li>PF, ESI, Professional Tax, TDS filings</li><li>Monthly/quarterly — legally mandatory</li></ul></div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE: PORTAL SIDEBARS & NAVIGATION BLUEPRINT
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sidebars">
+  <div class="sec-header">
+    <div class="sec-icon">🧭</div>
+    <div>
+      <div class="sec-title">NSG ERP — Role Sidebars &amp; Portals</div>
+      <div class="sec-sub">Interactive blueprint of navigation categories and actionable dashboard modules for all 4 roles.</div>
+    </div>
+  </div>
+
+  <div class="role-toggle-bar">
+    <button class="role-tab active" data-role="ceo">👑 CEO / Admin</button>
+    <button class="role-tab" data-role="hr">🧑‍💼 HR Manager</button>
+    <button class="role-tab" data-role="tl">👨‍💻 Team Lead (TL)</button>
+    <button class="role-tab" data-role="emp">👷 Employee (ESS)</button>
+  </div>
+
+  <div class="portal-layout">
+    <!-- LEFT PANEL: FIDELITY SIDEBAR MOCKUP -->
+    <div class="sidebar-mockup" id="portalSidebar" data-active-role="ceo">
+      <div class="sidebar-mockup-header">
+        <div class="sidebar-mockup-logo">NSG <span>ERP</span></div>
+        <div class="sidebar-user-badge" id="sidebarUserBadge" style="background:rgba(251,191,36,0.15);color:var(--ceo)">CEO / Admin</div>
+      </div>
+      <div class="sidebar-menu-list" id="sidebarMenuList">
+        <!-- Will be populated dynamically by JavaScript -->
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL: WORKSPACE SCREEN DETAILS & SPECIFICATIONS -->
+    <div class="portal-workspace-panel" id="portalWorkspacePanel">
+      <!-- Dynamic Workspace Header -->
+      <div class="portal-sec-header" style="border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:16px;display:flex;justify-content:between;align-items:start;flex-wrap:wrap;gap:10px;">
+        <div>
+          <div class="portal-sec-title" id="workspaceTitle" style="font-size:18px;font-weight:900;color:#fff;display:flex;align-items:center;gap:8px;">📊 Dashboard Overview</div>
+          <div class="portal-sec-desc" id="workspaceDesc" style="font-size:12.5px;color:var(--text2);margin-top:4px;">Dynamic module description will load here...</div>
+        </div>
+        <span class="status-chip" id="workspaceBadge" style="background:rgba(251,191,36,0.1);color:var(--ceo);border-color:rgba(251,191,36,0.3)">Operations</span>
+      </div>
+      
+      <!-- Dynamic Sub-Menu Master Items List -->
+      <div class="flow-sub-title" style="margin-top:0;font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px;">📋 Available Menu Items in Sidebar Category</div>
+      <div id="workspaceItemsList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;background:rgba(255,255,255,0.015);border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:16px;">
+        <!-- Will be populated dynamically by JS -->
+      </div>
+      
+      <!-- Dynamic Flow diagram mini pipeline -->
+      <div class="flow-sub-title" style="font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px;">🔄 Action Workflow Flowchart</div>
+      <div class="workflow-mini-pipeline" id="workspacePipeline" style="display:flex;align-items:center;background:var(--bg3);padding:16px;border-radius:10px;border:1px solid var(--border2);margin-bottom:16px;overflow-x:auto;">
+        <!-- Will be populated dynamically by JS -->
+      </div>
+
+      <!-- Dynamic Simple Flow Explainer -->
+      <div class="flow-sub-title" style="font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px;">💡 Plain-English Flow Explainer</div>
+      <div id="workspaceExplainer" style="background:rgba(255,255,255,0.02);border:1px dashed var(--border2);border-radius:8px;padding:16px;margin-bottom:16px;font-size:12px;line-height:1.6;color:var(--text2);">
+        <!-- Will be populated dynamically by JS -->
+      </div>
+
+      <!-- Dynamic Rules and guidelines -->
+      <div class="flow-sub-title" style="font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px;">🔐 Role Visibility, Security &amp; Compliance Rules</div>
+      <div class="portal-rules-grid" id="workspaceRules" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;">
+        <!-- Will be populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE: OVERVIEW
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="overview">
+  <div class="overview-banner">
+    <h1>NSG ERP — Flow Diagram</h1>
+    <p>Complete diagrammatic system flow covering all 12 sections: roles, modules, decisions, approvals, missing gaps, mistakes and best practices extracted from the NSG ERP Flow Analysis Report 2025.</p>
+    <div class="overview-stats">
+      <div class="ostat"><div class="num">12</div><div class="lbl">Sections</div></div>
+      <div class="ostat"><div class="num">5</div><div class="lbl">User Roles</div></div>
+      <div class="ostat"><div class="num">8</div><div class="lbl">Core Modules</div></div>
+      <div class="ostat"><div class="num">6</div><div class="lbl">Additional Modules</div></div>
+      <div class="ostat"><div class="num">10</div><div class="lbl">Best Practices</div></div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#a78bfa"></div> System / Security</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#fbbf24"></div> CEO / Admin</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#f87171"></div> HR</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#60a5fa"></div> Team Lead</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#34d399"></div> Employee</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#fb923c"></div> Attendance</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#4ade80"></div> Leave</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#facc15"></div> Payroll</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#38bdf8"></div> Timesheet</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#e879f9"></div> Projects</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#86efac"></div> Best Practice</div>
+  </div>
+
+  <div class="module-grid">
+    <div class="mod-card" style="--mc-color:#a78bfa" data-goto="sec1">
+      <div class="mc-icon">🔐</div>
+      <div class="mc-title">SECTION 1 — System Level</div>
+      <div class="mc-desc">Login, 2FA, session management, RBAC, setup checklist before any user logs in.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#fbbf24" data-goto="sec2">
+      <div class="mc-icon">👑</div>
+      <div class="mc-title">SECTION 2 — CEO / Admin</div>
+      <div class="mc-desc">Initialization checklist, department creation, budget approvals, payroll authority.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#f87171" data-goto="sec3">
+      <div class="mc-icon">🧑‍💼</div>
+      <div class="mc-title">SECTION 3 — HR</div>
+      <div class="mc-desc">Recruitment, onboarding, payroll execution, leave policy, transfers, appraisals.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#60a5fa" data-goto="sec4">
+      <div class="mc-icon">👨‍💻</div>
+      <div class="mc-title">SECTION 4 — Team Lead</div>
+      <div class="mc-desc">Sprint management, task board, leave/timesheet approvals, escalation, daily flow.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#34d399" data-goto="sec5">
+      <div class="mc-icon">👷</div>
+      <div class="mc-title">SECTION 5 — Employee</div>
+      <div class="mc-desc">ESS: first login, leave apply, clock-in, timesheet, payslip, expense, resignation.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#fb923c" data-goto="sec6">
+      <div class="mc-icon">🕐</div>
+      <div class="mc-title">SECTION 6 — Attendance</div>
+      <div class="mc-desc">Clock-in/out, WFH, missed punch, grace period, shift management, overtime.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#4ade80" data-goto="sec7">
+      <div class="mc-icon">🏖️</div>
+      <div class="mc-title">SECTION 7 — Leave Management</div>
+      <div class="mc-desc">Leave accrual, types, cancellation, year-end reset, 48h escalation watchdog.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#facc15" data-goto="sec8">
+      <div class="mc-icon">💰</div>
+      <div class="mc-title">SECTION 8 — Payroll</div>
+      <div class="mc-desc">Maker-checker model, statutory compliance, LWP, TDS, loans, FnF settlement.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#38bdf8" data-goto="sec9">
+      <div class="mc-icon">📋</div>
+      <div class="mc-title">SECTION 9 — Timesheet &amp; Projects</div>
+      <div class="mc-desc">Timesheet lock dates, rejection loops, project templates, closure flow, budget alerts.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#fb7185" data-goto="sec10">
+      <div class="mc-icon">🏢</div>
+      <div class="mc-title">SECTION 10 — Departments</div>
+      <div class="mc-desc">IT sprint KPIs, Marketing creative approvals, Sales GPS consent, Operations SLA.</div>
+
+    </div>
+    <div class="mod-card" style="--mc-color:#a78bfa" data-goto="sec11">
+      <div class="mc-icon">📦</div>
+      <div class="mc-title">SECTION 11 — Additional Modules</div>
+      <div class="mc-desc">6 standard ERP modules to build: ATS, Performance, Assets, Expense, Helpdesk, Statutory Compliance.</div>
+    </div>
+    <div class="mod-card" style="--mc-color:#86efac" data-goto="sec12">
+      <div class="mc-icon">💡</div>
+      <div class="mc-title">SECTION 12 — Best Practices</div>
+      <div class="mc-desc">10 universal ERP rules: audit trail, maker-checker, RBAC, 48h SLA, mobile-first.</div>
+
+    </div>
+  </div>
+
+  <!-- System Login Flow Overview -->
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">🌐 Master ERP User Journey Flow</div>
+
+  <div class="pipeline">
+    <div class="pipeline-title">End-to-End Flow: From System Setup → Daily Operations → Payroll → Exit</div>
+    <div class="pipeline-track">
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#a78bfa">🔐 CEO Sets Up System</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#fbbf24">👑 Departments &amp; Designations</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#f87171">🧑‍💼 HR Adds Employees</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#34d399">👷 Employee First Login</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#fb923c">🕐 Daily Attendance</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#4ade80">🏖️ Leave Requests</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#38bdf8">📋 Timesheets</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#facc15">💰 Payroll Run</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#e879f9">📊 Reports</div>
+        <div class="carr">→</div>
+      </div>
+      <div class="chain-node">
+        <div class="cnode" style="--cn-color:#f87171">🚪 Exit &amp; FnF</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 1: SYSTEM LEVEL
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec1">
+  <div class="sec-header">
+    <div class="sec-icon">🔐</div>
+    <div>
+      <div class="sec-title" style="color:#a78bfa">SECTION 1 — System Level</div>
+      <div class="sec-sub">Before Any User Logs In — Security, Authentication &amp; Setup</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">🔑 Login &amp; Authentication Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Full Login Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#a78bfa">🌐 Open ERP URL</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#a78bfa">📧 Enter Email</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#a78bfa">🔑 Enter Password</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">First Login?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📱 OTP / 2FA</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">Valid?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Dashboard</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">🆕 First-Time Login Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">HR Creates Account</div><div class="vstep-desc">HR adds employee in system → system auto-generates Employee ID</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">Welcome Email Sent</div><div class="vstep-desc">System sends temporary password + OTP setup link to employee email</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">Employee First Login</div><div class="vstep-desc">Opens link → enters temp password → forced to change password immediately</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">Setup 2FA</div><div class="vstep-desc">Employee sets up Google Authenticator or SMS OTP</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">Profile Setup</div><div class="vstep-desc">Fill personal details, bank account, emergency contact, profile photo</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Land on Dashboard</div><div class="vstep-desc">Role-specific dashboard appears based on assigned role</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">🔄 Forgot Password Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Click "Forgot Password"</div><div class="vstep-desc">On login screen</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Enter Registered Email</div><div class="vstep-desc">System validates email exists in the ERP</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">OTP Sent to Email &amp; Phone</div><div class="vstep-desc">6-digit OTP valid for 10 minutes</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Verify OTP</div><div class="vstep-desc">Enter OTP on the verification screen</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Set New Password</div><div class="vstep-desc">Must meet complexity rules: min 8 chars, 1 uppercase, 1 symbol</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Login with New Password</div><div class="vstep-desc">Audit log records the reset event</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">⚙️ CEO System Setup Checklist Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Mandatory Setup Order (Step-by-Step)</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">1. Company Profile</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">2. Departments</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">3. Designations</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">4. Working Hours</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">5. Leave Policy</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">6. Salary Structures</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">7. Add Employees</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ System Live</div></div>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#a78bfa">
+      <h3>🔐 Security &amp; Authentication Requirements</h3>
+      <ul>
+        <li>Login flow with password on Day 1</li>
+        <li>Two-Factor Authentication (2FA / OTP)</li>
+        <li>Forgot Password / Reset Password flow</li>
+        <li>Session Timeout after inactivity</li>
+        <li>First-Time Login onboarding experience</li>
+        <li>CEO System Setup Checklist — ordered steps</li>
+        <li>Global Search across employees, tasks, payslips</li>
+        <li>Notification Center / Alert system</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections Needed</h3>
+      <ul>
+        <li>Login and Dashboard must be two separate steps with pending actions shown in between</li>
+        <li>RBAC must define granular access — Senior HR vs Junior HR permissions must be configurable</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Full Login Flow: Email → Password → OTP → Dashboard</li>
+        <li>Step-by-Step Setup Guide for CEO before going live</li>
+        <li>Global Notification Panel visible to all roles</li>
+        <li>Global Search across all ERP entities</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>Every action by any user → saved in Audit Log (who, what, when)</li>
+        <li>Sensitive data (salaries, bank accounts) hidden by role — Team Lead should never see salary</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 2: CEO FLOW
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec2">
+  <div class="sec-header">
+    <div class="sec-icon">👑</div>
+    <div>
+      <div class="sec-title" style="color:#fbbf24">SECTION 2 — CEO / Admin Flow</div>
+      <div class="sec-sub">Strategy, Policy, Initialization, Approvals &amp; Escalation Management</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">🏗️ CEO Initialization Checklist Flow</div>
+  <div class="vsteps">
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 1 — Company Info</div><div class="vstep-desc">Company name, logo, GST, registered address, financial year settings</div></div>
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 2 — Create Departments</div><div class="vstep-desc">IT, HR, Sales, Marketing, Operations etc. — each with a department head</div></div>
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 3 — Create Designations</div><div class="vstep-desc">Manager, Team Lead, Developer, HR Executive, Sales Executive etc.</div></div>
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 4 — Configure Working Hours</div><div class="vstep-desc">Office hours, shift timings, grace period, overtime rules</div></div>
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 5 — Set Leave Policy</div><div class="vstep-desc">Leave types, accrual rules, carry-forward rules, encashment policy, year-end reset</div></div>
+    <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Step 6 — Define Salary Structures</div><div class="vstep-desc">Basic + HRA + DA + allowances, PF/ESI configuration, TDS slabs</div></div>
+    <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Step 7 — HR Adds Employees</div><div class="vstep-desc">After structures exist, HR creates employee records and assigns designations</div></div>
+    <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">✅ System is Live</div><div class="vstep-desc">Employees receive login credentials and can begin using the ERP</div></div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">👑 CEO Daily Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">CEO Operational Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">🔐 Login</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">📊 Escalation Dashboard</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">✅ Pending Approvals</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">📈 Strategy Reports</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">⚙️ Policy Changes</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">📣 Announcements</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">🏗️ Employee Addition Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">HR Fills Employee Form</div><div class="vstep-desc">Name, email, phone, department, designation, joining date</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">System Auto-Generates Employee ID</div><div class="vstep-desc">Automatically generated by system when employee record is created — not a manual action</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">CEO Assigns Role</div><div class="vstep-desc">HR, Team Lead, Employee, or custom role with RBAC permissions</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">Welcome Email Sent</div><div class="vstep-desc">System triggers welcome email with login link</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Employee Profile Active</div><div class="vstep-desc">Employee can log in, complete profile, begin using ESS</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">💰 Budget Approval Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Raises Budget Request</div><div class="vstep-desc">Extra resources, tools, travel needed for project</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">HR/Finance Reviews</div><div class="vstep-desc">Checks against available budget allocation</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">CEO Approves / Rejects</div><div class="vstep-desc">With a comment/note reason. If approved, amount is allocated to project</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Notified</div><div class="vstep-desc">Budget updated in project. Audit trail created.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>👑 CEO Flow Requirements</h3>
+      <ul>
+        <li>Department &amp; Designation Creation flow</li>
+        <li>Employee Role Assignment during account creation</li>
+        <li>Budget Approval flow for TL project requests</li>
+        <li>Hiring / Recruitment flow before employee creation</li>
+        <li>Delegation flow for when CEO is on leave</li>
+        <li>Clear boundary: HR runs payroll, CEO approves policy</li>
+        <li>Announcement targeting: specific dept or company-wide</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>Employee ID must be auto-generated by system — not a manual CEO action</li>
+        <li>CEO sets payroll policy only. HR executes payroll. CEO sees summary reports — not individual payslips.</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>CEO Initialization Checklist — ordered setup before going live</li>
+        <li>Escalation Dashboard: flagged project blockers, pending policy decisions, critical alerts</li>
+        <li>Secondary Admin / Deputy role for CEO absence</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>CEO focus: approvals, overrides, strategy reports, policy configuration only</li>
+        <li>Day-to-day ops (fixing attendance, generating employee IDs) handled by HR</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 3: HR FLOW
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec3">
+  <div class="sec-header">
+    <div class="sec-icon">🧑‍💼</div>
+    <div>
+      <div class="sec-title" style="color:#f87171">SECTION 3 — HR Flow</div>
+      <div class="sec-sub">Recruitment, Onboarding, Payroll Execution, Leave Policy, Transfers, Appraisals</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">🔍 Recruitment → Onboarding Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Full Hiring Pipeline</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📋 Candidate Added</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📞 Interview Rounds</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">Selected?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📄 Offer Letter Sent</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📁 Documents Collected</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">🏦 Bank Details</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#a78bfa">🔐 Account Created</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Employee Goes Live</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">📋 Onboarding Checklist Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">HR Creates Checklist Template</div><div class="vstep-desc">ID card, workstation setup, system access, policy documents</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Assign Checklist to New Employee</div><div class="vstep-desc">Each item assigned to a responsible person (IT, HR, TL)</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Each Item Marked Complete</div><div class="vstep-desc">Responsible person marks done with timestamp</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Deadline Alert</div><div class="vstep-desc">If item not completed in X days → alert sent to HR and TL</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Onboarding Complete</div><div class="vstep-desc">Employee fully onboarded and operational</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">📈 Increment / Appraisal Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Recommends Increment</div><div class="vstep-desc">End of review cycle — TL fills performance review form</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">HR Proposes New Salary</div><div class="vstep-desc">Based on structure, budget availability, market benchmarking</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">CEO Approves</div><div class="vstep-desc">Approves or modifies the proposed increment with comments</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Payroll Updated</div><div class="vstep-desc">New salary applied from effective date. Arrears calculated if backdated.</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Employee Notified</div><div class="vstep-desc">New salary letter generated. Audit trail created.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">💰 Payroll Execution Flow (Maker-Checker Model)</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Monthly Payroll Pipeline — Maker-Checker</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📅 Attendance Lock</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">🏖️ Leave Data Lock</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">HR1: Run Payroll</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">HR2/CEO: Verify &amp; Approve</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">📄 Payslips Generated</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">🏦 Bank Transfer</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Month Closed</div></div>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#f87171">
+      <h3>🧑‍💼 HR Flow Requirements</h3>
+      <ul>
+        <li>Pre-Joining / Recruitment flow before employee creation</li>
+        <li>Onboarding Checklist with items, owners, and deadlines</li>
+        <li>Probation Tracking — duration, confirmation alert, extension</li>
+        <li>Increment / Appraisal flow (TL → HR → CEO → Payroll)</li>
+        <li>Employee Transfer flow between departments</li>
+        <li>Promotion flow — dashboard and permissions update on promotion</li>
+        <li>Disciplinary Action flow (warning letters, PIP)</li>
+        <li>Grievance Handling system</li>
+        <li>Full &amp; Final Settlement calculation details</li>
+        <li>Holiday Calendar Management</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>HR sees only timesheet exceptions (missed/rejected) — not every individual entry</li>
+        <li>If TL approved attendance correction, record auto-updates — HR only for special cases</li>
+        <li>Leave Encashment is a payroll process, not a leave type — move to Payroll module</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Payroll Lock/Unlock mechanism — no changes without unlock + approval</li>
+        <li>Leave Policy Configuration: carry-forward, accrual, year-end reset, encashment</li>
+        <li>Training &amp; Certification tracker for mandatory training</li>
+        <li>Document Vault per employee with expiry alerts (NDA, ID proofs)</li>
+        <li>Maternity and Paternity leave types (legally mandatory in India)</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>Maker-Checker: one HR runs payroll, a second HR/CEO verifies before payslips go out</li>
+        <li>HR configures policies → HR executes transactions → CEO approves strategy only</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 4: TEAM LEAD FLOW
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec4">
+  <div class="sec-header">
+    <div class="sec-icon">👨‍💻</div>
+    <div>
+      <div class="sec-title" style="color:#60a5fa">SECTION 4 — Team Lead Flow</div>
+      <div class="sec-sub">Sprint Management, Task Assignments, Approvals, Escalation, Daily Operations</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">🌅 TL Daily Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Team Lead Daily Operational Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">🔐 Login</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">👥 Team Attendance Check</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">📋 Standup Meeting</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">📌 Assign Tasks</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">🚨 Resolve Blockers</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">✅ Approvals Queue</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">📊 Sprint Review</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">🌙 EOD Planning</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">🏃 Sprint Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Backlog Grooming</div><div class="vstep-desc">TL reviews all pending tasks and assigns story points</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Sprint Planning</div><div class="vstep-desc">Select tasks for sprint, set 2-week duration, define sprint goal</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Task Assignment</div><div class="vstep-desc">Check Team Availability Calendar → assign tasks to available members</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Development Phase</div><div class="vstep-desc">Employees work on tasks. Status: Pending → In Progress → Review → Done</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Reviews Submissions</div><div class="vstep-desc">Approve or Reject with mandatory comment. Employee can edit &amp; resubmit.</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Sprint Closure</div><div class="vstep-desc">100% tasks done OR milestone verified → Sprint closed → Velocity recorded</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">🌴 Leave Approval Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Employee Applies for Leave</div><div class="vstep-desc">Selects dates, leave type, attaches reason if needed</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Receives Notification</div><div class="vstep-desc">TL checks Team Availability Calendar for the requested dates</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Decision: Short or Long Leave?</div><div class="vstep-desc">Short (≤ 5 days): TL approves. Long (&gt; 5 days): forward to HR for co-approval</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Approves or Rejects</div><div class="vstep-desc">With reason. Employee notified immediately.</div></div>
+        <div class="vstep" style="--step-color:#a78bfa"><div class="vstep-title">48h Watchdog</div><div class="vstep-desc">If TL doesn't respond in 48 hours → system auto-escalates to HR</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">✅ TL Approvals Queue (4 Separate Sections)</div>
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>🌴 Leave Approvals</h3>
+      <ul>
+        <li>Employee name + dates + leave type</li>
+        <li>Check team availability before deciding</li>
+        <li>Approve / Reject with comment</li>
+        <li>Long leaves forwarded to HR</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>📋 Timesheet Approvals</h3>
+      <ul>
+        <li>Review hours logged per task</li>
+        <li>Check: hours realistic? Task completed?</li>
+        <li>Approve / Reject / Ask Correction</li>
+        <li>Reject → Employee must resubmit within deadline</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>🏠 WFH Approvals</h3>
+      <ul>
+        <li>Same-day emergency WFH must be handled</li>
+        <li>Approve before employee clocks in WFH mode</li>
+        <li>Team coverage check required</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>📍 Attendance Corrections</h3>
+      <ul>
+        <li>Employee missed punch requests</li>
+        <li>TL reviews reason + evidence</li>
+        <li>If approved → record auto-updates without HR</li>
+        <li>Special cases only escalated to HR</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>👨‍💻 Team Lead Flow Requirements</h3>
+      <ul>
+        <li>Sprint Creation flow with duration, tasks, and closure steps</li>
+        <li>Task Priority setting (Critical / High / Medium / Low)</li>
+        <li>Subtask flow under parent tasks</li>
+        <li>Escalation Mechanism — flag blocker button on task card</li>
+        <li>Coverage / Delegation when TL is on leave</li>
+        <li>Cross-Department Task Coordination flow</li>
+        <li>Task Rejection loop — employee notified with reason and can resubmit</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>Approvals queue must be 4 separate sections: Leave, Timesheet, WFH, Attendance</li>
+        <li>Milestone completion requires task 100% completion + document upload verification</li>
+        <li>Project progress % must be auto-calculated from completed / total tasks</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Team Availability Calendar before assigning tasks</li>
+        <li>Task Reassignment flow — if employee is sick, TL reassigns tasks</li>
+        <li>Performance Review form for formal rating at end of each cycle</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>TL receives Daily Morning Summary: who is absent, tasks due, pending approvals, upcoming milestones</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 5: EMPLOYEE FLOW
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec5">
+  <div class="sec-header">
+    <div class="sec-icon">👷</div>
+    <div>
+      <div class="sec-title" style="color:#34d399">SECTION 5 — Employee (ESS) Flow</div>
+      <div class="sec-sub">Employee Self-Service: Daily Actions, Leave, Payslip, Expense, Resignation</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">🌅 Employee Daily Flow (Must be &lt;60 seconds, &lt;3 clicks)</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Employee Daily 3 Core Actions</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">🔐 Login</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">⏰ Clock In</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">📋 Log Timesheet</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">📌 Check Tasks</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">💻 Work on Tasks</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Submit Task</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">⏱️ Clock Out</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">🆕 First Login Profile Setup</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Receive Welcome Email</div><div class="vstep-desc">Temp password + link to set up 2FA</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Change Password</div><div class="vstep-desc">Forced password change on first login</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Fill Personal Details</div><div class="vstep-desc">Address, emergency contact, date of birth</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Add Bank Account</div><div class="vstep-desc">Account number, IFSC — required for payroll</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Upload Profile Photo</div><div class="vstep-desc">Required for ID card and attendance</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Upload Required Documents</div><div class="vstep-desc">Aadhaar, PAN, degree certificates, experience letters</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Profile Complete → Dashboard</div><div class="vstep-desc">Employee can now use all ESS features</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">🚪 Resignation / Exit Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Employee Submits Resignation</div><div class="vstep-desc">In ERP — reason, last working day, notice period start</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Notified</div><div class="vstep-desc">TL acknowledges and starts handover checklist</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">HR Notified</div><div class="vstep-desc">HR starts exit formalities: NOC, asset return, access revocation</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">Notice Period Tracking</div><div class="vstep-desc">System tracks remaining notice period days</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">CEO Approval</div><div class="vstep-desc">CEO approves early relieving or full notice completion</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">FnF Calculation</div><div class="vstep-desc">Unpaid salary + leave encashment + gratuity − deductions</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Account Deactivated</div><div class="vstep-desc">System access revoked on last day. Exit interview completed.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📋 Employee Self-Service (ESS) Menu</div>
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>👤 Profile Management</h3>
+      <ul>
+        <li>View &amp; edit personal details</li>
+        <li>Update bank account for payroll</li>
+        <li>Upload/replace documents</li>
+        <li>Change notification preferences</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>🏖️ Leave Management</h3>
+      <ul>
+        <li>View leave balance by type</li>
+        <li>Apply for leave (full day, half day)</li>
+        <li>Backdated leave application</li>
+        <li>Cancel approved leave</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>💰 Payroll &amp; Finance</h3>
+      <ul>
+        <li>View &amp; download payslips</li>
+        <li>Submit investment declarations (TDS/80C)</li>
+        <li>Apply for loan / salary advance</li>
+        <li>Submit expense reimbursement claims</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>📌 Tasks &amp; Work</h3>
+      <ul>
+        <li>View assigned tasks</li>
+        <li>Submit completed tasks</li>
+        <li>View and edit + resubmit rejected tasks</li>
+        <li>Submit daily timesheet entries</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>👷 Employee ESS Requirements</h3>
+      <ul>
+        <li>First-Time Login Profile Setup wizard</li>
+        <li>Document Submission from employee side</li>
+        <li>Resignation / Exit flow through ERP</li>
+        <li>Expense Reimbursement claim flow</li>
+        <li>Loan / Salary Advance application flow</li>
+        <li>Performance Review Viewing by employee</li>
+        <li>Half-Day Leave option</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>Timesheet rejection loop must show reason to employee and allow resubmission</li>
+        <li>Attendance method must be defined per work type: Button / QR code / GPS for office, WFH, and field staff</li>
+        <li>Timesheet must support multiple task entries per day, not just one</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 6: ATTENDANCE
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec6">
+  <div class="sec-header">
+    <div class="sec-icon">🕐</div>
+    <div>
+      <div class="sec-title" style="color:#fb923c">SECTION 6 — Attendance Module</div>
+      <div class="sec-sub">Clock-In/Out, WFH, Missed Punch, Shift Management, Overtime</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📍 Attendance Check-In Types</div>
+  <table class="flow-table">
+    <thead>
+      <tr><th>Work Type</th><th>Check-In Method</th><th>Validation</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Office Staff</td><td>Button in ERP / Biometric device sync</td><td>IP / Location based</td></tr>
+      <tr><td>WFH Staff</td><td>ERP App button after WFH approval</td><td>Approval must exist before punch</td></tr>
+      <tr><td>Field Sales</td><td>GPS auto-check-in at client location</td><td>Employee consent required (legal)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">🕐 Daily Attendance Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Employee Clocks In</div><div class="vstep-desc">System records timestamp, location, and method</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Grace Period Check</div><div class="vstep-desc">If within grace window (e.g. 10 min) → marked On Time. Else → Late.</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">Late Alert to TL</div><div class="vstep-desc">Real-time notification to TL (not just monthly report)</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Work Day in Progress</div><div class="vstep-desc">Timesheets logged, tasks worked on</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Employee Clocks Out</div><div class="vstep-desc">System calculates total hours. Overtime detected if hours exceed shift</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Attendance Record Saved</div><div class="vstep-desc">Feeds into payroll for LWP calculations</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">🔄 Missed Punch Regularization Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Employee Notices Missing Punch</div><div class="vstep-desc">Saw "Absent" or "Half Day" on attendance record</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Employee Submits Regularization Request</div><div class="vstep-desc">Date, actual in/out time, reason</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Reviews Request</div><div class="vstep-desc">TL approves or rejects. Special cases only go to HR.</div></div>
+        <div class="vstep" style="--step-color:#fb923c"><div class="vstep-title">Record Auto-Updated</div><div class="vstep-desc">Once approved, attendance record corrected instantly</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Both Employee &amp; TL Notified</div><div class="vstep-desc">Confirmation notification sent to both employee and TL once correction is applied</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">🏠 WFH Request Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">WFH Approval Process</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Employee Requests WFH</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">TL Reviews Request</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">Approved?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Employee Clocks In (WFH Mode)</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">WFH Attendance Recorded</div></div>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#fb923c">
+      <h3>🕐 Attendance Requirements</h3>
+      <ul>
+        <li>Overtime Tracking — auto-detection, compensatory off, overtime pay</li>
+        <li>Shift Management — creation, employee assignment, shift swap requests</li>
+        <li>Holiday Work flow — auto Comp-Off generation if worked on holiday</li>
+        <li>Auto-Absent rule — system auto-marks absent or sends reminder if no clock-in</li>
+        <li>Biometric / Hardware Integration path</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>WFH approval must be granted before employee clocks in — same-day emergency WFH needs handling</li>
+        <li>After missed punch correction, both employee and TL must receive confirmation notification</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Grace Period Configuration — HR sets e.g. first 10-15 mins not counted as late</li>
+        <li>Shift Calendar — employees see upcoming schedule and raise swap requests</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>Late arrivals must auto-trigger real-time notification to TL — not just appear in monthly report</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 7: LEAVE MANAGEMENT
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec7">
+  <div class="sec-header">
+    <div class="sec-icon">🏖️</div>
+    <div>
+      <div class="sec-title" style="color:#4ade80">SECTION 7 — Leave Management Module</div>
+      <div class="sec-sub">Accrual Rules, Leave Types, Approval Flow, Year-End Reset, 48h Escalation</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📋 Leave Types (Complete List)</div>
+  <table class="flow-table">
+    <thead>
+      <tr><th>Leave Type</th><th>Legally Required</th><th>Accrual</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Casual Leave (CL)</td><td>Yes</td><td>Monthly</td><td><span class="tag" style="background:#34d39920;color:#34d399">Present</span></td></tr>
+      <tr><td>Sick Leave (SL)</td><td>Yes</td><td>Monthly</td><td><span class="tag" style="background:#34d39920;color:#34d399">Present</span></td></tr>
+      <tr><td>Earned Leave (EL) / PL</td><td>Yes</td><td>Monthly</td><td><span class="tag" style="background:#34d39920;color:#34d399">Present</span></td></tr>
+      <tr><td>Half-Day Leave</td><td>Yes</td><td>On demand</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>Maternity Leave (26 weeks)</td><td>Legally Mandatory India</td><td>N/A</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>Paternity Leave</td><td>Yes</td><td>N/A</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>Comp-Off (Compensatory)</td><td>Yes</td><td>After holiday/OT work</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">Partial</span></td></tr>
+      <tr><td>Leave Encashment</td><td>Yes (Payroll process)</td><td>N/A</td><td><span class="tag" style="background:#a78bfa20;color:#a78bfa">Move to Payroll</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">📝 Leave Application Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">Employee Checks Leave Balance</div><div class="vstep-desc">See balance by type in ESS portal</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">Employee Applies for Leave</div><div class="vstep-desc">Select dates, leave type, half-day option, reason</div></div>
+        <div class="vstep" style="--step-color:#60a5fa"><div class="vstep-title">TL Receives Notification</div><div class="vstep-desc">Checks Team Calendar for overlapping absences</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">Duration Check</div><div class="vstep-desc">≤ 5 days → TL approves. &gt; 5 consecutive days → HR co-approval required</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">Leave Balance Updated</div><div class="vstep-desc">Deducted from balance. Attendance pre-marked as Leave for those dates.</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Employee &amp; TL Notified</div><div class="vstep-desc">Confirmation sent to both. Calendar updated.</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">📅 Year-End Leave Reset Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">HR Configures Reset Policy</div><div class="vstep-desc">Which leave types carry forward, which lapse, carry-forward cap</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">30-Day Advance Notification</div><div class="vstep-desc">System notifies all employees of upcoming year-end and encashment window</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">Encashment Window</div><div class="vstep-desc">Employees who qualify can apply to encash excess balance (goes to payroll)</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">Reset Runs on Configured Date</div><div class="vstep-desc">Balances updated per policy rules. Carry-forward applied.</div></div>
+        <div class="vstep" style="--step-color:#4ade80"><div class="vstep-title">New Year Accrual Begins</div><div class="vstep-desc">Monthly accrual restarts. All employees notified of new balances.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#4ade80">
+      <h3>🏖️ Leave Module Requirements</h3>
+      <ul>
+        <li>Leave Accrual rules — monthly or yearly, maximum balance, expiry date</li>
+        <li>Year-End Leave Reset flow with carry-forward and lapse rules</li>
+        <li>Leave Cancellation After Approval flow</li>
+        <li>Retroactive / Backdated Leave Application for past dates</li>
+        <li>Maternity and Paternity leave (legally mandatory in India)</li>
+        <li>Half-Day Leave option</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>Leave Encashment must be in the Payroll module — it is a financial process, not a leave type</li>
+        <li>Leaves &gt; 5 consecutive days must also require HR or CEO co-approval, not just TL</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Team Leave Calendar visible to all team members — avoid too many absences on same day</li>
+        <li>Leave Policy Page inside ERP readable by all employees without contacting HR</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice</h3>
+      <ul>
+        <li>48-Hour Watchdog: if TL doesn't respond to leave request in 48 hours → system auto-escalates to HR</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 8: PAYROLL
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec8">
+  <div class="sec-header">
+    <div class="sec-icon">💰</div>
+    <div>
+      <div class="sec-title" style="color:#facc15">SECTION 8 — Payroll Module</div>
+      <div class="sec-sub">Maker-Checker Model, Statutory Compliance, LWP, TDS, Loans, FnF Settlement</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📅 Monthly Payroll Calendar</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Payroll Processing Calendar — Maker-Checker Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">📅 Attendance Lock Date</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">🏖️ Leave Data Lock</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">HR1: Run Payroll</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">LWP + Deductions Applied</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">Loans + Bonus + Reimburse</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">HR2/CEO: Verify &amp; Approve</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">📄 Payslips Generated</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">📧 Payslips Delivered</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">🏦 Bank Transfer</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Month Closed</div></div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">💸 Payslip Components (Full Breakdown)</div>
+  <div class="two-col">
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>➕ Additions (Earnings)</h3>
+      <ul>
+        <li>Basic Salary</li>
+        <li>HRA (House Rent Allowance)</li>
+        <li>DA (Dearness Allowance)</li>
+        <li>Special Allowance</li>
+        <li>Performance Bonus</li>
+        <li>Expense Reimbursement (approved claims)</li>
+        <li>Arrears (for backdated increments)</li>
+        <li>Commission (Sales team)</li>
+        <li>Comp-Off encashment</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#f87171">
+      <h3>➖ Deductions</h3>
+      <ul>
+        <li>PF (Provident Fund — 12% of Basic)</li>
+        <li>ESI (if applicable)</li>
+        <li>Professional Tax</li>
+        <li>TDS (based on investment declarations)</li>
+        <li>LWP (Leave Without Pay)</li>
+        <li>Loan / Salary Advance EMI</li>
+        <li>Late deductions (if policy applies)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="flow-sub-title">📜 TDS / Investment Declaration Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">April: Projected Declaration Window Opens</div><div class="vstep-desc">Employees declare planned investments for the year (80C, HRA, etc.)</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">Monthly TDS Calculated</div><div class="vstep-desc">System computes TDS based on projected declarations</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">January: Actual Proof Submission Window</div><div class="vstep-desc">Employees upload actual investment proof documents</div></div>
+        <div class="vstep" style="--step-color:#f87171"><div class="vstep-title">HR Reviews &amp; Approves Proofs</div><div class="vstep-desc">Validates submitted documents</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">TDS Recalculated</div><div class="vstep-desc">Adjusted based on actual vs projected. Difference in Feb/Mar payslip.</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow-sub-title">💳 Loan / Advance Deduction Flow</div>
+      <div class="vsteps">
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">Employee Applies for Loan/Advance</div><div class="vstep-desc">Amount, repayment schedule, reason</div></div>
+        <div class="vstep" style="--step-color:#fbbf24"><div class="vstep-title">CEO / HR Approves</div><div class="vstep-desc">Repayment EMI amount and duration confirmed</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">Loan Record Created in System</div><div class="vstep-desc">Outstanding balance tracked monthly</div></div>
+        <div class="vstep" style="--step-color:#facc15"><div class="vstep-title">Monthly EMI Auto-Deducted</div><div class="vstep-desc">Deduction appears on payslip under "Loan EMI"</div></div>
+        <div class="vstep" style="--step-color:#34d399"><div class="vstep-title">Loan Fully Repaid</div><div class="vstep-desc">Record closed. No further deductions. Employee notified.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📋 Statutory Compliance Requirements (Legally Mandatory in India)</div>
+  <table class="flow-table">
+    <thead>
+      <tr><th>Compliance</th><th>Frequency</th><th>Who Files</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>PF (Provident Fund)</td><td>Monthly</td><td>HR / Finance</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>ESI (Employee State Insurance)</td><td>Monthly</td><td>HR / Finance</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>Professional Tax</td><td>Monthly/Quarterly</td><td>HR / Finance</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+      <tr><td>TDS Returns (Form 24Q)</td><td>Quarterly</td><td>Finance / CA</td><td><span class="tag" style="background:#fbbf2420;color:#fbbf24">To Be Added</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#facc15">
+      <h3>💰 Payroll Requirements</h3>
+      <ul>
+        <li>Bank Account Management — employee submits, HR verifies</li>
+        <li>TDS / Investment Declaration flow (legally required in India)</li>
+        <li>Loan / Advance Deduction from monthly payroll</li>
+        <li>Expense Reimbursement addition to payslip</li>
+        <li>Arrears Calculation for backdated increments</li>
+        <li>Payslip Delivery — email + in-app download</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24">
+      <h3>🔧 Design Corrections</h3>
+      <ul>
+        <li>Payroll must include: LWP deductions, attendance-linked deductions, loan EMI, bonus, reimbursements</li>
+        <li>Clear handoff needed: CEO defines salary structures → HR selects structure per employee → HR runs payroll</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399">
+      <h3>✅ Features to Build</h3>
+      <ul>
+        <li>Payroll Calendar with locked dates for each processing phase</li>
+        <li>Payroll Revision Flow — error found after payslips sent — unlock → fix → re-approve</li>
+        <li>Statutory Compliance section: PF, ESI, PT, TDS filings</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac">
+      <h3>💡 Best Practice (Maker-Checker)</h3>
+      <ul>
+        <li>No single person can both create AND approve payroll — one HR runs, second person verifies before finalizing</li>
+        <li>Every payroll revision must be logged in audit trail with reason</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 9: TIMESHEET & PROJECTS
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec9">
+  <div class="sec-header">
+    <div class="sec-icon">📋</div>
+    <div>
+      <div class="sec-title" style="color:#38bdf8">SECTION 9 — Timesheet &amp; Projects</div>
+      <div class="sec-sub">Timesheet Lock Dates, Rejection Loops, Project Templates, Closure Flow, Budget Alerts</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">📋 Timesheet Submission Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Timesheet Lifecycle</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#38bdf8">Employee Logs Hours</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#38bdf8">Multiple Entries per Day</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#38bdf8">Employee Submits</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">TL Reviews</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">Approved?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Approved</div></div>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="--hb-color:#60a5fa">
+    <p><strong>Rejection Flow:</strong> When TL rejects timesheet → employee is notified with reason → employee edits and resubmits → within a defined deadline (e.g. 48 hours) → if deadline missed → HR escalated automatically.</p>
+  </div>
+
+  <div class="highlight-box" style="--hb-color:#fbbf24">
+    <p><strong>Multiple Entries Per Day:</strong> Employees work on multiple tasks per day. The timesheet must support multiple task entries with different hours logged per task — not just one entry per day.</p>
+  </div>
+
+  <div class="flow-sub-title">📁 Project Lifecycle Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Project from Creation to Closure</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">CEO/TL Creates Project</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">Select Template (IT/Marketing/Sales)</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">Set Budget + Milestones</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">TL Assigns Team &amp; Tasks</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">Sprints &amp; Progress Tracked</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode decision" style="--cn-color:#fbbf24">Budget OK?</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">All Tasks Done</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fbbf24">CEO Review &amp; Sign-Off</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#e879f9">Archive &amp; Lessons Learned</div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="info-card" style="--card-color:#38bdf8">
+      <h3>📋 Timesheet Requirements</h3>
+      <ul>
+        <li>Timesheet Lock Date — past months not editable without override</li>
+        <li>Rejection + Resubmission loop — employee sees reason and can resubmit</li>
+        <li>Non-Submission Escalation — reminders, then TL and HR alerts</li>
+        <li>Multiple task entries per day supported</li>
+        <li>Client billing hours reviewed before converting to invoice</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#e879f9">
+      <h3>📁 Projects Requirements</h3>
+      <ul>
+        <li>Project Templates for IT, marketing, client delivery</li>
+        <li>Project Closure / Sign-Off flow with CEO review</li>
+        <li>Budget Overrun Alert — notification and approval flow</li>
+        <li>Project progress % auto-calculated from completed / total tasks</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">💬 Communication &amp; Reports</div>
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#f472b6">
+      <h3>💬 Communication Requirements</h3>
+      <ul>
+        <li>Announcement Read Receipt — CEO sees "acknowledged by X of Y employees"</li>
+        <li>Message Retention Policy — how long chats stored, searchable, exportable</li>
+        <li>Video Call Recording rules — storage location and access control</li>
+        <li>Contextual communication — task comment links to task, leave notification links to request</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#94a3b8">
+      <h3>📊 Reports Requirements</h3>
+      <ul>
+        <li>Scheduled / Automated Reports — weekly/monthly auto-email reports</li>
+        <li>Custom Report Builder — filter and create custom reports</li>
+        <li>Permission Control for Reports — TL cannot access salary data through reports</li>
+        <li>CEO Unified Executive Dashboard — all KPIs in one single view</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 10: DEPARTMENT FLOWS
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec10">
+  <div class="sec-header">
+    <div class="sec-icon">🏢</div>
+    <div>
+      <div class="sec-title" style="color:#fb7185">SECTION 10 — Department Flows</div>
+      <div class="sec-sub">IT, Digital Marketing, Sales, Operations — Department-Specific Issues</div>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">💻 IT Department Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">IT Development Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">Backlog</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">Sprint Planning</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">In Progress</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">Code Review</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#60a5fa">Testing</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">✅ Done</div></div>
+    </div>
+  </div>
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#60a5fa">
+      <h3>💻 IT Department Requirements</h3>
+      <ul>
+        <li>Sprint Velocity KPI must be defined — by story points, tasks completed, or hours</li>
+        <li>Code Review stage must have an assigned reviewer — tracked as a task, not just a label</li>
+        <li>Cross-department bug reporting — ticket flow from HR/Finance to IT</li>
+      </ul>
+    </div>
+
+    <div class="info-card" style="--card-color:#f472b6">
+      <h3>📣 Marketing Department Requirements</h3>
+      <ul>
+        <li>Campaign budget tracking with budget approval flow</li>
+        <li>Creative asset approval workflow before publishing</li>
+        <li>ROI calculation — define how external ad data integrates into the ERP</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="flow-sub-title">💰 Sales Department Flow</div>
+  <div class="pipeline">
+    <div class="pipeline-title">Sales Lead-to-Commission Flow</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Lead Sourced</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Lead Source Tagged</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Field Visit + GPS Check-In</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Deal Closed</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#fb923c">Commission Calculated</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">Added to Payroll</div></div>
+    </div>
+  </div>
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#fb923c">
+      <h3>💰 Sales Department Requirements</h3>
+      <ul>
+        <li>GPS location tagging with employee consent mechanism (legally required in India)</li>
+        <li>Lead Source tracking — DM campaign, cold call, referral</li>
+        <li>Commission Calculation flow — how commission is calculated and added to payroll</li>
+        <li>Travel Expense Reimbursement flow for field sales staff</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#94a3b8">
+      <h3>⚙️ Operations Department Requirements</h3>
+      <ul>
+        <li>Vendor Management — how vendors are added, POs raised and approved</li>
+        <li>SLA breach escalation — who is notified, auto-escalation to TL then CEO</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 11: MISSING MODULES
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec11">
+  <div class="sec-header">
+    <div class="sec-icon">📦</div>
+    <div>
+      <div class="sec-title" style="color:#a78bfa">SECTION 11 — Additional Modules to Build</div>
+      <div class="sec-sub">6 Standard ERP Modules — Full Specification and Integration Map</div>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="--hb-color:#a78bfa;margin-bottom:20px">
+    <p><strong>Module Scope:</strong> The following 6 modules are standard in any professional ERP system. Each must be built and integrated with the existing modules.</p>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#a78bfa;border-top:3px solid #a78bfa">
+      <h3>🔍 Recruitment &amp; ATS</h3>
+      <ul>
+        <li>Candidate sourcing, screening, interview rounds</li>
+        <li>Offer letter generation and acceptance tracking</li>
+        <li>Converted into employees after offer acceptance</li>
+        <li>This is the origin point for all employee records</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fbbf24;border-top:3px solid #fbbf24">
+      <h3>⭐ Performance Management</h3>
+      <ul>
+        <li>Annual or quarterly review cycles</li>
+        <li>Goal setting, self-assessment, TL rating, calibration</li>
+        <li>Sharing final rating with employees</li>
+        <li>Core HR function — links to increment and promotion flows</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#60a5fa;border-top:3px solid #60a5fa">
+      <h3>💻 Asset Management</h3>
+      <ul>
+        <li>Tracking company laptops, phones, equipment issued on joining</li>
+        <li>Asset return must be verified before FnF settlement</li>
+        <li>Asset history per employee throughout their tenure</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#fb923c;border-top:3px solid #fb923c">
+      <h3>🧾 Expense &amp; Reimbursement</h3>
+      <ul>
+        <li>Employees submit expense claims with receipts</li>
+        <li>TL approves → HR/Finance adds to payroll or reimburses separately</li>
+        <li>Critical for Sales and field staff</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#f472b6;border-top:3px solid #f472b6">
+      <h3>🎫 Grievance &amp; Helpdesk</h3>
+      <ul>
+        <li>Ticket system for HR complaints or IT support issues</li>
+        <li>Status tracking, SLA timers, resolution notes</li>
+        <li>Confidential channel for employees to raise issues</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#34d399;border-top:3px solid #34d399">
+      <h3>📜 Statutory Compliance</h3>
+      <ul>
+        <li>Monthly / quarterly legal filings: PF, ESI, Professional Tax, TDS returns</li>
+        <li>Mandatory in India — tied to payroll module</li>
+        <li>Automated filing reminders and status tracking</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">🗺️ Module Integration Map</div>
+  <div class="pipeline">
+    <div class="pipeline-title">How These Modules Connect to Existing Ones</div>
+    <div class="pipeline-track">
+      <div class="chain-node"><div class="cnode" style="--cn-color:#ff6b6b">ATS / Recruitment</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#f87171">HR Onboarding</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#ff6b6b">Asset Issued</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#34d399">Employee Active</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#ff6b6b">Performance Reviews</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">Payroll Increment</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#ff6b6b">Expense Claims</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">Payroll Addition</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#ff6b6b">Asset Returned</div><div class="carr">→</div></div>
+      <div class="chain-node"><div class="cnode" style="--cn-color:#facc15">FnF Settlement</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SEC 12: BEST PRACTICES
+══════════════════════════════════════════════════ -->
+<div class="flow-page" id="sec12">
+  <div class="sec-header">
+    <div class="sec-icon">💡</div>
+    <div>
+      <div class="sec-title" style="color:#86efac">SECTION 12 — Universal Best Practices</div>
+      <div class="sec-sub">10 Rules That Apply to the Entire ERP — Not Optional</div>
+    </div>
+  </div>
+
+  <div class="highlight-box" style="--hb-color:#86efac;margin-bottom:20px">
+    <p>These rules apply to the ENTIRE ERP — not just one role or module. <strong>They are not optional — they separate a professional ERP from a basic tool.</strong></p>
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>⏰ 1. Every Approval Has a Time Limit</h3>
+      <ul>
+        <li>If not acted on in 48 hours → auto-escalates to next level</li>
+        <li>No approval should sit forever</li>
+        <li>Applies to: leaves, timesheets, expense claims, budget requests</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>📋 2. Audit Trail for Every Change</h3>
+      <ul>
+        <li>Who changed it + what was old value + new value + when</li>
+        <li>Currently mentioned only for CEO — must apply to ALL users</li>
+        <li>Cannot be deleted or modified</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>✅ 3. Maker-Checker Model</h3>
+      <ul>
+        <li>One person creates — a DIFFERENT person approves</li>
+        <li>No one person creates AND approves the same transaction</li>
+        <li>Critical for payroll, expense approvals, budget changes</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>🔒 4. Sensitive Data Hidden by Role</h3>
+      <ul>
+        <li>Salary amounts — only HR and CEO can see</li>
+        <li>Bank account numbers — only HR and employee themselves</li>
+        <li>Medical leave reasons — only HR</li>
+        <li>Team Lead must NEVER see salary figures</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>📱 5. Mobile-First Design</h3>
+      <ul>
+        <li>Attendance, leave applications, timesheet, task updates are daily actions</li>
+        <li>Employees want to do these from their phones</li>
+        <li>All core ESS features must work on mobile browsers</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>🔔 6. Actionable Notifications</h3>
+      <ul>
+        <li>Every notification must open the relevant record</li>
+        <li>Or have Approve / Reject button directly in the notification</li>
+        <li>Not just "show a message and make user navigate somewhere"</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>🧪 7. Test / Sandbox Environment</h3>
+      <ul>
+        <li>No configuration changes (leave policy, salary structure, RBAC) should be tested on live system</li>
+        <li>A sandbox environment must exist for testing policy changes</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>📖 8. In-App User Training Guides</h3>
+      <ul>
+        <li>New employees and new HR managers must not need to ask someone how to use system</li>
+        <li>Role-specific guided walkthroughs and help docs inside the ERP</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>↩️ 9. Clear Rollback Procedure</h3>
+      <ul>
+        <li>If payroll is run with wrong data → defined rollback process</li>
+        <li>Who unlocks? Who fixes? Who approves? How are employees notified?</li>
+        <li>No ad-hoc manual corrections</li>
+      </ul>
+    </div>
+    <div class="info-card" style="--card-color:#86efac;border-top:3px solid #86efac">
+      <h3>📤 10. Controlled Data Export</h3>
+      <ul>
+        <li>Not everyone can export all employee data</li>
+        <li>Export permissions must be configured by role</li>
+        <li>All export actions must be logged in audit trail</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="flow-sep"></div>
+  <div class="flow-sub-title">🔐 RBAC — Role Permission Matrix</div>
+  <table class="flow-table">
+    <thead>
+      <tr>
+        <th>Module / Feature</th>
+        <th>System</th>
+        <th>CEO</th>
+        <th>HR</th>
+        <th>Team Lead</th>
+        <th>Employee</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>View Salary Details</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>Own only</td></tr>
+      <tr><td>Run Payroll</td><td>✅</td><td>❌</td><td>✅ (Create)</td><td>❌</td><td>❌</td></tr>
+      <tr><td>Approve Payroll</td><td>✅</td><td>✅</td><td>✅ (Verify)</td><td>❌</td><td>❌</td></tr>
+      <tr><td>View All Employees</td><td>✅</td><td>✅</td><td>✅</td><td>Team only</td><td>❌</td></tr>
+      <tr><td>Approve Leave</td><td>✅</td><td>✅</td><td>✅</td><td>✅ Team</td><td>❌</td></tr>
+      <tr><td>Configure Leave Policy</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>❌</td></tr>
+      <tr><td>Export Employee Data</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>❌</td></tr>
+      <tr><td>View Audit Logs</td><td>✅</td><td>✅</td><td>HR logs</td><td>❌</td><td>❌</td></tr>
+      <tr><td>Manage System Settings</td><td>✅</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+      <tr><td>Create Tasks / Sprints</td><td>✅</td><td>✅</td><td>❌</td><td>✅</td><td>❌</td></tr>
+      <tr><td>Approve Timesheets</td><td>✅</td><td>✅</td><td>Exceptions</td><td>✅ Team</td><td>❌</td></tr>
+      <tr><td>View Bank Details</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>Own only</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</div><!-- end #main -->
+
+<script src="app.js"></script>
+</body>
+</html>

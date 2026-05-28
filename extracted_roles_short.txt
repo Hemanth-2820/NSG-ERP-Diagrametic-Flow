@@ -1,0 +1,186 @@
+=== PDF FILE: roles workflow.pdf ===
+=== TOTAL PAGES: 16 ===
+
+--- PAGE 1 ---
+       
+REAL  ERP  CORE  PRINCIPLE  
+ERP  =  “Controlled  Access  +  Automated  
+Flow”
+ 
+Meaning:  Every  role  ki:  ●  Limited  access  ●  Limited  responsibilities  ●  Approval  hierarchy  ●  Audit  tracking  ●  Data  visibility  control  undali.  Real  ERP  lo:  ❌  “Admin  does  everything”  wrong  ✅  “System  controls  workflows  automatically”  correct  
+1.  👑  CEO  /  FOUNDER  /  SUPER  ADMIN  MAIN  PURPOSE  
+CEO  work:  ●  Company  monitoring  ●  Strategic  decisions  ●  Analytics  ●  High-level  approvals  ●  Company-wide  visibility  CEO  operational  daily  tasks  handle  cheyyakudadhu.  
+✅  CEO  SHOULD  HAVE  ACCESS  
+
+--- PAGE 2 ---
+1.  Company  Analytics  
+CEO  should  see:  ●  Total  employees  ●  Revenue  ●  Expenses  ●  Profit/Loss  ●  Active  projects  ●  Payroll  cost  ●  Client  status  
+Why?  
+Company  health  monitor  cheyyadaniki.  
+2.  Employee  Visibility  
+CEO  can:  ●  View  all  employees  ●  View  departments  ●  View  hierarchy  BUT:  ❌  Daily  HR  operations  cheyyakudadhu.  
+3.  Project  Visibility  
+CEO  should  see:  ●  All  projects  ●  Budgets  ●  Deadlines  ●  Progress  %  
+Why?  
+Company  delivery  status  monitor  cheyyadaniki.  
+4.  High-Level  Approvals  
+CEO  approvals  only  for:  ●  Large  leaves  ●  Promotions  
+
+--- PAGE 3 ---
+●  Salary  hikes  ●  Budget  approvals  ●  Critical  escalations  
+Why?  
+CEO  strategic  approvals  matrame  handle  cheyyali.  
+5.  System  Settings  
+CEO  only  can  manage:  ●  Departments  ●  Roles  ●  RBAC  permissions  ●  Company  profile  ●  Subscription  settings  
+6.  Reports  
+CEO  should  access:  ●  Financial  reports  ●  Productivity  reports  ●  Attrition  reports  ●  Growth  reports  
+❌  CEO  SHOULD  NOT  DO  
+Wrong  flow:  ❌  Approve  every  leave  ❌  Manage  attendance  ❌  Assign  every  task  ❌  Run  payroll  manually  
+✅  CORRECT  CEO  FLOW  
+CEO  ↓  Creates  department  heads  
+
+--- PAGE 4 ---
+↓  Assigns  company  goals  ↓  Monitors  KPIs  ↓  Approves  strategic  decisions  ↓  Receives  escalations  only  
+✅  CEO  DASHBOARD  SHOULD  HAVE  
+Widgets:  
+●  Revenue  graph  ●  Employee  count  ●  Attendance  %  ●  Ongoing  projects  ●  Delayed  projects  ●  Payroll  status  ●  Client  satisfaction  ●  Team  productivity  
+❌  CEO  MISSING  FEATURES  IN  YOUR  
+ERP
+ 
+Missing:  ●  Financial  dashboard  ●  Profit/Loss  analytics  ●  Escalation  dashboard  ●  Client  analytics  ●  Company-wide  calendar  ●  Resource  utilization  tracking  
+2.  󰳖  HR  ROLE  
+
+--- PAGE 5 ---
+MAIN  PURPOSE  
+HR  manages:  ●  Employees  ●  Hiring  ●  Attendance  ●  Payroll  ●  Policies  ●  Compliance  
+✅  HR  SHOULD  HAVE  ACCESS  1.  Employee  Management  
+HR  can:  ●  Add  employees  ●  Edit  profiles  ●  Deactivate  employees  ●  Upload  documents  
+2.  Recruitment  System  
+HR  should:  ●  Post  jobs  ●  Schedule  interviews  ●  Manage  candidates  ●  Send  offer  letters  
+Missing  currently  in  your  ERP.  
+3.  Attendance  Management  
+HR  should  manage:  ●  Attendance  monitoring  ●  Leave  balances  ●  Shift  assignments  
+
+--- PAGE 6 ---
+●  Attendance  regularization  
+4.  Payroll  
+HR:  ●  Prepares  payroll  ●  Verifies  salaries  ●  Generates  payslips  BUT:  Final  approval  may  go  to  Finance/Admin.  
+5.  Employee  Lifecycle  
+HR  handles:  ●  Onboarding  ●  Probation  ●  Confirmation  ●  Resignation  ●  Exit  process  
+6.  Reports  
+HR  should  see:  ●  Attendance  reports  ●  Leave  reports  ●  Hiring  reports  ●  Attrition  reports  
+❌  HR  SHOULD  NOT  HAVE  
+HR  should  NOT:  ❌  Edit  technical  project  tasks  ❌  Access  confidential  finance  data  ❌  Change  RBAC  permissions  
+
+--- PAGE 7 ---
+✅  HR  FLOW  SHOULD  BE  
+Candidate  ↓  Interview  ↓  Selected  ↓  Employee  Created  ↓  Onboarding  ↓  Attendance  &  Payroll  ↓  Performance  Review  ↓  Exit  Management  
+✅  HR  DASHBOARD  SHOULD  HAVE  
+●  Present  employees  ●  Employees  on  leave  ●  Pending  approvals  ●  Payroll  pending  ●  Recruitment  pipeline  ●  Birthdays  ●  New  joiners  ●  Exit  employees  
+❌  BIG  HR  MISSING  FEATURES  
+Missing:  ●  Recruitment  module  ●  Offer  letter  generator  ●  Employee  document  management  ●  Compliance  tracking  ●  Exit  workflow  ●  Asset  assignment  
+
+--- PAGE 8 ---
+3.  󰞵  TEAM  LEAD  (TL)  MAIN  PURPOSE  
+TL  manages:  ●  Team  delivery  ●  Tasks  ●  Sprint  planning  ●  Productivity  
+✅  TL  SHOULD  HAVE  ACCESS  1.  Team  Visibility  
+TL  sees:  ✅  Own  team  only  ✅  Own  project  members  only  NOT  all  employees.  
+2.  Task  Management  
+TL  can:  ●  Create  tasks  ●  Assign  tasks  ●  Review  work  ●  Move  Kanban  stages  
+3.  Sprint  /  Agile  Management  
+TL  manages:  ●  Sprint  planning  ●  Backlog  ●  Deadlines  
+
+--- PAGE 9 ---
+●  Blockers  
+Missing  currently.  
+4.  Leave  &  Timesheet  Approval  
+TL  can:  ●  Approve  team  leaves  ●  Approve  timesheets  ●  Approve  attendance  corrections  
+5.  Project  Tracking  
+TL  handles:  ●  Milestone  tracking  ●  Completion  %  ●  Dependency  management  
+6.  Performance  Tracking  
+TL  monitors:  ●  Employee  productivity  ●  Delayed  tasks  ●  Code  reviews  ●  Quality  metrics  
+❌  TL  SHOULD  NOT  HAVE  
+TL  should  NOT  access:  ❌  Payroll  ❌  Company-wide  attendance  ❌  HR  confidential  data  ❌  Finance  reports  
+
+--- PAGE 10 ---
+✅  TL  FLOW  SHOULD  BE  
+CEO  assigns  project  ↓  TL  plans  sprint  ↓  Creates  tasks  ↓  Assigns  team  ↓  Reviews  work  ↓  Approves  timesheets  ↓  Reports  status  to  CEO  
+✅  TL  DASHBOARD  SHOULD  HAVE  
+●  Team  availability  ●  Sprint  status  ●  Pending  tasks  ●  Delayed  tasks  ●  Pending  approvals  ●  Team  productivity  ●  Bug  reports  
+❌  TL  BIG  MISSING  FEATURES  
+Missing:  ●  Sprint  planning  ●  Agile  boards  ●  QA  review  ●  Dependency  tracking  ●  Resource  planning  ●  Workload  balancing  
+
+--- PAGE 11 ---
+4.  👷  EMPLOYEE  ROLE  MAIN  PURPOSE  
+Employee  responsibility:  ✅  Complete  assigned  work.  
+✅  EMPLOYEE  SHOULD  HAVE  ACCESS  1.  Personal  Dashboard  
+Employee  sees  ONLY:  ●  Own  tasks  ●  Own  attendance  ●  Own  leaves  ●  Own  payroll  
+2.  Task  Updates  
+Employee  can:  ●  Update  task  status  ●  Upload  work  ●  Add  comments  ●  Fill  timesheets  
+3.  Leave  Management  
+Employee  can:  ●  Apply  leave  ●  Check  leave  balance  ●  View  leave  history  
+
+--- PAGE 12 ---
+4.  Attendance  
+Employee  can:  ●  Clock  In  ●  Clock  Out  ●  Raise  regularization  request  
+5.  Payroll  
+Employee  can:  ●  Download  payslips  ●  Download  tax  documents  
+6.  Communication  
+Employee  can  access:  ●  Team  chats  ●  Announcements  ●  Meetings  
+❌  EMPLOYEE  SHOULD  NOT  HAVE  
+Employee  should  NOT  access:  ❌  Other  employee  salaries  ❌  Company  reports  ❌  RBAC  settings  ❌  Confidential  documents  
+✅  EMPLOYEE  FLOW  SHOULD  BE  
+Login  ↓  Clock  In  ↓  Check  Tasks  
+
+--- PAGE 13 ---
+↓  Work  ↓  Update  Tasks  ↓  Submit  Timesheet  ↓  Clock  Out  
+✅  EMPLOYEE  DASHBOARD  SHOULD  
+HAVE
+ 
+●  Today's  tasks  ●  Attendance  status  ●  Leave  balance  ●  Notifications  ●  Team  announcements  ●  Upcoming  deadlines  
+❌  EMPLOYEE  MISSING  FEATURES  
+Missing:  ●  Profile  management  ●  Document  downloads  ●  Asset  requests  ●  Helpdesk  tickets  ●  Expense  reimbursements  
+REAL  ERP  APPROVAL  FLOWS  ✅  LEAVE  FLOW  
+Employee  ↓  TL  Approval  ↓  
+
+--- PAGE 14 ---
+HR  Verification  ↓  CEO  approval  only  if  long  leave  
+✅  PAYROLL  FLOW  
+Attendance  ↓  HR  Verification  ↓  Payroll  Generation  ↓  Finance  Approval  ↓  Employee  Payslip  
+✅  PROJECT  FLOW  
+Client  ↓  CEO  Approval  ↓  TL  Assignment  ↓  Sprint  Planning  ↓  Task  Assignment  ↓  QA  Testing  ↓  Deployment  
+✅  ATTENDANCE  FLOW  
+Employee  Punch  ↓  System  Validation  ↓  TL  Regularization  
+
+--- PAGE 15 ---
+↓  HR  Final  Check  ↓  Payroll  Sync  
+🔥  MOST  IMPORTANT  ENTERPRISE  
+LOGIC
+ DATA  VISIBILITY  CONTROL  
+This  is  biggest  ERP  principle.  
+✅  REAL  DATA  ACCESS  RULES  CEO  
+Can  see  everything.  
+HR  
+Can  see  employee-related  data  only.  
+TL  
+Can  see  only  own  team  &  projects.  
+Employee  
+Can  see  only  own  data.  
+
+--- PAGE 16 ---
+❌  CURRENT  BIGGEST  ISSUE  IN  YOUR  
+ERP
+ 
+Current  system  still:  
+ADMIN-CENTRIC  
+Meaning:  Everything  admin  control  lo  undhi.  
+✅  REAL  ERP  SHOULD  BE  ROLE-ISOLATED  +  PROCESS-DRIVEN  
+Meaning:  ●  Every  role  limited  ●  Every  workflow  automated  ●  Every  action  tracked  ●  Every  approval  controlled  
+MOST  IMPORTANT  MODULES  FOR  
+EACH
+ 
+ROLE
+ 
+  Role  Most  Important  Modules    CEO  Analytics,  Finance,  Reports,  Projects  HR  Employees,  Payroll,  Attendance,  Recruitment  TL  Tasks,  Sprint,  Team,  Projects  Employee  Tasks,  Attendance,  Leaves,  Payslips  
+  
+

@@ -1,0 +1,152 @@
+<USER_REQUEST>
+NSG ERP 
+FLOW ANALYSIS REPORT 
+What is Missing · What is Wrong · What Needs to be Added 
+Confidential  ·  2025 
+HOW TO READ THIS DOCUMENT 
+Every section is divided into 4 simple categories: 
+❌  Missing Steps Steps that are not there but must be added to complete the flow 
+⚠️  Mistakes 
+✅  What to Add 
+Things that are wrong or do not make sense in the current design 
+�
+�  Best Practice 
+New features or flows that must be built 
+Industry standard rules everyone should follow 
+SECTION 1  —  SYSTEM LEVEL  (Before Any User Logs 
+In) 
+These are problems that affect the entire ERP — not just one role. 
+❌  MISSING STEPS 
+• There is no Login flow defined. How does a user get their password on day one? 
+• No Two-Factor Authentication (OTP or 2FA) is mentioned. Any ERP without this is a security risk. 
+• No Forgot Password / Reset Password flow exists. 
+• No session timeout is defined. If a user forgets to log out, what happens? 
+• No First-Time Login experience. When a new employee logs in for the first time, what do they see? 
+What do they fill in first? 
+• No System Setup Checklist for the CEO. Before anyone can use the ERP, the CEO must set up: 
+Company Profile → Departments → Designations → Working Hours → Leave Policy → Salary 
+Structure → then add Employees. This order is not defined anywhere. 
+• No Global Search is mentioned. Users need to search for employees, tasks, and payslips quickly 
+from one place. 
+• No Notification Center is described. What types of alerts exist? Where do users see them? 
+⚠️  MISTAKES 
+• Login and Dashboard are shown as one single step. They are two separate things. There can be 
+warnings or pending actions between them. 
+• RBAC (role permissions) is mentioned as a CEO setting but there is no detail on what can be 
+changed. Can you have a Senior HR with different access than a Junior HR? This is not answered. 
+✅  WHAT TO ADD 
+• Add a proper Login Flow with: Enter Email → Enter P
+<truncated 45216 bytes>
+ Verify bank details 
+❌
+HR CANNOT 
+○ 
+Final financial strategy 
+○ Company budget planning 
+Avi CEO/Finance side.
+📁
+DOCUMENT MANAGEMENTHR manages: 
+○ 
+Certificates 
+○ ID proofs 
+○ Offer letters 
+○ Joining documents 
+○ Contracts 
+✅
+HR CAN 
+○ 
+Upload documents 
+○ Verify documents 
+○ Download documents 
+○ Issue official letters 
+�
+�
+ANNOUNCEMENTS & POLICIESHR company-wide communication handle 
+chesthundi.
+📌
+HR ANNOUNCEMENTS 
+○ 
+Holidays 
+○ Policy updates 
+○ Events 
+○ Salary dates 
+○ Office notices 
+�
+�
+POLICY MANAGEMENTHR manages: 
+○ 
+Attendance policy 
+○ Leave policy 
+○ Dress code 
+○ Company rules 
+○ Conduct guidelines 
+�
+�
+PERFORMANCE MANAGEMENTHR direct ga tasks assign cheyyadu 
+usually.But performance process coordinate chesthundi.
+✅
+HR CAN 
+Schedule appraisals 
+○ 
+○ Track ratings 
+○ Manage review cycles 
+○ Generate performance reports 
+�
+�
+DISCIPLINARY MODULEVery realistic ERP feature.
+✅
+HR CAN 
+○ 
+Issue warnings 
+○ Record violations 
+○ Track complaints 
+○ Handle escalations 
+�
+�
+EXIT / RESIGNATION MANAGEMENTEmployee resign chesthe HR handle 
+chesthundi.
+✅
+HR EXIT PROCESS 
+○ 
+Resignation review 
+○ Exit interview 
+○ Asset return 
+○ Final settlement 
+○ Account closure 
+�
+�
+HR ACCESS CONTROLHR ki:
+✅
+ sensitive employee data visible 
+❌
+company strategic secrets visible kaavuProper separation undali.
+🧠
+DAILY HR FLOW
+🌅
+Morning 
+○ 
+Login 
+○ Attendance alerts check 
+○ Leave approvals 
+○ HR tickets review 
+�
+�
+Midday 
+○ 
+Employee onboarding 
+○ Interviews 
+○ Employee issue handling 
+○ Policy communications 
+�
+�
+Afternoon 
+○ 
+Attendance reports 
+○ Payroll coordination 
+○ Performance tracking 
+�
+�
+ End of Day 
+<truncated 26845 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.

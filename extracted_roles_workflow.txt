@@ -1,0 +1,640 @@
+=== PDF FILE: role wise work flow in detail.pdf ===
+=== TOTAL PAGES: 31 ===
+
+--- PAGE 1 ---
+       
+  
+󰞵  ROLE  1  —  TEAM  LEAD  (TL)  PORTAL  
+FLOW
+ (Complete  Enterprise  Level  —  Simple  &  
+Professional)
+ 
+🎯  TL  MAIN  PURPOSE  
+Employee:  👉  “Na  task  enti?”  HR:  👉  “Employees  management  ela  undi?”  CEO:  👉  “Company  growth  ela  undi?”  
+TL  (Team  Lead):  
+👉  “Na  team  work  proper  ga  complete  avthundha?”  
+🧠  TL  ROLE  EXPLANATION  
+TL  role  anedi:  
+“EXECUTION  MANAGEMENT  LAYER”  
+TL  mainly:  ●  Tasks  assign  chesthadu  
+
+--- PAGE 2 ---
+●  Team  work  monitor  chesthadu  ●  Deadlines  maintain  chesthadu  ●  Blockers  solve  chesthadu  ●  Project  progress  track  chesthadu  ●  Productivity  improve  chesthadu  
+🔥  TL  =  BRIDGE  BETWEEN  󰞵  Employees  ↔  󰞴  Management  
+TL:  ✅  Employee  problems  management  ki  escalate  chesthadu  ✅  Management  targets  employees  ki  explain  chesthadu  
+🔐  TL  ACCESS  LEVEL  
+TL  ki  employee  kanna  ekkuva  access  untadhi.  But:  HR/CEO  full  access  undadhu.  
+✅  TL  CAN  ACCESS  
+●  Own  team  employees  ●  Assigned  projects  ●  Team  attendance  ●  Team  leaves  ●  Tasks  &  sprints  ●  Productivity  reports  ●  Team  communication  
+❌  TL  SHOULD  NOT  ACCESS  
+●  Full  payroll  system  ●  Company  financials  ●  HR  confidential  documents  
+
+--- PAGE 3 ---
+●  System  settings  ●  Audit/security  controls  ●  All  company  employees  
+🏠  TL  DASHBOARD  (Very  Important)  
+TL  dashboard:  
+“TEAM  CONTROL  CENTER”  
+la  undali.  
+📊  TL  DASHBOARD  COMPONENTS  
+👥  TEAM  OVERVIEW  
+TL  can  see:  ●  Total  team  members  ●  Active  today  ●  Absent  employees  ●  Workload  distribution  
+📁  PROJECT  STATUS  
+●  Active  projects  ●  Delayed  projects  ●  Completed  tasks  ●  Pending  tasks  
+
+--- PAGE 4 ---
+⚠  BLOCKERS  &  RISKS  
+●  Overdue  tasks  ●  Deadline  risks  ●  Dependency  blockers  ●  Inactive  employees  
+📈  PRODUCTIVITY  
+●  Employee  performance  ●  Completed  story  points  ●  Sprint  velocity  ●  Team  efficiency  
+📌  APPROVALS  
+●  Leave  approvals  ●  Timesheet  approvals  ●  Task  review  requests  
+👥  TEAM  MANAGEMENT  MODULE  
+TL  ki  only  own  team  visible  untadhi.  
+✅  TL  CAN  DO  
+●  View  team  members  ●  Assign  tasks  ●  Change  priorities  ●  Monitor  workload  ●  Review  progress  ●  Conduct  standups  
+
+--- PAGE 5 ---
+👤  TEAM  MEMBER  PROFILE  
+TL  open  chesthe  visible:  ●  Assigned  tasks  ●  Attendance  summary  ●  Leave  summary  ●  Performance  metrics  ●  Current  workload  
+❌  TL  SHOULD  NOT  SEE  
+●  Employee  salary  ●  Confidential  HR  documents  ●  Company-wide  sensitive  data  
+📁  TASK  MANAGEMENT  (MOST  IMPORTANT  MODULE)  
+TL  portal  lo  core  module.  
+✅  TL  CAN  
+●  Create  tasks  ●  Assign  tasks  ●  Update  deadlines  ●  Change  priorities  ●  Move  task  status  ●  Review  submissions  ●  Reopen  tasks  
+🔄  TASK  FLOW  
+Task  Created  
+
+--- PAGE 6 ---
+⬇  Assigned  to  Employee  ⬇  Employee  Working  ⬇  Review  by  TL  ⬇  Approved  /  Rework  ⬇  Completed  
+📋  TASK  BOARD  TYPES  
+TL  can  use:  ●  Kanban  Board  ●  Sprint  Board  ●  Calendar  View  ●  List  View  
+📌  TASK  STATUS  TYPES  
+●  Pending  ●  In  Progress  ●  Review  ●  Blocked  ●  Completed  
+📁  PROJECT  MANAGEMENT  
+TL  mainly  project  execution  manage  chesthadu.  
+✅  TL  CAN  SEE  
+●  Project  progress  ●  Assigned  employees  ●  Pending  milestones  
+
+--- PAGE 7 ---
+●  Sprint  completion  ●  Deadlines  
+🎯  TL  RESPONSIBILITIES  
+●  Milestone  planning  ●  Sprint  planning  ●  Workload  balancing  ●  Blocker  resolution  ●  Deadline  management  
+🧠  SPRINT  MANAGEMENT  (Very  Realistic  ERP  Feature)  
+Software  company  ERP  lo  compulsory  feature.  
+✅  TL  CAN  
+●  Create  sprint  ●  Assign  story  points  ●  Move  sprint  tasks  ●  Review  sprint  progress  ●  Close  sprint  
+🔄  SPRINT  FLOW  
+Backlog  ⬇  Sprint  Planning  ⬇  Task  Assignment  ⬇  Development  ⬇  
+
+--- PAGE 8 ---
+Testing  /  Review  ⬇  Sprint  Completion  
+⏰  TEAM  ATTENDANCE  MONITORING  
+Employee:  👉  Own  attendance  matrame  chusthadu.  TL:  👉  Team  attendance  overview  monitor  chesthadu.  
+✅  TL  CAN  
+●  See  absent  employees  ●  See  late  logins  ●  Track  work  hours  ●  Approve  timesheets  ●  Monitor  productivity  
+❌  TL  CANNOT  
+●  Modify  payroll  ●  Change  attendance  policies  
+🌴  LEAVE  APPROVAL  FLOW  
+Usually  employee  leave  first  TL  daggariki  vasthundi.  
+✅  TL  CAN  
+●  Approve/reject  short  leaves  ●  Forward  long  leaves  to  HR  ●  Check  team  availability  
+
+--- PAGE 9 ---
+🔄  LEAVE  FLOW  
+Employee  Leave  Request  ⬇  TL  Review  ⬇  Approved  /  Forward  to  HR  
+💬  TEAM  COMMUNICATION  
+TL  communication  system  very  active  untadhi.  
+📌  TL  CHANNELS  
+●  Team  room  ●  Sprint  room  ●  Project  room  ●  Blockers  discussion  
+✅  TL  CAN  
+●  Conduct  meetings  ●  Share  updates  ●  Announce  deadlines  ●  Escalate  issues  
+📊  PERFORMANCE  TRACKING  
+TL  daily  productivity  monitor  chesthadu.  
+
+--- PAGE 10 ---
+✅  TL  CAN  TRACK  
+●  Completed  tasks  ●  Pending  tasks  ●  Coding  hours  ●  Sprint  completion  ●  Quality  issues  ●  Review  comments  
+🎯  TL  PERFORMANCE  ACTIONS  
+●  Appreciate  performers  ●  Identify  weak  areas  ●  Recommend  promotion  ●  Request  training  
+🧾  TIMESHEET  APPROVALS  
+Employee  timesheet  submit  chesthadu.  TL  review  &  approve  chesthadu.  
+✅  TL  CHECKS  
+●  Hours  realistic  aa?  ●  Task  completed  aa?  ●  Productivity  proper  aa?  
+✅  TL  ACTIONS  
+●  Approve  ●  Reject  ●  Ask  correction  
+
+--- PAGE 11 ---
+🚨  ESCALATION  MANAGEMENT  
+TL  execution  layer  kabatti  major  issues  handle  chesthadu.  
+📌  TL  ESCALATES  TO  
+●  HR  ●  Project  Manager  ●  CEO  (rare  cases)  
+🚨  ESCALATION  EXAMPLES  
+●  Employee  issues  ●  Missed  deadlines  ●  Technical  blockers  ●  Resource  shortages  
+📈  REPORTS  
+TL  reports  mostly  team  productivity  based.  
+📋  TL  REPORTS  
+●  Sprint  reports  ●  Workload  reports  ●  Task  completion  reports  ●  Team  efficiency  reports  ●  Overtime  reports  
+🧠  DAILY  TL  FLOW  
+
+--- PAGE 12 ---
+🌅  Morning  
+●  Login  ●  Team  attendance  check  ●  Standup  meeting  ●  Task  priorities  review  
+💻  Work  Phase  
+●  Assign  tasks  ●  Resolve  blockers  ●  Review  progress  ●  Coordinate  with  teams  
+📊  Afternoon  
+●  Sprint  review  ●  Approvals  ●  Productivity  monitoring  
+🌙  End  of  Day  
+●  Review  pending  tasks  ●  Team  updates  ●  Tomorrow  planning  
+🧱  TL  SIDEBAR  STRUCTURE  
+
+--- PAGE 13 ---
+📌  Dashboard  
+●  Team  Overview  ●  Productivity  
+👥  Team  
+●  Team  Members  ●  Workload  
+📁  Tasks  
+●  Task  Board  ●  Sprint  Board  ●  Reviews  
+📁  Projects  
+●  Active  Projects  ●  Milestones  
+⏰  Attendance  
+●  Team  Attendance  ●  Timesheets  
+🌴  Leaves  
+●  Leave  Requests  ●  Team  Availability  
+
+--- PAGE 14 ---
+💬  Communication  
+●  Team  Chat  ●  Meetings  ●  Announcements  
+📈  Reports  
+●  Productivity  ●  Sprint  Reports  ●  Team  Analytics  
+●
+ 
+󰳖  ROLE  2  —  HR  PORTAL  FLOW
+ 
+(Complete
+ 
+Enterprise
+ 
+Level
+ 
+—
+ 
+Simple
+ 
+&
+ 
+Professional)
+ 
+🎯  HR  MAIN  PURPOSE
+ 
+HR
+ 
+portal
+ 
+anedi:
+ 
+“PEOPLE
+ 
+MANAGEMENT
+ 
+SYSTEM”
+ 
+HR
+ 
+company
+ 
+lo
+ 
+employees
+ 
+related
+ 
+complete
+ 
+management
+ 
+handle
+ 
+chesthundi.
+ 
+🧠  HR  MAIN  RESPONSIBILITIES
+ 
+HR
+ 
+manage
+ 
+chesthundi:
+ ○  Hiring  ○  Onboarding  
+
+--- PAGE 15 ---
+○  Attendance  ○  Leaves  ○  Employee  records  ○  Policies  ○  Payroll  coordination  ○  Performance  process  ○  Resignations  
+󰞴  SIMPLE  UNDERSTANDING 󰞵  EmployeeOwn  work  manage  chesthadu 󰞴  
+HREmployees
+ 
+ni
+ 
+manage
+ 
+chesthundi
+👑
+ 
+CEOCompany
+ 
+motham
+ 
+monitor
+ 
+chesthadu
+🔐  HR  ACCESS  LEVELHR  ki  employee  kanna  ekkuva  access  untadhi.But:  
+CEO/Admin
+ 
+full
+ 
+control
+ 
+undadhu.
+✅  HR  CAN  ACCESS  
+○
+ 
+All  employees  ○  Attendance  system  ○  Leave  management  ○  Recruitment  ○  Payroll  coordination  ○  Employee  documents  ○  Performance  records  ○  Policies  ○  Announcements  
+❌  HR  SHOULD  NOT  ACCESS  
+○
+ 
+Full  company  finance  analytics  ○  CEO  confidential  reports  ○  System  architecture  controls  ○  Security  infrastructure  ○  Audit  log  deletion  permissions  
+🏠  HR  DASHBOARD(Very  Important)HR  dashboard  employee  dashboard  laga  
+undakudadhu.It
+ 
+should
+ 
+look
+ 
+like:“WORKFORCE
+ 
+CONTROL
+ 
+CENTER”
+📊  HR  DASHBOARD  COMPONENTS
+👥  EMPLOYEE  OVERVIEWHR  can  see:  
+○
+ 
+Total  employees  ○  Active  employees  ○  New  joiners  ○  Resignations  ○  Departments  count  
+
+--- PAGE 16 ---
+⏰  ATTENDANCE  OVERVIEW  
+○
+ 
+Absent  employees  ○  Late  logins  ○  Low  attendance  alerts  ○  Work-hour  violations  
+🌴  LEAVE  SUMMARY  
+○
+ 
+Pending  leave  approvals  ○  Leave  trends  ○  Excessive  leave  alerts  
+💰  PAYROLL  ALERTS  
+○
+ 
+Missing  bank  details  ○  Payroll  pending  actions  ○  Reimbursement  requests  
+📌  HR  TASKS  
+○
+ 
+Interviews  scheduled  ○  Onboarding  pending  ○  Document  verification  ○  Probation  reviews  
+👥  EMPLOYEE  MANAGEMENT  MODULEMost  important  HR  module.
+✅  HR  CAN  DO  
+○
+ 
+Add  employee  ○  Edit  employee  ○  Deactivate  employee  ○  Transfer  department  ○  Assign  reporting  manager  ○  Upload  employee  documents  ○  Verify  employee  data  
+👤  EMPLOYEE  PROFILE  INSIDE  HRHR  employee  profile  open  chesthe:Tabs:  
+○
+ 
+Personal  info  ○  Work  info  ○  Attendance  ○  Leaves  ○  Payroll  summary  ○  Documents  ○  Performance  
+
+--- PAGE 17 ---
+○  Disciplinary  actions  
+󰳕  RECRUITMENT  /  HIRING  MODULEVery  important  HR  feature.
+✅  HR  CAN  
+○
+ 
+Create  job  openings  ○  Manage  applicants  ○  Schedule  interviews  ○  Shortlist  candidates  ○  Send  offer  letters  ○  Approve/reject  candidates  
+🔄  HIRING  FLOWJob  Opening  
+⬇
+ 
+Applications
+ 
+⬇
+ 
+Shortlisting
+ 
+⬇
+ 
+Interview
+ 
+⬇
+ 
+Selection
+ 
+⬇
+ 
+Offer
+ 
+Letter
+ 
+⬇
+ 
+Joining
+🆕  ONBOARDING  SYSTEMEmployee  join  ayyaka  HR  onboarding  handle  
+chesthundi.
+✅  ONBOARDING  TASKS  
+○
+ 
+Document  collection  ○  ID  creation  ○  Email/account  setup  ○  Policy  training  ○  Department  assignment  
+📋  ONBOARDING  CHECKLIST  
+○
+ 
+Aadhaar/PAN  verification  ○  Offer  acceptance  ○  Laptop  assignment  ○  Email  setup  ○  Team  allocation  ○  HR  orientation  
+
+--- PAGE 18 ---
+⏰  ATTENDANCE  MANAGEMENTEmployee:  
+Own
+ 
+attendance
+ 
+matrame
+ 
+chusthadu.HR:
+ 
+Company
+ 
+attendance
+ 
+system
+ 
+motham
+ 
+monitor
+ 
+chesthundi.
+✅  HR  CAN  
+○
+ 
+See  all  attendance  ○  Correct  attendance  ○  Approve  correction  requests  ○  Monitor  overtime  ○  Track  late  arrivals  ○  Generate  attendance  reports  
+📊  ATTENDANCE  ANALYTICS  
+○
+ 
+Attendance  heatmaps  ○  Absentee  trends  ○  Department  attendance  %  ○  Overtime  analytics  
+🌴  LEAVE  MANAGEMENTVery  important  HR  responsibility.
+✅  HR  CAN  
+○
+ 
+Approve/reject  leaves  ○  Define  leave  policies  ○  Assign  leave  balances  ○  Monitor  leave  abuse  ○  Create  holidays  calendar  
+📌  LEAVE  TYPES  
+○
+ 
+Sick  leave  ○  Casual  leave  ○  Paid  leave  ○  Maternity  leave  ○  Emergency  leave  
+💰  PAYROLL  COORDINATION ⚠  Important:HR  full  finance  control  kaadu.But  
+payroll
+ 
+process
+ 
+coordinate
+ 
+chesthundi.
+✅  HR  CAN  
+○
+ 
+Verify  salary  structure  ○  Manage  payroll  records  ○  Approve  reimbursements  ○  Process  bonuses  
+
+--- PAGE 19 ---
+○  Verify  bank  details  
+❌  HR  CANNOT  
+○
+ 
+Final  financial  strategy  ○  Company  budget  planning  Avi  CEO/Finance  side.
+📁  DOCUMENT  MANAGEMENTHR  manages:  
+○
+ 
+Certificates  ○  ID  proofs  ○  Offer  letters  ○  Joining  documents  ○  Contracts  
+✅  HR  CAN  
+○
+ 
+Upload  documents  ○  Verify  documents  ○  Download  documents  ○  Issue  official  letters  
+📢  ANNOUNCEMENTS  &  POLICIESHR  company-wide  communication  handle  
+chesthundi.
+📌  HR  ANNOUNCEMENTS  
+○
+ 
+Holidays  ○  Policy  updates  ○  Events  ○  Salary  dates  ○  Office  notices  
+📜  POLICY  MANAGEMENTHR  manages:  
+○
+ 
+Attendance  policy  ○  Leave  policy  ○  Dress  code  ○  Company  rules  ○  Conduct  guidelines  
+📈  PERFORMANCE  MANAGEMENTHR  direct  ga  tasks  assign  cheyyadu  
+usually.But
+ 
+performance
+ 
+process
+ 
+coordinate
+ 
+chesthundi.
+✅  HR  CAN  
+
+--- PAGE 20 ---
+○
+ 
+Schedule  appraisals  ○  Track  ratings  ○  Manage  review  cycles  ○  Generate  performance  reports  
+🚨  DISCIPLINARY  MODULEVery  realistic  ERP  feature.
+✅  HR  CAN  
+○
+ 
+Issue  warnings  ○  Record  violations  ○  Track  complaints  ○  Handle  escalations  
+🚪  EXIT  /  RESIGNATION  MANAGEMENTEmployee  resign  chesthe  HR  handle  
+chesthundi.
+✅  HR  EXIT  PROCESS  
+○
+ 
+Resignation  review  ○  Exit  interview  ○  Asset  return  ○  Final  settlement  ○  Account  closure  
+🔐  HR  ACCESS  CONTROLHR  ki: ✅  sensitive  employee  data  visible  
+❌
+ 
+company
+ 
+strategic
+ 
+secrets
+ 
+visible
+ 
+kaavuProper
+ 
+separation
+ 
+undali.
+🧠  DAILY  HR  FLOW
+🌅  Morning  
+○
+ 
+Login  ○  Attendance  alerts  check  ○  Leave  approvals  ○  HR  tickets  review  
+👥  Midday  
+○
+ 
+Employee  onboarding  ○  Interviews  ○  Employee  issue  handling  ○  Policy  communications  
+📊  Afternoon  
+
+--- PAGE 21 ---
+○
+ 
+Attendance  reports  ○  Payroll  coordination  ○  Performance  tracking  
+🌙  End  of  Day  
+○
+ 
+Pending  approvals  clear  ○  HR  reports  generate  ○  Next-day  planning  
+🧱  HR  SIDEBAR  STRUCTURE
+📌  Dashboard  
+○
+ 
+HR  Overview  ○  Alerts  
+👥  Employees  
+○
+ 
+Employee  Directory  ○  Departments  ○  Employee  Profiles  
+󰳕  Recruitment  
+○
+ 
+Job  Openings  ○  Applicants  ○  Interviews  
+⏰  Attendance  
+○
+ 
+Attendance  Reports  ○  Corrections  ○  Overtime  
+🌴  Leaves  
+○
+ 
+Leave  Requests  ○  Leave  Policies  ○  Holidays  
+💰  Payroll  
+○
+ 
+Payroll  Summary  ○  Bonuses  ○  Reimbursements  
+
+--- PAGE 22 ---
+📁  Documents  
+○
+ 
+Employee  Docs  ○  Policies  ○  Offer  Letters  
+📈  Performance  
+○
+ 
+Reviews  ○  Ratings  ○  Appraisals  
+🚪  Exit  Management  
+○
+ 
+Resignations  ○  Exit  Interviews  ○  Final  Settlement  
+  
+👑  CEO  /  FOUNDER  /  SUPER  ADMIN  ERP  FLOW  
+(Simple  &  Clear  Explanation)  
+🎯  CEO  ROLE  MAIN  PURPOSE  
+CEO  work  enti?  ❌  Daily  small  tasks  kaadu  ✅  Company  motham  monitor  cheyyadam  CEO  mainly:  ●  company  growth  ●  revenue  ●  projects  ●  employees  ●  approvals  ●  analytics  ●  business  decisions  ivi  chusthadu.  
+
+--- PAGE 23 ---
+🧠  SIMPLE  UNDERSTANDING  󰞵  Employee  
+Work  chesthadu  
+󰞴  TL  /  HR  
+Team  ni  manage  chestharu  
+👑  CEO  
+Company  motham  correct  ga  nadusthundha  ani  monitor  chesthadu  
+🔐  CEO  ACCESS  LEVEL  
+CEO  ki  almost  full  access  untadhi.  But  CEO:  ❌  attendance  mark  cheyyadu  ❌  daily  leave  approve  cheyyadu  ❌  tasks  assign  cheyyadu  Avi  HR/TL  work.  CEO  only:  ✅  monitor  ✅  approve  ✅  analyze  ✅  control  
+🏠  CEO  DASHBOARD  (Most  Important  Page)  
+Dashboard  open  chesthe  company  full  status  kanipinchali.  
+📊  COMPANY  ANALYTICS  
+
+--- PAGE 24 ---
+CEO  chusedi:  ●  Total  employees  ●  Active  employees  ●  Departments  ●  Active  projects  ●  Completed  projects  ●  Delayed  projects  ●  Company  growth  %  
+💰  FINANCIAL  OVERVIEW  
+CEO  ki  money  details  visible  untayi.  Example:  ●  Total  revenue  ●  Monthly  revenue  ●  Expenses  ●  Profit/Loss  ●  Payroll  expenses  ●  Pending  client  payments  
+📈  PRODUCTIVITY  METRICS  
+Company  performance  details.  Example:  ●  Top  performers  ●  Low  performers  ●  Attendance  %  ●  Project  completion  rate  ●  Department  productivity  
+🚨  ALERTS  &  RISKS  
+Problems  automatic  ga  show  avvali.  Example:  ●  Delayed  projects  ●  Payroll  pending  ●  Security  issues  ●  Policy  violations  ●  Employee  attrition  risk  
+
+--- PAGE 25 ---
+📅  APPROVALS  SECTION  
+CEO  approve  cheyyalsina  things:  ●  Hiring  approvals  ●  Salary  hikes  ●  Budget  approvals  ●  High-level  leave  approvals  ●  Resignation  approvals  
+⚡  QUICK  ACTIONS  
+CEO  direct  ga:  ✅  announcement  send  cheyyachu  ✅  reports  generate  cheyyachu  ✅  meetings  schedule  cheyyachu  ✅  approvals  approve/reject  cheyyachu  
+👥  EMPLOYEE  MANAGEMENT  
+CEO  can  see:  ●  All  employees  ●  Salaries  ●  Departments  ●  Performance  ●  Joining  history  
+✅  CEO  CAN  DO  
+●  View  employee  profile  ●  Suspend  employee  ●  Activate/deactivate  employee  ●  Promote  employee  ●  Transfer  department  ●  Assign  department  head  
+
+--- PAGE 26 ---
+❌  CEO  SHOULD  NOT  DO  
+●  Mark  attendance  ●  Update  timesheets  ●  Daily  HR  operations  
+🏢  DEPARTMENT  MANAGEMENT  
+CEO  can  monitor:  ●  HR  department  ●  Development  team  ●  Marketing  ●  Sales  ●  Finance  ●  Support  Each  department  lo:  ●  Team  members  ●  Targets  ●  Performance  ●  Ongoing  work  
+📁  PROJECT  MANAGEMENT  
+CEO  ki  ALL  projects  visible  untayi.  
+CEO  CAN  SEE  
+●  Project  progress  ●  Team  members  ●  Budget  ●  Deadlines  ●  Risks  ●  Client  status  
+
+--- PAGE 27 ---
+✅  CEO  PROJECT  ACTIONS  
+●  Approve  project  ●  Archive  project  ●  Extend  deadline  ●  Assign  manager  ●  Review  reports  
+💬  COMMUNICATION  SYSTEM  
+CEO  can:  ✅  Send  company  announcements  ✅  Send  emergency  alerts  ✅  Conduct  leadership  meetings  
+🔒  SPECIAL  CEO  CHANNELS  
+●  Leadership  room  ●  Finance  room  ●  Directors  room  ●  Confidential  approvals  
+💰  PAYROLL  &  FINANCE  
+CEO  ki  finance  full  visibility  untadhi.  
+CEO  CAN  SEE  
+●  Employee  salaries  ●  Incentives  ●  Payroll  reports  ●  Tax  reports  
+
+--- PAGE 28 ---
+●  Company  expenses  
+✅  CEO  FINANCE  APPROVALS  
+●  Salary  hikes  ●  Bonuses  ●  Budget  approvals  ●  Reimbursements  
+📈  PERFORMANCE  MANAGEMENT  
+CEO  can  monitor:  ●  KPI  analytics  ●  Employee  ratings  ●  Team  productivity  ●  Performance  trends  
+✅  CEO  CAN  APPROVE  
+●  Promotions  ●  Appraisals  ●  Rewards  ●  Performance  actions  
+🧾  REPORTS  &  ANALYTICS  
+Very  important  module.  CEO  download  cheyyachu:  ●  Attendance  reports  ●  Payroll  reports  ●  Hiring  reports  ●  Financial  reports  ●  Project  reports  Charts  &  graphs  kuda  untayi.  
+
+--- PAGE 29 ---
+🔐  AUDIT  LOGS  (VERY  IMPORTANT)  
+Idi  company  transparency  kosam.  Track  chesthundi:  ●  Evaru  login  ayyaru  ●  Evaru  salary  change  chesaru  ●  Evaru  leave  approve  chesaru  ●  Evaru  project  delete  chesaru  Meaning:  System  lo  every  action  record  avvali.  
+⚙  SETTINGS  &  ACCESS  CONTROL  
+CEO  can:  ✅  Create  roles  ✅  Assign  permissions  ✅  Activate/deactivate  modules  ✅  Configure  system  settings  ✅  Manage  security  settings  
+🌅  CEO  DAILY  FLOW  Morning  
+●  Login  ●  Dashboard  check  ●  Revenue  check  ●  Alerts  review  
+Midday  
+●  Meetings  ●  Department  review  
+
+--- PAGE 30 ---
+●  Approvals  check  ●  Project  updates  
+Evening  
+●  Financial  review  ●  Hiring  decisions  ●  Strategy  planning  
+End  of  Day  
+●  Pending  approvals  clear  ●  Company  summary  check  ●  Next-day  planning  
+🔥  IMPORTANT  ERP  PRINCIPLE  Employee  Portal  
+Looks  like:  ●  task  system  ●  work  portal  
+CEO  Portal  
+Should  look  like:  ●  command  center  ●  analytics  dashboard  ●  monitoring  system  ●  decision  center  
+🧱  CEO  SIDEBAR  STRUCTURE  📌  Main  
+●  Dashboard  ●  Analytics  
+
+--- PAGE 31 ---
+●  Reports  
+👥  People  
+●  Employees  ●  Departments  ●  Hiring  ●  Performance  
+📁  Operations  
+●  Projects  ●  Clients  ●  Approvals  
+💰  Finance  
+●  Payroll  ●  Revenue  ●  Expenses  ●  Budgets  
+💬  Communication  
+●  Announcements  ●  Meetings  ●  Leadership  Chat  
+🔐  Security  
+●  Audit  Logs  ●  Access  Control  ●  System  Settings  
+ 
+ 
+ 
+ 
+ 
+
