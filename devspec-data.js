@@ -22,9 +22,9 @@ const devSpecDatabase = {
         { name: "Attendance Heatmap Widget", type: "Heatmap Grid", props: "date × department matrix, color coded by attendance %" }
       ],
       dbSchema: [
-        { table: "kpi_snapshots", fields: ["id","snapshot_date","total_headcount","monthly_payroll_cost","active_projects","open_escalations","created_at"], types: ["PK","DATE","INT","DECIMAL(12,2)","INT","INT","DATETIME"] },
-        { table: "escalation_queue", fields: ["id","source_module","source_record_id","triggered_by","triggered_at","severity","status","assigned_to","resolved_at"], types: ["PK","VARCHAR(50)","INT","FK→users","DATETIME","ENUM(CRITICAL,HIGH,MEDIUM)","ENUM(OPEN,RESOLVED)","FK→users","DATETIME"] },
-        { table: "notifications", fields: ["id","user_id","type","message","link","is_read","created_at"], types: ["PK","FK→users","VARCHAR(50)","TEXT","VARCHAR(255)","BOOL","DATETIME"] }
+        { table: "kpi_snapshots", fields: ["id", "snapshot_date", "total_headcount", "monthly_payroll_cost", "active_projects", "open_escalations", "created_at"], types: ["PK", "DATE", "INT", "DECIMAL(12,2)", "INT", "INT", "DATETIME"] },
+        { table: "escalation_queue", fields: ["id", "source_module", "source_record_id", "triggered_by", "triggered_at", "severity", "status", "assigned_to", "resolved_at"], types: ["PK", "VARCHAR(50)", "INT", "FK→users", "DATETIME", "ENUM(CRITICAL,HIGH,MEDIUM)", "ENUM(OPEN,RESOLVED)", "FK→users", "DATETIME"] },
+        { table: "notifications", fields: ["id", "user_id", "type", "message", "link", "is_read", "created_at"], types: ["PK", "FK→users", "VARCHAR(50)", "TEXT", "VARCHAR(255)", "BOOL", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/ceo/dashboard/kpis", desc: "Fetch live KPI snapshot — headcount, payroll cost, active projects, open escalations" },
@@ -59,11 +59,11 @@ const devSpecDatabase = {
         { name: "Holiday Calendar Upload", type: "Calendar View + CSV Import", props: "holiday_date, holiday_name, holiday_type (national/optional), applicable_states[]" }
       ],
       dbSchema: [
-        { table: "company_profile", fields: ["id","name","logo_url","gst_number","cin","registered_address","financial_year_start","default_currency","updated_by","updated_at"], types: ["PK","VARCHAR(255)","VARCHAR(500)","VARCHAR(20)","VARCHAR(25)","TEXT","TINYINT(1-12)","VARCHAR(5)","FK→users","DATETIME"] },
-        { table: "departments", fields: ["id","name","code","parent_id","dept_head_id","is_active","created_at"], types: ["PK","VARCHAR(100)","VARCHAR(20)","FK→departments","FK→users","BOOL","DATETIME"] },
-        { table: "designations", fields: ["id","name","grade_level","department_id","reports_to_id","is_active"], types: ["PK","VARCHAR(100)","TINYINT","FK→departments","FK→designations","BOOL"] },
-        { table: "shifts", fields: ["id","name","start_time","end_time","grace_minutes","work_days","is_default","is_active"], types: ["PK","VARCHAR(50)","TIME","TIME","TINYINT","JSON[]","BOOL","BOOL"] },
-        { table: "holidays", fields: ["id","holiday_date","name","type","applicable_states","created_by"], types: ["PK","DATE","VARCHAR(100)","ENUM(national,optional)","JSON[]","FK→users"] }
+        { table: "company_profile", fields: ["id", "name", "logo_url", "gst_number", "cin", "registered_address", "financial_year_start", "default_currency", "updated_by", "updated_at"], types: ["PK", "VARCHAR(255)", "VARCHAR(500)", "VARCHAR(20)", "VARCHAR(25)", "TEXT", "TINYINT(1-12)", "VARCHAR(5)", "FK→users", "DATETIME"] },
+        { table: "departments", fields: ["id", "name", "code", "parent_id", "dept_head_id", "is_active", "created_at"], types: ["PK", "VARCHAR(100)", "VARCHAR(20)", "FK→departments", "FK→users", "BOOL", "DATETIME"] },
+        { table: "designations", fields: ["id", "name", "grade_level", "department_id", "reports_to_id", "is_active"], types: ["PK", "VARCHAR(100)", "TINYINT", "FK→departments", "FK→designations", "BOOL"] },
+        { table: "shifts", fields: ["id", "name", "start_time", "end_time", "grace_minutes", "work_days", "is_default", "is_active"], types: ["PK", "VARCHAR(50)", "TIME", "TIME", "TINYINT", "JSON[]", "BOOL", "BOOL"] },
+        { table: "holidays", fields: ["id", "holiday_date", "name", "type", "applicable_states", "created_by"], types: ["PK", "DATE", "VARCHAR(100)", "ENUM(national,optional)", "JSON[]", "FK→users"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/company/profile", desc: "Fetch company profile details" },
@@ -100,9 +100,9 @@ const devSpecDatabase = {
         { name: "Delegation Settings Form", type: "Form + Date Picker", props: "delegator (FK→users), delegate (FK→users), from_date, to_date, scope (ALL/specific module list[])" }
       ],
       dbSchema: [
-        { table: "employees", fields: ["id","emp_id","user_id","department_id","designation_id","manager_id","employment_type","join_date","status","probation_end_date","created_by"], types: ["PK","VARCHAR(20) UNIQUE","FK→users","FK→departments","FK→designations","FK→employees","ENUM(full_time,part_time,contract)","DATE","ENUM(active,inactive,on_notice)","DATE","FK→users"] },
-        { table: "rbac_permissions", fields: ["id","role","module","can_view","can_edit","can_approve","can_export"], types: ["PK","ENUM(ceo,hr,tl,emp)","VARCHAR(50)","BOOL","BOOL","BOOL","BOOL"] },
-        { table: "delegations", fields: ["id","delegator_id","delegate_id","from_date","to_date","scope_modules","is_active","created_by"], types: ["PK","FK→users","FK→users","DATE","DATE","JSON[]","BOOL","FK→users"] }
+        { table: "employees", fields: ["id", "emp_id", "user_id", "department_id", "designation_id", "manager_id", "employment_type", "join_date", "status", "probation_end_date", "created_by"], types: ["PK", "VARCHAR(20) UNIQUE", "FK→users", "FK→departments", "FK→designations", "FK→employees", "ENUM(full_time,part_time,contract)", "DATE", "ENUM(active,inactive,on_notice)", "DATE", "FK→users"] },
+        { table: "rbac_permissions", fields: ["id", "role", "module", "can_view", "can_edit", "can_approve", "can_export"], types: ["PK", "ENUM(ceo,hr,tl,emp)", "VARCHAR(50)", "BOOL", "BOOL", "BOOL", "BOOL"] },
+        { table: "delegations", fields: ["id", "delegator_id", "delegate_id", "from_date", "to_date", "scope_modules", "is_active", "created_by"], types: ["PK", "FK→users", "FK→users", "DATE", "DATE", "JSON[]", "BOOL", "FK→users"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/employees?dept=&status=&search=", desc: "Fetch paginated employee directory with filters" },
@@ -137,10 +137,10 @@ const devSpecDatabase = {
         { name: "Predictive BI Cost Chart", type: "Line Chart + Forecast Panel", props: "12-month payroll trend, projected_cost next 3 months factoring proposed increments, attrition_risk heatmap by dept" }
       ],
       dbSchema: [
-        { table: "salary_structures", fields: ["id","name","department_id","is_default","components","created_by","created_at"], types: ["PK","VARCHAR(100)","FK→departments","BOOL","JSON[]","FK→users","DATETIME"] },
-        { table: "salary_components", fields: ["id","structure_id","name","type","calc_type","value","is_taxable","is_payslip_visible"], types: ["PK","FK→salary_structures","VARCHAR(100)","ENUM(fixed,variable,statutory)","ENUM(flat,percentage)","DECIMAL(10,2)","BOOL","BOOL"] },
-        { table: "budget_requests", fields: ["id","dept_id","requested_by","amount","purpose","status","ceo_comment","approved_at","created_at"], types: ["PK","FK→departments","FK→users","DECIMAL(12,2)","TEXT","ENUM(pending,approved,rejected)","TEXT","DATETIME","DATETIME"] },
-        { table: "statutory_filings", fields: ["id","type","period","due_date","challan_amount","status","filed_by","filed_at","proof_url"], types: ["PK","ENUM(PF,ESIC,PT,TDS)","VARCHAR(10)","DATE","DECIMAL(12,2)","ENUM(pending,filed,overdue)","FK→users","DATETIME","VARCHAR(500)"] }
+        { table: "salary_structures", fields: ["id", "name", "department_id", "is_default", "components", "created_by", "created_at"], types: ["PK", "VARCHAR(100)", "FK→departments", "BOOL", "JSON[]", "FK→users", "DATETIME"] },
+        { table: "salary_components", fields: ["id", "structure_id", "name", "type", "calc_type", "value", "is_taxable", "is_payslip_visible"], types: ["PK", "FK→salary_structures", "VARCHAR(100)", "ENUM(fixed,variable,statutory)", "ENUM(flat,percentage)", "DECIMAL(10,2)", "BOOL", "BOOL"] },
+        { table: "budget_requests", fields: ["id", "dept_id", "requested_by", "amount", "purpose", "status", "ceo_comment", "approved_at", "created_at"], types: ["PK", "FK→departments", "FK→users", "DECIMAL(12,2)", "TEXT", "ENUM(pending,approved,rejected)", "TEXT", "DATETIME", "DATETIME"] },
+        { table: "statutory_filings", fields: ["id", "type", "period", "due_date", "challan_amount", "status", "filed_by", "filed_at", "proof_url"], types: ["PK", "ENUM(PF,ESIC,PT,TDS)", "VARCHAR(10)", "DATE", "DECIMAL(12,2)", "ENUM(pending,filed,overdue)", "FK→users", "DATETIME", "VARCHAR(500)"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/finance/salary-structures", desc: "Fetch all salary structure templates" },
@@ -176,7 +176,7 @@ const devSpecDatabase = {
         { name: "Policy Change Reviewer", type: "Diff Viewer Panel", props: "old_value vs new_value highlighted diff, proposed_by, effective_date, [Approve] [Reject]" }
       ],
       dbSchema: [
-        { table: "approval_requests", fields: ["id","type","source_module","source_record_id","requested_by","submitted_at","status","actioned_by","actioned_at","comment","escalation_level"], types: ["PK","ENUM(payroll,budget,resignation,policy,leave,expense)","VARCHAR(50)","INT","FK→users","DATETIME","ENUM(pending,approved,rejected,escalated)","FK→users","DATETIME","TEXT","TINYINT"] }
+        { table: "approval_requests", fields: ["id", "type", "source_module", "source_record_id", "requested_by", "submitted_at", "status", "actioned_by", "actioned_at", "comment", "escalation_level"], types: ["PK", "ENUM(payroll,budget,resignation,policy,leave,expense)", "VARCHAR(50)", "INT", "FK→users", "DATETIME", "ENUM(pending,approved,rejected,escalated)", "FK→users", "DATETIME", "TEXT", "TINYINT"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/approvals?type=&status=pending", desc: "Fetch CEO approval inbox filtered by type" },
@@ -206,8 +206,8 @@ const devSpecDatabase = {
         { name: "Sprint Overview Dashboard", type: "Kanban Columns (role: read-only for CEO)", props: "columns: To Do | In Progress | In Review | Done — with story point counters and velocity chart" }
       ],
       dbSchema: [
-        { table: "projects", fields: ["id","name","client","department_id","tl_id","budget","budget_used","status","start_date","deadline","ceo_signoff_at","created_at"], types: ["PK","VARCHAR(200)","VARCHAR(200)","FK→departments","FK→users","DECIMAL(12,2)","DECIMAL(12,2)","ENUM(active,completed,on_hold,cancelled)","DATE","DATE","DATETIME","DATETIME"] },
-        { table: "project_milestones", fields: ["id","project_id","title","due_date","status","completed_at"], types: ["PK","FK→projects","VARCHAR(200)","DATE","ENUM(pending,completed,overdue)","DATETIME"] }
+        { table: "projects", fields: ["id", "name", "client", "department_id", "tl_id", "budget", "budget_used", "status", "start_date", "deadline", "ceo_signoff_at", "created_at"], types: ["PK", "VARCHAR(200)", "VARCHAR(200)", "FK→departments", "FK→users", "DECIMAL(12,2)", "DECIMAL(12,2)", "ENUM(active,completed,on_hold,cancelled)", "DATE", "DATE", "DATETIME", "DATETIME"] },
+        { table: "project_milestones", fields: ["id", "project_id", "title", "due_date", "status", "completed_at"], types: ["PK", "FK→projects", "VARCHAR(200)", "DATE", "ENUM(pending,completed,overdue)", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/projects?status=&dept=", desc: "Fetch all projects with status filters" },
@@ -237,8 +237,8 @@ const devSpecDatabase = {
         { name: "Export & Schedule Button", type: "Button + Modal", props: "download now or schedule recurring email delivery (daily/weekly/monthly)" }
       ],
       dbSchema: [
-        { table: "report_schedules", fields: ["id","report_type","frequency","recipients","last_sent_at","next_send_at","created_by"], types: ["PK","VARCHAR(50)","ENUM(daily,weekly,monthly)","JSON[]","DATETIME","DATETIME","FK→users"] },
-        { table: "report_exports", fields: ["id","report_type","parameters","export_format","generated_by","generated_at","file_url"], types: ["PK","VARCHAR(50)","JSON","ENUM(PDF,CSV,XLSX)","FK→users","DATETIME","VARCHAR(500)"] }
+        { table: "report_schedules", fields: ["id", "report_type", "frequency", "recipients", "last_sent_at", "next_send_at", "created_by"], types: ["PK", "VARCHAR(50)", "ENUM(daily,weekly,monthly)", "JSON[]", "DATETIME", "DATETIME", "FK→users"] },
+        { table: "report_exports", fields: ["id", "report_type", "parameters", "export_format", "generated_by", "generated_at", "file_url"], types: ["PK", "VARCHAR(50)", "JSON", "ENUM(PDF,CSV,XLSX)", "FK→users", "DATETIME", "VARCHAR(500)"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/reports/headcount?dept=&from=&to=", desc: "Headcount report with joining and exit trends" },
@@ -271,10 +271,10 @@ const devSpecDatabase = {
         { name: "External Audit Portal Access Manager", type: "User Table + Invite Form", props: "auditor_email, access_scope(TDS_records/PF_filings/payslips), valid_from, valid_to, [Revoke Access]" }
       ],
       dbSchema: [
-        { table: "audit_logs", fields: ["id","user_id","action_type","module","record_id","old_value","new_value","ip_address","created_at"], types: ["PK","FK→users","VARCHAR(50)","VARCHAR(50)","INT","JSON","JSON","VARCHAR(45)","DATETIME"] },
-        { table: "system_config", fields: ["key","value","updated_by","updated_at"], types: ["VARCHAR(100) PK","TEXT","FK→users","DATETIME"] },
-        { table: "notification_rules", fields: ["id","event_trigger","channel","recipient_role","delay_minutes","is_active"], types: ["PK","VARCHAR(100)","ENUM(email,in_app,whatsapp)","ENUM(ceo,hr,tl,emp)","TINYINT","BOOL"] },
-        { table: "external_auditors", fields: ["id","email","access_scope","valid_from","valid_to","invited_by","is_active"], types: ["PK","VARCHAR(255)","JSON[]","DATE","DATE","FK→users","BOOL"] }
+        { table: "audit_logs", fields: ["id", "user_id", "action_type", "module", "record_id", "old_value", "new_value", "ip_address", "created_at"], types: ["PK", "FK→users", "VARCHAR(50)", "VARCHAR(50)", "INT", "JSON", "JSON", "VARCHAR(45)", "DATETIME"] },
+        { table: "system_config", fields: ["key", "value", "updated_by", "updated_at"], types: ["VARCHAR(100) PK", "TEXT", "FK→users", "DATETIME"] },
+        { table: "notification_rules", fields: ["id", "event_trigger", "channel", "recipient_role", "delay_minutes", "is_active"], types: ["PK", "VARCHAR(100)", "ENUM(email,in_app,whatsapp)", "ENUM(ceo,hr,tl,emp)", "TINYINT", "BOOL"] },
+        { table: "external_auditors", fields: ["id", "email", "access_scope", "valid_from", "valid_to", "invited_by", "is_active"], types: ["PK", "VARCHAR(255)", "JSON[]", "DATE", "DATE", "FK→users", "BOOL"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/settings/audit-logs?module=&user=&from=&to=", desc: "Fetch immutable audit log entries. No write endpoints — append-only." },
@@ -306,8 +306,8 @@ const devSpecDatabase = {
         { name: "Announcements History Feed", type: "Card Feed List", props: "title, posted_at, posted_by, target_scope, read_receipt_summary, [View Details]" }
       ],
       dbSchema: [
-        { table: "announcements", fields: ["id","title","body","target_scope","priority","scheduled_at","published_at","created_by"], types: ["PK","VARCHAR(255)","TEXT","JSON(all/dept_ids[]/desig_ids[])","ENUM(normal,urgent)","DATETIME","DATETIME","FK→users"] },
-        { table: "announcement_receipts", fields: ["id","announcement_id","user_id","read_at"], types: ["PK","FK→announcements","FK→users","DATETIME"] }
+        { table: "announcements", fields: ["id", "title", "body", "target_scope", "priority", "scheduled_at", "published_at", "created_by"], types: ["PK", "VARCHAR(255)", "TEXT", "JSON(all/dept_ids[]/desig_ids[])", "ENUM(normal,urgent)", "DATETIME", "DATETIME", "FK→users"] },
+        { table: "announcement_receipts", fields: ["id", "announcement_id", "user_id", "read_at"], types: ["PK", "FK→announcements", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/announcements", desc: "Create and publish announcement. Body: { title, body, target_scope, priority, scheduled_at? }" },
@@ -334,9 +334,9 @@ const devSpecDatabase = {
         { name: "Milestones Board", type: "Kanban (Q1/Q2/Q3/Q4 columns)", props: "milestone cards with completion status, linked OKR, owner, due_date" }
       ],
       dbSchema: [
-        { table: "okr_objectives", fields: ["id","title","description","quarter","year","owner_id","status","created_at"], types: ["PK","VARCHAR(255)","TEXT","TINYINT(1-4)","YEAR","FK→users","ENUM(on_track,at_risk,behind,completed)","DATETIME"] },
-        { table: "okr_key_results", fields: ["id","objective_id","title","target_value","current_value","unit","owner_id","due_date"], types: ["PK","FK→okr_objectives","VARCHAR(255)","DECIMAL(10,2)","DECIMAL(10,2)","VARCHAR(50)","FK→users","DATE"] },
-        { table: "okr_sprint_links", fields: ["id","key_result_id","sprint_id","linked_by","linked_at"], types: ["PK","FK→okr_key_results","FK→sprints","FK→users","DATETIME"] }
+        { table: "okr_objectives", fields: ["id", "title", "description", "quarter", "year", "owner_id", "status", "created_at"], types: ["PK", "VARCHAR(255)", "TEXT", "TINYINT(1-4)", "YEAR", "FK→users", "ENUM(on_track,at_risk,behind,completed)", "DATETIME"] },
+        { table: "okr_key_results", fields: ["id", "objective_id", "title", "target_value", "current_value", "unit", "owner_id", "due_date"], types: ["PK", "FK→okr_objectives", "VARCHAR(255)", "DECIMAL(10,2)", "DECIMAL(10,2)", "VARCHAR(50)", "FK→users", "DATE"] },
+        { table: "okr_sprint_links", fields: ["id", "key_result_id", "sprint_id", "linked_by", "linked_at"], types: ["PK", "FK→okr_key_results", "FK→sprints", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/okrs?quarter=&year=", desc: "Fetch all OKRs with progress for selected quarter" },
@@ -364,9 +364,9 @@ const devSpecDatabase = {
         { name: "Meeting Recordings Archive", type: "Table List", props: "meeting_name, date, duration, participants, recording_url (access-controlled), [Download]" }
       ],
       dbSchema: [
-        { table: "chat_messages", fields: ["id","room_id","sender_id","message","attachment_url","is_read","sent_at"], types: ["PK","FK→chat_rooms","FK→users","TEXT","VARCHAR(500)","BOOL","DATETIME"] },
-        { table: "chat_rooms", fields: ["id","name","type","department_id","created_by","is_active"], types: ["PK","VARCHAR(100)","ENUM(direct,department,group)","FK→departments","FK→users","BOOL"] },
-        { table: "video_sessions", fields: ["id","room_name","host_id","start_time","end_time","participants","recording_url","guest_token"], types: ["PK","VARCHAR(100)","FK→users","DATETIME","DATETIME","JSON[]","VARCHAR(500)","VARCHAR(100)"] }
+        { table: "chat_messages", fields: ["id", "room_id", "sender_id", "message", "attachment_url", "is_read", "sent_at"], types: ["PK", "FK→chat_rooms", "FK→users", "TEXT", "VARCHAR(500)", "BOOL", "DATETIME"] },
+        { table: "chat_rooms", fields: ["id", "name", "type", "department_id", "created_by", "is_active"], types: ["PK", "VARCHAR(100)", "ENUM(direct,department,group)", "FK→departments", "FK→users", "BOOL"] },
+        { table: "video_sessions", fields: ["id", "room_name", "host_id", "start_time", "end_time", "participants", "recording_url", "guest_token"], types: ["PK", "VARCHAR(100)", "FK→users", "DATETIME", "DATETIME", "JSON[]", "VARCHAR(500)", "VARCHAR(100)"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/chat/rooms", desc: "Fetch all accessible chat rooms for logged-in user" },
@@ -403,7 +403,7 @@ const devSpecDatabase = {
         { name: "Grievance SLA Watchdog", type: "Alert List", props: "ticket_id, employee, days_open, SLA_status(within/breached), [Resolve] CTA — red border if breached" }
       ],
       dbSchema: [
-        { table: "hr_dashboard_summary", fields: ["id","snapshot_date","open_onboardings","pending_exits","active_recruitments","unresolved_grievances"], types: ["PK","DATE","INT","INT","INT","INT"] }
+        { table: "hr_dashboard_summary", fields: ["id", "snapshot_date", "open_onboardings", "pending_exits", "active_recruitments", "unresolved_grievances"], types: ["PK", "DATE", "INT", "INT", "INT", "INT"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/hr/dashboard/summary", desc: "Fetch HR dashboard action counts and SLA watchdog items" },
@@ -430,9 +430,9 @@ const devSpecDatabase = {
         { name: "Rejection Pipeline", type: "Filtered List", props: "rejected candidates with rejection_reason, [Reconsider] option within 30 days" }
       ],
       dbSchema: [
-        { table: "candidates", fields: ["id","name","email","phone","role_applied","source","resume_url","current_stage","created_at"], types: ["PK","VARCHAR(100)","VARCHAR(255)","VARCHAR(20)","VARCHAR(100)","ENUM(referral,job_board,linkedin,direct)","VARCHAR(500)","ENUM(applied,screening,interview,offer,joined,rejected)","DATETIME"] },
-        { table: "interview_schedules", fields: ["id","candidate_id","interviewer_id","scheduled_at","mode","video_room_token","feedback","outcome"], types: ["PK","FK→candidates","FK→users","DATETIME","ENUM(in_person,video)","VARCHAR(100)","TEXT","ENUM(pending,pass,fail)"] },
-        { table: "offer_letters", fields: ["id","candidate_id","template_id","offer_data","status","sent_at","accepted_at","signed_url"], types: ["PK","FK→candidates","FK→offer_templates","JSON","ENUM(draft,sent,accepted,rejected)","DATETIME","DATETIME","VARCHAR(500)"] }
+        { table: "candidates", fields: ["id", "name", "email", "phone", "role_applied", "source", "resume_url", "current_stage", "created_at"], types: ["PK", "VARCHAR(100)", "VARCHAR(255)", "VARCHAR(20)", "VARCHAR(100)", "ENUM(referral,job_board,linkedin,direct)", "VARCHAR(500)", "ENUM(applied,screening,interview,offer,joined,rejected)", "DATETIME"] },
+        { table: "interview_schedules", fields: ["id", "candidate_id", "interviewer_id", "scheduled_at", "mode", "video_room_token", "feedback", "outcome"], types: ["PK", "FK→candidates", "FK→users", "DATETIME", "ENUM(in_person,video)", "VARCHAR(100)", "TEXT", "ENUM(pending,pass,fail)"] },
+        { table: "offer_letters", fields: ["id", "candidate_id", "template_id", "offer_data", "status", "sent_at", "accepted_at", "signed_url"], types: ["PK", "FK→candidates", "FK→offer_templates", "JSON", "ENUM(draft,sent,accepted,rejected)", "DATETIME", "DATETIME", "VARCHAR(500)"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/recruitment/candidates?stage=", desc: "Fetch candidates filtered by pipeline stage" },
@@ -464,8 +464,8 @@ const devSpecDatabase = {
         { name: "Probation Tracker", type: "List with countdown", props: "employee_name, joining_date, probation_end_date, days_remaining, L&D_completion status, [Confirm] [Extend] [Terminate]" }
       ],
       dbSchema: [
-        { table: "employee_documents", fields: ["id","employee_id","doc_type","file_url","uploaded_at","verified_by","verified_at","status"], types: ["PK","FK→employees","ENUM(pan,aadhaar,degree,bank_proof,offer_letter)","VARCHAR(500)","DATETIME","FK→users","DATETIME","ENUM(pending,verified,rejected)"] },
-        { table: "probation_records", fields: ["id","employee_id","start_date","end_date","status","extended_to","actioned_by","notes"], types: ["PK","FK→employees","DATE","DATE","ENUM(ongoing,confirmed,extended,terminated)","DATE","FK→users","TEXT"] }
+        { table: "employee_documents", fields: ["id", "employee_id", "doc_type", "file_url", "uploaded_at", "verified_by", "verified_at", "status"], types: ["PK", "FK→employees", "ENUM(pan,aadhaar,degree,bank_proof,offer_letter)", "VARCHAR(500)", "DATETIME", "FK→users", "DATETIME", "ENUM(pending,verified,rejected)"] },
+        { table: "probation_records", fields: ["id", "employee_id", "start_date", "end_date", "status", "extended_to", "actioned_by", "notes"], types: ["PK", "FK→employees", "DATE", "DATE", "ENUM(ongoing,confirmed,extended,terminated)", "DATE", "FK→users", "TEXT"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/employees", desc: "Fetch employee directory with filters" },
@@ -496,10 +496,10 @@ const devSpecDatabase = {
         { name: "E-Signature Portal", type: "PDF Viewer + DocuSign/Adobe Integration", props: "document_name, signatory, status(pending/signed/expired), [Resend Request]" }
       ],
       dbSchema: [
-        { table: "onboarding_templates", fields: ["id","name","department_id","tasks"], types: ["PK","VARCHAR(100)","FK→departments","JSON[]"] },
-        { table: "onboarding_instances", fields: ["id","employee_id","template_id","started_at","completed_at","status"], types: ["PK","FK→employees","FK→onboarding_templates","DATETIME","DATETIME","ENUM(in_progress,completed,overdue)"] },
-        { table: "onboarding_tasks", fields: ["id","instance_id","task_name","assigned_to","due_date","is_mandatory","requires_esign","completed_at","status"], types: ["PK","FK→onboarding_instances","VARCHAR(200)","FK→users","DATE","BOOL","BOOL","DATETIME","ENUM(pending,completed,overdue)"] },
-        { table: "esignature_requests", fields: ["id","employee_id","document_name","document_url","signed_url","status","sent_at","signed_at"], types: ["PK","FK→employees","VARCHAR(200)","VARCHAR(500)","VARCHAR(500)","ENUM(pending,signed,expired)","DATETIME","DATETIME"] }
+        { table: "onboarding_templates", fields: ["id", "name", "department_id", "tasks"], types: ["PK", "VARCHAR(100)", "FK→departments", "JSON[]"] },
+        { table: "onboarding_instances", fields: ["id", "employee_id", "template_id", "started_at", "completed_at", "status"], types: ["PK", "FK→employees", "FK→onboarding_templates", "DATETIME", "DATETIME", "ENUM(in_progress,completed,overdue)"] },
+        { table: "onboarding_tasks", fields: ["id", "instance_id", "task_name", "assigned_to", "due_date", "is_mandatory", "requires_esign", "completed_at", "status"], types: ["PK", "FK→onboarding_instances", "VARCHAR(200)", "FK→users", "DATE", "BOOL", "BOOL", "DATETIME", "ENUM(pending,completed,overdue)"] },
+        { table: "esignature_requests", fields: ["id", "employee_id", "document_name", "document_url", "signed_url", "status", "sent_at", "signed_at"], types: ["PK", "FK→employees", "VARCHAR(200)", "VARCHAR(500)", "VARCHAR(500)", "ENUM(pending,signed,expired)", "DATETIME", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/onboarding/instances", desc: "Create onboarding instance for a new employee. Auto-assigns tasks from template. Body: { employee_id, template_id }" },
@@ -529,8 +529,8 @@ const devSpecDatabase = {
         { name: "Shift Roster Manager", type: "Calendar + Assignment Table", props: "shift dropdown per employee per week, bulk assign option, conflict detection (overlapping shifts)" }
       ],
       dbSchema: [
-        { table: "attendance_logs", fields: ["id","employee_id","date","clock_in","clock_out","work_mode","is_late","gps_lat_in","gps_lng_in","gps_lat_out","gps_lng_out","exception_flag"], types: ["PK","FK→employees","DATE","DATETIME","DATETIME","ENUM(office,wfh,field)","BOOL","DECIMAL(10,8)","DECIMAL(11,8)","DECIMAL(10,8)","DECIMAL(11,8)","ENUM(none,late,missed_punchout,early_exit)"] },
-        { table: "attendance_corrections", fields: ["id","employee_id","correction_date","requested_clock_in","requested_clock_out","reason","photo_url","status","reviewed_by","reviewed_at"], types: ["PK","FK→employees","DATE","DATETIME","DATETIME","TEXT","VARCHAR(500)","ENUM(pending,approved,rejected)","FK→users","DATETIME"] }
+        { table: "attendance_logs", fields: ["id", "employee_id", "date", "clock_in", "clock_out", "work_mode", "is_late", "gps_lat_in", "gps_lng_in", "gps_lat_out", "gps_lng_out", "exception_flag"], types: ["PK", "FK→employees", "DATE", "DATETIME", "DATETIME", "ENUM(office,wfh,field)", "BOOL", "DECIMAL(10,8)", "DECIMAL(11,8)", "DECIMAL(10,8)", "DECIMAL(11,8)", "ENUM(none,late,missed_punchout,early_exit)"] },
+        { table: "attendance_corrections", fields: ["id", "employee_id", "correction_date", "requested_clock_in", "requested_clock_out", "reason", "photo_url", "status", "reviewed_by", "reviewed_at"], types: ["PK", "FK→employees", "DATE", "DATETIME", "DATETIME", "TEXT", "VARCHAR(500)", "ENUM(pending,approved,rejected)", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/attendance?dept=&from=&to=", desc: "Fetch attendance register for a department and date range" },
@@ -559,9 +559,9 @@ const devSpecDatabase = {
         { name: "Year-End Reset Panel", type: "Config Form + Preview", props: "lapse_types[], carryover_cap, encashment_calc_preview, [Execute Reset] button with confirmation modal" }
       ],
       dbSchema: [
-        { table: "leave_policies", fields: ["id","type","accrual_rule","max_balance","carryover_days","encashable_days","applicable_after_probation","is_active"], types: ["PK","ENUM(CL,SL,EL,ML,PL,CompOff)","ENUM(monthly,yearly,onetime)","TINYINT","TINYINT","TINYINT","BOOL","BOOL"] },
-        { table: "leave_balances", fields: ["id","employee_id","leave_type","total_days","used_days","available_days","year"], types: ["PK","FK→employees","VARCHAR(10)","DECIMAL(5,1)","DECIMAL(5,1)","DECIMAL(5,1)","YEAR"] },
-        { table: "leave_requests", fields: ["id","employee_id","leave_type","from_date","to_date","days","reason","status","tl_approved_at","hr_approved_at","approved_by"], types: ["PK","FK→employees","VARCHAR(10)","DATE","DATE","DECIMAL(5,1)","TEXT","ENUM(pending,tl_approved,hr_approved,rejected,cancelled)","DATETIME","DATETIME","FK→users"] }
+        { table: "leave_policies", fields: ["id", "type", "accrual_rule", "max_balance", "carryover_days", "encashable_days", "applicable_after_probation", "is_active"], types: ["PK", "ENUM(CL,SL,EL,ML,PL,CompOff)", "ENUM(monthly,yearly,onetime)", "TINYINT", "TINYINT", "TINYINT", "BOOL", "BOOL"] },
+        { table: "leave_balances", fields: ["id", "employee_id", "leave_type", "total_days", "used_days", "available_days", "year"], types: ["PK", "FK→employees", "VARCHAR(10)", "DECIMAL(5,1)", "DECIMAL(5,1)", "DECIMAL(5,1)", "YEAR"] },
+        { table: "leave_requests", fields: ["id", "employee_id", "leave_type", "from_date", "to_date", "days", "reason", "status", "tl_approved_at", "hr_approved_at", "approved_by"], types: ["PK", "FK→employees", "VARCHAR(10)", "DATE", "DATE", "DECIMAL(5,1)", "TEXT", "ENUM(pending,tl_approved,hr_approved,rejected,cancelled)", "DATETIME", "DATETIME", "FK→users"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/leave/policies", desc: "Fetch all leave type policies" },
@@ -594,11 +594,11 @@ const devSpecDatabase = {
         { name: "TDS Declaration Viewer", type: "Table + Document Preview", props: "employee, declaration_type(80C/HRA/LIC), declared_amount, proof_status(pending/verified), impact_on_tds amount" }
       ],
       dbSchema: [
-        { table: "payroll_runs", fields: ["id","month","year","status","maker_id","maker_signed_at","checker_id","checker_signed_at","bank_transfer_at"], types: ["PK","TINYINT","YEAR","ENUM(draft,maker_signed,checker_approved,bank_transferred)","FK→users","DATETIME","FK→users","DATETIME","DATETIME"] },
-        { table: "payslips", fields: ["id","payroll_run_id","employee_id","gross","deductions","net","pdf_url","delivered_at"], types: ["PK","FK→payroll_runs","FK→employees","DECIMAL(12,2)","JSON","DECIMAL(12,2)","VARCHAR(500)","DATETIME"] },
-        { table: "salary_loans", fields: ["id","employee_id","loan_amount","emi_amount","tenure","disbursed_at","outstanding_balance","status"], types: ["PK","FK→employees","DECIMAL(10,2)","DECIMAL(10,2)","TINYINT","DATETIME","DECIMAL(10,2)","ENUM(active,closed)"] },
-        { table: "expense_claims", fields: ["id","employee_id","claim_date","amount","category","receipt_url","tl_approval","hr_approval","payroll_run_id","status"], types: ["PK","FK→employees","DATE","DECIMAL(10,2)","VARCHAR(50)","VARCHAR(500)","ENUM(pending,approved,rejected)","ENUM(pending,approved)","FK→payroll_runs","ENUM(pending,reimbursed,added_to_payslip)"] },
-        { table: "tds_declarations", fields: ["id","employee_id","financial_year","declaration_type","declared_amount","proof_url","verified_by","verified_at"], types: ["PK","FK→employees","VARCHAR(10)","ENUM(80C,HRA,80D,LIC,NPS)","DECIMAL(10,2)","VARCHAR(500)","FK→users","DATETIME"] }
+        { table: "payroll_runs", fields: ["id", "month", "year", "status", "maker_id", "maker_signed_at", "checker_id", "checker_signed_at", "bank_transfer_at"], types: ["PK", "TINYINT", "YEAR", "ENUM(draft,maker_signed,checker_approved,bank_transferred)", "FK→users", "DATETIME", "FK→users", "DATETIME", "DATETIME"] },
+        { table: "payslips", fields: ["id", "payroll_run_id", "employee_id", "gross", "deductions", "net", "pdf_url", "delivered_at"], types: ["PK", "FK→payroll_runs", "FK→employees", "DECIMAL(12,2)", "JSON", "DECIMAL(12,2)", "VARCHAR(500)", "DATETIME"] },
+        { table: "salary_loans", fields: ["id", "employee_id", "loan_amount", "emi_amount", "tenure", "disbursed_at", "outstanding_balance", "status"], types: ["PK", "FK→employees", "DECIMAL(10,2)", "DECIMAL(10,2)", "TINYINT", "DATETIME", "DECIMAL(10,2)", "ENUM(active,closed)"] },
+        { table: "expense_claims", fields: ["id", "employee_id", "claim_date", "amount", "category", "receipt_url", "tl_approval", "hr_approval", "payroll_run_id", "status"], types: ["PK", "FK→employees", "DATE", "DECIMAL(10,2)", "VARCHAR(50)", "VARCHAR(500)", "ENUM(pending,approved,rejected)", "ENUM(pending,approved)", "FK→payroll_runs", "ENUM(pending,reimbursed,added_to_payslip)"] },
+        { table: "tds_declarations", fields: ["id", "employee_id", "financial_year", "declaration_type", "declared_amount", "proof_url", "verified_by", "verified_at"], types: ["PK", "FK→employees", "VARCHAR(10)", "ENUM(80C,HRA,80D,LIC,NPS)", "DECIMAL(10,2)", "VARCHAR(500)", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/payroll/runs", desc: "Initialize a new payroll run for a month. Body: { month, year }" },
@@ -635,9 +635,9 @@ const devSpecDatabase = {
         { name: "Promotion Flow Tracker", type: "List + Approval Chain", props: "employee, current_designation, proposed_designation, TL_recommendation, HR_review, CEO_approval badge" }
       ],
       dbSchema: [
-        { table: "appraisal_cycles", fields: ["id","name","period","start_date","end_date","self_deadline","tl_review_deadline","status"], types: ["PK","VARCHAR(100)","ENUM(annual,bi_annual,quarterly)","DATE","DATE","DATE","DATE","ENUM(draft,active,completed)"] },
-        { table: "appraisal_scorecards", fields: ["id","cycle_id","employee_id","reviewer_id","performance_band","ratings","comments","submitted_at"], types: ["PK","FK→appraisal_cycles","FK→employees","FK→users","ENUM(A,B,C,D)","JSON","TEXT","DATETIME"] },
-        { table: "increment_proposals", fields: ["id","cycle_id","employee_id","current_ctc","proposed_ctc","increment_pct","effective_date","status","approved_by"], types: ["PK","FK→appraisal_cycles","FK→employees","DECIMAL(10,2)","DECIMAL(10,2)","DECIMAL(5,2)","DATE","ENUM(draft,pending_ceo,approved,rejected)","FK→users"] }
+        { table: "appraisal_cycles", fields: ["id", "name", "period", "start_date", "end_date", "self_deadline", "tl_review_deadline", "status"], types: ["PK", "VARCHAR(100)", "ENUM(annual,bi_annual,quarterly)", "DATE", "DATE", "DATE", "DATE", "ENUM(draft,active,completed)"] },
+        { table: "appraisal_scorecards", fields: ["id", "cycle_id", "employee_id", "reviewer_id", "performance_band", "ratings", "comments", "submitted_at"], types: ["PK", "FK→appraisal_cycles", "FK→employees", "FK→users", "ENUM(A,B,C,D)", "JSON", "TEXT", "DATETIME"] },
+        { table: "increment_proposals", fields: ["id", "cycle_id", "employee_id", "current_ctc", "proposed_ctc", "increment_pct", "effective_date", "status", "approved_by"], types: ["PK", "FK→appraisal_cycles", "FK→employees", "DECIMAL(10,2)", "DECIMAL(10,2)", "DECIMAL(5,2)", "DATE", "ENUM(draft,pending_ceo,approved,rejected)", "FK→users"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/appraisals/cycles", desc: "Create new appraisal cycle. Body: { name, period, start_date, end_date, deadlines }" },
@@ -666,8 +666,8 @@ const devSpecDatabase = {
         { name: "NOC Generation", type: "Document Template + E-Sign", props: "auto-filled NOC template with employee details, last_date, HR_signature (digital), [Send to Employee]" }
       ],
       dbSchema: [
-        { table: "resignations", fields: ["id","employee_id","submitted_at","last_working_day","notice_period_days","reason","status","approved_by","approved_at"], types: ["PK","FK→employees","DATETIME","DATE","TINYINT","TEXT","ENUM(pending,approved,early_relief_requested,completed)","FK→users","DATETIME"] },
-        { table: "fnf_settlements", fields: ["id","resignation_id","earned_salary","leave_encashment","pending_reimbursements","loan_deductions","gratuity","net_amount","status","paid_at"], types: ["PK","FK→resignations","DECIMAL(10,2)","DECIMAL(10,2)","DECIMAL(10,2)","DECIMAL(10,2)","DECIMAL(10,2)","DECIMAL(10,2)","ENUM(computed,approved,paid)","DATETIME"] }
+        { table: "resignations", fields: ["id", "employee_id", "submitted_at", "last_working_day", "notice_period_days", "reason", "status", "approved_by", "approved_at"], types: ["PK", "FK→employees", "DATETIME", "DATE", "TINYINT", "TEXT", "ENUM(pending,approved,early_relief_requested,completed)", "FK→users", "DATETIME"] },
+        { table: "fnf_settlements", fields: ["id", "resignation_id", "earned_salary", "leave_encashment", "pending_reimbursements", "loan_deductions", "gratuity", "net_amount", "status", "paid_at"], types: ["PK", "FK→resignations", "DECIMAL(10,2)", "DECIMAL(10,2)", "DECIMAL(10,2)", "DECIMAL(10,2)", "DECIMAL(10,2)", "DECIMAL(10,2)", "ENUM(computed,approved,paid)", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/hr/exits?status=", desc: "Fetch resignations filtered by status" },
@@ -696,7 +696,7 @@ const devSpecDatabase = {
         { name: "Compliance Report Builder", type: "Form + Preview", props: "compliance_type(PF/ESIC/TDS), period_selector, auto-generated challan summary, [Export Signed PDF]" }
       ],
       dbSchema: [
-        { table: "attrition_records", fields: ["id","employee_id","exit_date","reason","tenure_months","department_id","was_voluntary"], types: ["PK","FK→employees","DATE","TEXT","TINYINT","FK→departments","BOOL"] }
+        { table: "attrition_records", fields: ["id", "employee_id", "exit_date", "reason", "tenure_months", "department_id", "was_voluntary"], types: ["PK", "FK→employees", "DATE", "TEXT", "TINYINT", "FK→departments", "BOOL"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/hr/reports/attrition?from=&to=&dept=", desc: "Fetch attrition report data" },
@@ -744,8 +744,8 @@ const devSpecDatabase = {
         { name: "Probation L&D Lock Indicator", type: "Status Badge on Probation Panel", props: "Shows L&D completion as prerequisite gate — probation confirm button disabled until all required tracks passed" }
       ],
       dbSchema: [
-        { table: "training_tracks", fields: ["id","name","department_id","is_mandatory_for_new_joiners","modules"], types: ["PK","VARCHAR(100)","FK→departments","BOOL","JSON[]"] },
-        { table: "employee_training_progress", fields: ["id","employee_id","track_id","modules_completed","quiz_score","passed","completed_at"], types: ["PK","FK→employees","FK→training_tracks","TINYINT","DECIMAL(5,2)","BOOL","DATETIME"] }
+        { table: "training_tracks", fields: ["id", "name", "department_id", "is_mandatory_for_new_joiners", "modules"], types: ["PK", "VARCHAR(100)", "FK→departments", "BOOL", "JSON[]"] },
+        { table: "employee_training_progress", fields: ["id", "employee_id", "track_id", "modules_completed", "quiz_score", "passed", "completed_at"], types: ["PK", "FK→employees", "FK→training_tracks", "TINYINT", "DECIMAL(5,2)", "BOOL", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/lnd/tracks", desc: "Create new training track. Body: { name, department_id, modules[], is_mandatory }" },
@@ -771,7 +771,7 @@ const devSpecDatabase = {
         { name: "Direct Messages", type: "DM Chat Panel", props: "search user, open DM thread, file sharing, read receipts" }
       ],
       dbSchema: [
-        { table: "chat_rooms", fields: ["id","name","type","department_id","created_by","is_active"], types: ["PK","VARCHAR(100)","ENUM(direct,department,group,interview)","FK→departments","FK→users","BOOL"] }
+        { table: "chat_rooms", fields: ["id", "name", "type", "department_id", "created_by", "is_active"], types: ["PK", "VARCHAR(100)", "ENUM(direct,department,group,interview)", "FK→departments", "FK→users", "BOOL"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/video/sessions/interview", desc: "Create interview video room. Returns guest_token for candidate. Body: { candidate_id, interviewer_id, scheduled_at }" }
@@ -799,7 +799,7 @@ const devSpecDatabase = {
         { name: "Today's Absent Alert", type: "Alert Card List", props: "absent team members without approved leave — [Notify HR] CTA for unexplained absences" }
       ],
       dbSchema: [
-        { table: "team_presence", fields: ["id","employee_id","team_id","status","updated_at"], types: ["PK","FK→employees","FK→teams","ENUM(online,wfh,on_leave,absent,offline)","DATETIME"] }
+        { table: "team_presence", fields: ["id", "employee_id", "team_id", "status", "updated_at"], types: ["PK", "FK→employees", "FK→teams", "ENUM(online,wfh,on_leave,absent,offline)", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/tl/dashboard/team-presence?team_id=", desc: "Fetch real-time team presence status" },
@@ -825,8 +825,8 @@ const devSpecDatabase = {
         { name: "Skill Matrix Table", type: "Employee × Skill Grid", props: "skill_name (React/Node/AWS/Python/SQL), proficiency (1-5 rating) — sortable to find best fit for task assignment" }
       ],
       dbSchema: [
-        { table: "team_members", fields: ["id","team_id","employee_id","role_in_team","joined_team_at"], types: ["PK","FK→teams","FK→employees","VARCHAR(50)","DATE"] },
-        { table: "skill_matrix", fields: ["id","employee_id","skill_name","proficiency_level","verified_by","verified_at"], types: ["PK","FK→employees","VARCHAR(100)","TINYINT(1-5)","FK→users","DATETIME"] }
+        { table: "team_members", fields: ["id", "team_id", "employee_id", "role_in_team", "joined_team_at"], types: ["PK", "FK→teams", "FK→employees", "VARCHAR(50)", "DATE"] },
+        { table: "skill_matrix", fields: ["id", "employee_id", "skill_name", "proficiency_level", "verified_by", "verified_at"], types: ["PK", "FK→employees", "VARCHAR(100)", "TINYINT(1-5)", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/tl/team/:team_id/members", desc: "Fetch team members with current task and utilization" },
@@ -854,8 +854,8 @@ const devSpecDatabase = {
         { name: "Milestones Timeline", type: "Gantt-style Timeline", props: "milestone_name, due_date, status, progress_bar, linked_tasks count" }
       ],
       dbSchema: [
-        { table: "sprints", fields: ["id","project_id","name","goal","start_date","end_date","story_points_target","story_points_completed","status","okr_key_result_id"], types: ["PK","FK→projects","VARCHAR(200)","TEXT","DATE","DATE","TINYINT","TINYINT","ENUM(planning,active,completed,cancelled)","FK→okr_key_results"] },
-        { table: "sprint_tasks", fields: ["id","sprint_id","title","description","assignee_id","story_points","priority","status","pr_url","blocked_reason","created_by"], types: ["PK","FK→sprints","VARCHAR(200)","TEXT","FK→users","TINYINT","ENUM(low,medium,high,critical)","ENUM(todo,in_progress,code_review,testing,done)","VARCHAR(500)","TEXT","FK→users"] }
+        { table: "sprints", fields: ["id", "project_id", "name", "goal", "start_date", "end_date", "story_points_target", "story_points_completed", "status", "okr_key_result_id"], types: ["PK", "FK→projects", "VARCHAR(200)", "TEXT", "DATE", "DATE", "TINYINT", "TINYINT", "ENUM(planning,active,completed,cancelled)", "FK→okr_key_results"] },
+        { table: "sprint_tasks", fields: ["id", "sprint_id", "title", "description", "assignee_id", "story_points", "priority", "status", "pr_url", "blocked_reason", "created_by"], types: ["PK", "FK→sprints", "VARCHAR(200)", "TEXT", "FK→users", "TINYINT", "ENUM(low,medium,high,critical)", "ENUM(todo,in_progress,code_review,testing,done)", "VARCHAR(500)", "TEXT", "FK→users"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/tl/projects?status=active", desc: "Fetch TL's active projects" },
@@ -886,7 +886,7 @@ const devSpecDatabase = {
         { name: "PR Review Gates Panel", type: "PR List + Review Action", props: "task_title, pr_url, author, opened_at, hours_since_open (red if >24h), [Approve PR] [Request Changes]" }
       ],
       dbSchema: [
-        { table: "task_reviews", fields: ["id","task_id","reviewer_id","pr_url","review_status","review_comment","reviewed_at"], types: ["PK","FK→sprint_tasks","FK→users","VARCHAR(500)","ENUM(pending,approved,changes_requested)","TEXT","DATETIME"] }
+        { table: "task_reviews", fields: ["id", "task_id", "reviewer_id", "pr_url", "review_status", "review_comment", "reviewed_at"], types: ["PK", "FK→sprint_tasks", "FK→users", "VARCHAR(500)", "ENUM(pending,approved,changes_requested)", "TEXT", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/tl/tasks", desc: "Create task and assign. Body: { sprint_id, title, description, assignee_id, story_points, priority, subtasks[] }" },
@@ -965,8 +965,8 @@ const devSpecDatabase = {
         { name: "Git-Commit Audit Panel", type: "Side-by-side Comparison", props: "claimed_hours vs git_commit_timestamps per day — mismatch highlighted in red for TL investigation" }
       ],
       dbSchema: [
-        { table: "timesheets", fields: ["id","employee_id","week_start","week_end","total_hours","status","submitted_at","reviewed_by","reviewed_at","rejection_reason"], types: ["PK","FK→employees","DATE","DATE","DECIMAL(5,1)","ENUM(draft,submitted,approved,rejected)","DATETIME","FK→users","DATETIME","TEXT"] },
-        { table: "timesheet_entries", fields: ["id","timesheet_id","date","task_id","hours_logged","description","git_commit_hash"], types: ["PK","FK→timesheets","DATE","FK→sprint_tasks","DECIMAL(4,1)","TEXT","VARCHAR(40)"] }
+        { table: "timesheets", fields: ["id", "employee_id", "week_start", "week_end", "total_hours", "status", "submitted_at", "reviewed_by", "reviewed_at", "rejection_reason"], types: ["PK", "FK→employees", "DATE", "DATE", "DECIMAL(5,1)", "ENUM(draft,submitted,approved,rejected)", "DATETIME", "FK→users", "DATETIME", "TEXT"] },
+        { table: "timesheet_entries", fields: ["id", "timesheet_id", "date", "task_id", "hours_logged", "description", "git_commit_hash"], types: ["PK", "FK→timesheets", "DATE", "FK→sprint_tasks", "DECIMAL(4,1)", "TEXT", "VARCHAR(40)"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/tl/timesheets?team_id=&week=&status=submitted", desc: "Fetch submitted timesheets for TL team" },
@@ -1016,7 +1016,7 @@ const devSpecDatabase = {
         { name: "Peer Review SLA Monitor", type: "Alert List", props: "PR task_title, assignee, opened_at, hours_pending — items >24h highlighted red with auto-reminder sent status" }
       ],
       dbSchema: [
-        { table: "blockers", fields: ["id","task_id","raised_by","description","severity","status","resolved_at","resolution_notes"], types: ["PK","FK→sprint_tasks","FK→users","TEXT","ENUM(medium,high,critical)","ENUM(open,acknowledged,resolved)","DATETIME","TEXT"] }
+        { table: "blockers", fields: ["id", "task_id", "raised_by", "description", "severity", "status", "resolved_at", "resolution_notes"], types: ["PK", "FK→sprint_tasks", "FK→users", "TEXT", "ENUM(medium,high,critical)", "ENUM(open,acknowledged,resolved)", "DATETIME", "TEXT"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/tl/blockers", desc: "Raise a blocker for a task. Auto-pushes to CEO escalation panel. Body: { task_id, description, severity, dependencies[] }" },
@@ -1249,8 +1249,8 @@ const devSpecDatabase = {
         { name: "Profile Photo Uploader", type: "Avatar Image Uploader", props: "current_photo display, [Upload Photo] — auto-cropped to 1:1, max 2MB" }
       ],
       dbSchema: [
-        { table: "user_profiles", fields: ["id","user_id","dob","gender","address","emergency_contact_name","emergency_contact_phone","profile_photo_url"], types: ["PK","FK→users","DATE","ENUM(male,female,other)","TEXT","VARCHAR(100)","VARCHAR(20)","VARCHAR(500)"] },
-        { table: "bank_accounts", fields: ["id","employee_id","account_number","ifsc","bank_name","account_type","verified_by","verified_at"], types: ["PK","FK→employees","VARCHAR(20)","VARCHAR(11)","VARCHAR(100)","ENUM(savings,current)","FK→users","DATETIME"] }
+        { table: "user_profiles", fields: ["id", "user_id", "dob", "gender", "address", "emergency_contact_name", "emergency_contact_phone", "profile_photo_url"], types: ["PK", "FK→users", "DATE", "ENUM(male,female,other)", "TEXT", "VARCHAR(100)", "VARCHAR(20)", "VARCHAR(500)"] },
+        { table: "bank_accounts", fields: ["id", "employee_id", "account_number", "ifsc", "bank_name", "account_type", "verified_by", "verified_at"], types: ["PK", "FK→employees", "VARCHAR(20)", "VARCHAR(11)", "VARCHAR(100)", "ENUM(savings,current)", "FK→users", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "GET", route: "/api/emp/profile", desc: "Fetch own employee profile" },
@@ -1302,7 +1302,7 @@ const devSpecDatabase = {
         { name: "FAQ Knowledge Base", type: "Searchable Card Grid", props: "category filters (Leave/Payroll/Attendance/IT), searchable Q&A cards, [Was this helpful?] feedback" }
       ],
       dbSchema: [
-        { table: "support_tickets", fields: ["id","employee_id","type","description","priority","screenshot_url","status","assigned_to","resolved_at","sla_deadline"], types: ["PK","FK→employees","ENUM(IT,HR_grievance,facilities)","TEXT","ENUM(low,medium,high)","VARCHAR(500)","ENUM(open,in_progress,resolved)","FK→users","DATETIME","DATETIME"] }
+        { table: "support_tickets", fields: ["id", "employee_id", "type", "description", "priority", "screenshot_url", "status", "assigned_to", "resolved_at", "sla_deadline"], types: ["PK", "FK→employees", "ENUM(IT,HR_grievance,facilities)", "TEXT", "ENUM(low,medium,high)", "VARCHAR(500)", "ENUM(open,in_progress,resolved)", "FK→users", "DATETIME", "DATETIME"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/emp/support/tickets", desc: "Submit IT or HR support ticket. Body: { type, description, priority, screenshot_url? }" },
@@ -1327,8 +1327,8 @@ const devSpecDatabase = {
         { name: "Asset Handover NOC", type: "Document View + E-Sign", props: "asset list issued, serial numbers, [Sign Receipt NOC] — signed NOC stored for exit clearance verification" }
       ],
       dbSchema: [
-        { table: "asset_requests", fields: ["id","employee_id","asset_type","reason","urgency","status","tl_approved_at","hr_fulfilled_at","noc_signed_at"], types: ["PK","FK→employees","VARCHAR(100)","TEXT","ENUM(low,medium,high)","ENUM(pending,tl_approved,fulfilled,rejected)","DATETIME","DATETIME","DATETIME"] },
-        { table: "employee_assets", fields: ["id","employee_id","asset_type","asset_tag","serial_number","issued_date","returned_date","condition_on_return"], types: ["PK","FK→employees","VARCHAR(100)","VARCHAR(50)","VARCHAR(100)","DATE","DATE","ENUM(good,damaged,lost)"] }
+        { table: "asset_requests", fields: ["id", "employee_id", "asset_type", "reason", "urgency", "status", "tl_approved_at", "hr_fulfilled_at", "noc_signed_at"], types: ["PK", "FK→employees", "VARCHAR(100)", "TEXT", "ENUM(low,medium,high)", "ENUM(pending,tl_approved,fulfilled,rejected)", "DATETIME", "DATETIME", "DATETIME"] },
+        { table: "employee_assets", fields: ["id", "employee_id", "asset_type", "asset_tag", "serial_number", "issued_date", "returned_date", "condition_on_return"], types: ["PK", "FK→employees", "VARCHAR(100)", "VARCHAR(50)", "VARCHAR(100)", "DATE", "DATE", "ENUM(good,damaged,lost)"] }
       ],
       apiEndpoints: [
         { method: "POST", route: "/api/emp/assets/request", desc: "Submit asset request. Body: { asset_type, reason, urgency }" },
@@ -1369,3 +1369,338 @@ const devSpecDatabase = {
     }
   }
 };
+
+
+// Dynamically attach high-fidelity Functional Specifications & Business Rules to all spec modules
+(function injectFunctionalSpecs() {
+  const specsMap = {
+    "Leave": [
+      {
+        title: "📋 Leave Types & Accruals",
+        type: "table",
+        headers: ["Leave Type", "Legally Required", "Accrual", "Status"],
+        rows: [
+          ["Casual Leave (CL)", "Yes", "Monthly", "Present"],
+          ["Sick Leave (SL)", "Yes", "Monthly", "Present"],
+          ["Earned Leave (EL) / PL", "Yes", "Monthly", "Present"],
+          ["Half-Day Leave", "Yes", "On demand", "To Be Added"],
+          ["Maternity Leave (26 weeks)", "Legally Mandatory India", "N/A", "To Be Added"],
+          ["Paternity Leave", "Yes", "N/A", "To Be Added"],
+          ["Comp-Off (Compensatory)", "Yes", "After holiday/OT work", "Partial"],
+          ["Leave Encashment", "Yes (Payroll process)", "N/A", "Move to Payroll"]
+        ]
+      },
+      {
+        title: "⚠️ 48-Hour SLA Watchdog Escalation",
+        type: "list",
+        items: [
+          "Any leave request pending with the Team Lead for >48 hours is automatically flagged.",
+          "System logs an escalation event in the audit trail and auto-forwards the request to HR Manager's co-approval inbox.",
+          "A real-time notification alert is sent to the HR Manager for final resolution."
+        ]
+      }
+    ],
+    "Attendance": [
+      {
+        title: "🕐 Shift & Late Grace Rules",
+        type: "table",
+        headers: ["Rule", "Threshold", "Penalty", "Status"],
+        rows: [
+          ["Late Arrival Grace", "15 minutes from shift start", "None", "Present"],
+          ["Late Punch Penalty", "3 late punchouts in a month", "0.5 LOP Deduction", "Present"],
+          ["WFH Punch Validation", "Geofencing & IP validation", "Needs TL Approval", "Present"],
+          ["Missed Punch Regularization", "Submit within 48 hours", "Marked Absent if missed", "Present"]
+        ]
+      }
+    ],
+    "Payroll": [
+      {
+        title: "💰 Statutory Deductions & Math Rules",
+        type: "table",
+        headers: ["Deduction Type", "Employee Share", "Employer Share", "Rule Status"],
+        rows: [
+          ["EPF (Provident Fund)", "12% of Basic Salary", "12% (3.67% EPF + 8.33% EPS)", "Present"],
+          ["ESIC (Health)", "0.75% of Gross Salary", "3.25% of Gross Salary", "Present"],
+          ["Professional Tax (PT)", "Slab-based (e.g., 200 INR/mo)", "N/A", "Present"],
+          ["TDS (Income Tax)", "Slab-based automated withholding", "N/A", "Present"],
+          ["LOP deduction", "Basic/Days * LWP Days", "N/A", "Present"]
+        ]
+      }
+    ],
+    "Timesheet": [
+      {
+        title: "📋 Timesheet Lock & Submission Parameters",
+        type: "table",
+        headers: ["Operation", "Lock Date / Constraint", "Rejection Loop Window", "Status"],
+        rows: [
+          ["Weekly Timesheet Submission", "Every Sunday at 23:59", "Locked automatically", "Present"],
+          ["Rejection Correction", "Within 48 hours of rejection", "Must resubmit within 48h", "Present"],
+          ["Budget Burn Alert", "SLA breaches >80% threshold", "Auto-alert CEO", "Present"]
+        ]
+      }
+    ],
+    "Timesheets": [
+      {
+        title: "📋 Timesheet Lock & Submission Parameters",
+        type: "table",
+        headers: ["Operation", "Lock Date / Constraint", "Rejection Loop Window", "Status"],
+        rows: [
+          ["Weekly Timesheet Submission", "Every Sunday at 23:59", "Locked automatically", "Present"],
+          ["Rejection Correction", "Within 48 hours of rejection", "Must resubmit within 48h", "Present"],
+          ["Budget Burn Alert", "SLA breaches >80% threshold", "Auto-alert CEO", "Present"]
+        ]
+      }
+    ],
+    "Dashboard": [
+      {
+        title: "🔐 Authentication & Session Guidelines",
+        type: "list",
+        items: [
+          "Password complexity: minimum 8 characters, 1 uppercase, 1 symbol, 1 digit.",
+          "OTP/2FA setup required for all users on first-time login.",
+          "Session inactivity timeout kicks in automatically after 15 minutes."
+        ]
+      }
+    ],
+    "Company Setup": [
+      {
+        title: "🏢 CEO System Setup Checklist Flow",
+        type: "list",
+        items: [
+          "First-Time Onboarding Setup order must be followed strictly: Company Profile -> Departments -> Designations -> Working Hours -> Leave Policy -> Salary Structures -> Add Employees.",
+          "All items require immutable audit logging on creation/modification."
+        ]
+      }
+    ],
+    "People": [
+      {
+        title: "👤 People Directory & RBAC rules",
+        type: "list",
+        items: [
+          "Granular role permissions: Senior HR vs Junior HR permissions must be configurable.",
+          "Sensitive data (salaries, bank accounts) hidden by default for TL and Employee."
+        ]
+      }
+    ],
+    "Approvals": [
+      {
+        title: "✅ Approval Flows & SLA escalation",
+        type: "list",
+        items: [
+          "Maker-Checker payroll lock: the HR Maker compiling payroll cannot approve the final run (CEO checker only).",
+          "Leaves exceeding 5 days require dual approvals (TL first, HR second).",
+          "Any approval item untouched for 48 hours is automatically escalated to HR/CEO."
+        ]
+      }
+    ],
+    "Projects": [
+      {
+        title: "📁 Sprint and Project controls",
+        type: "list",
+        items: [
+          "Active sprint budgets and allocations must be cross-verified against CEO approvals.",
+          "Sprint velocity averages are auto-calculated using story point achievements."
+        ]
+      }
+    ],
+    "Reports": [
+      {
+        title: "📊 Report Generation & SLA monitor",
+        type: "list",
+        items: [
+          "Attrition rate, headcount trends, and SLA breach summaries are generated dynamically.",
+          "All reports are read-only and restricted based on role departments."
+        ]
+      }
+    ],
+    "Settings": [
+      {
+        title: "⚙️ System Configuration Rules",
+        type: "list",
+        items: [
+          "Granular RBAC access variables can only be modified by the CEO/Admin.",
+          "Audit logs table is completely immutable and visible only to CEO."
+        ]
+      }
+    ],
+    "Announcements": [
+      {
+        title: "📢 Corporate Announcements Broadcasting",
+        type: "list",
+        items: [
+          "Announcements are visible globally to all logged-in employees.",
+          "Read receipts and cumulative reach metric averages are calculated automatically."
+        ]
+      }
+    ],
+    "Strategy & OKRs": [
+      {
+        title: "🎯 OKR Alignment Guidelines",
+        type: "list",
+        items: [
+          "CEO defines corporate strategic goals. Department heads align key results.",
+          "Goal metrics are integrated directly into employee productivity scores."
+        ]
+      }
+    ],
+    "Messaging & Meet": [
+      {
+        title: "💬 Communication & Video mechanics",
+        type: "list",
+        items: [
+          "Dynamic WebRTC call rooms and screen share panels are integrated inside the active sprint dashboard.",
+          "ATS interview rooms are secured using automatically generated access tokens."
+        ]
+      }
+    ],
+    "Recruitment": [
+      {
+        title: "🔍 Candidate ATS Pipeline Rules",
+        type: "list",
+        items: [
+          "Candidates must transition sequentially: Applied -> Screening -> Interview -> Offer -> Joined.",
+          "Offer letter CTC generation references the salary structure matrix defined by the CEO."
+        ]
+      }
+    ],
+    "Employees": [
+      {
+        title: "🧑‍💼 Documents Verification Rules",
+        type: "list",
+        items: [
+          "All uploaded documents in the vault are checked for malware automatically.",
+          "Documents must be verified by HR before probation confirmation can be executed."
+        ]
+      }
+    ],
+    "Onboarding": [
+      {
+        title: "📋 New Hire Onboarding Workflow",
+        type: "list",
+        items: [
+          "Onboarding checklist is auto-generated relative to employee designation on offer acceptance.",
+          "All onboarding task completions must be co-signed with digital signatures."
+        ]
+      }
+    ],
+    "Appraisals": [
+      {
+        title: "⭐ Appraisal Scoring Cycles",
+        type: "list",
+        items: [
+          "Annual, bi-annual, and quarterly appraisal cycles are defined by HR.",
+          "TL performance ratings compile automatically into increment proposals for CEO budget review."
+        ]
+      }
+    ],
+    "Exits": [
+      {
+        title: "🚪 Exit clearance checklists",
+        type: "list",
+        items: [
+          "Exit notice generates automated asset checklists.",
+          "NOC sign-off from IT is mandatory before FnF calculation is unlocked.",
+          "Login portal access is automatically revoked at 18:00 on the last working day."
+        ]
+      }
+    ],
+    "Learning & L&D": [
+      {
+        title: "📚 L&D Training Prerequisites",
+        type: "list",
+        items: [
+          "Mandatory training courses are defined based on designations.",
+          "Successful completion is required to unlock probation confirmation."
+        ]
+      }
+    ],
+    "Team": [
+      {
+        title: "👥 Team Management constraints",
+        type: "list",
+        items: [
+          "TL can manage daily tasks and availability profiles for their direct team only.",
+          "Compensation values are entirely hidden from all TL team lists."
+        ]
+      }
+    ],
+    "Tasks": [
+      {
+        title: "📋 Sprint Task review parameters",
+        type: "list",
+        items: [
+          "Sprint tasks follow a strict workflow: Backlog -> In Progress -> Code Review -> QA -> Done.",
+          "Unreviewed PR tasks exceeding 24h trigger failsafe alerts automatically."
+        ]
+      }
+    ],
+    "Escalations": [
+      {
+        title: "🚨 Blocker escalation paths",
+        type: "list",
+        items: [
+          "TL-submitted blockers trigger glowing alert panels on the CEO dashboard in real-time.",
+          "Pending PR reviews >24h are escalated to TL dashboard for immediate peer-review reassignment."
+        ]
+      }
+    ],
+    "Expenses": [
+      {
+        title: "🧾 Expense Claims verification",
+        type: "list",
+        items: [
+          "Uploading clean proof of receipt image is mandatory.",
+          "Receipts are verified automatically using OCR before submitting for TL approval."
+        ]
+      }
+    ],
+    "Profile": [
+      {
+        title: "👤 Profile update permissions",
+        type: "list",
+        items: [
+          "Personal detail updates are locked, requiring HR verification of documentation proofs.",
+          "Bank detail updates are masked and masked logs recorded in audit."
+        ]
+      }
+    ],
+    "Resignation": [
+      {
+        title: "📝 Resignation submission guide",
+        type: "list",
+        items: [
+          "Employee resignation submission triggers automated exit task boards for TL/HR.",
+          "Last working day calculation is locked to statutory notice period default parameters."
+        ]
+      }
+    ],
+    "Help": [
+      {
+        title: "🆘 Employee Support desk",
+        type: "list",
+        items: [
+          "IT tickets and general grievance requests are routed to specific help desks.",
+          "Support SLA breaches automatically alert HR lead managers."
+        ]
+      }
+    ],
+    "Asset Requests": [
+      {
+        title: "💻 Asset Request workflows",
+        type: "list",
+        items: [
+          "Hardware requests require TL justification before stock fulfillment.",
+          "Digital e-signature NOC must be signed by employee on handover."
+        ]
+      }
+    ]
+  };
+
+  for (let role in devSpecDatabase) {
+    for (let module in devSpecDatabase[role]) {
+      if (specsMap[module]) {
+        devSpecDatabase[role][module].functionalSpecs = specsMap[module];
+      }
+    }
+  }
+})();
