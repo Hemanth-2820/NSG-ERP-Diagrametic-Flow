@@ -6,7 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   const navBtns = document.querySelectorAll('.nav-btn');
-  const pages   = document.querySelectorAll('.flow-page');
+  const pages = document.querySelectorAll('.flow-page');
 
   /**
    * Switch to a page by ID
@@ -769,10 +769,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderSidebar(role) {
     if (!sidebarMockup || !sidebarMenuList) return;
-    
+
     // Set mockup role attribute
     sidebarMockup.setAttribute('data-active-role', role);
-    
+
     // Set badge text & colors
     const roleData = roleSidebars[role];
     sidebarUserBadge.textContent = roleData.badge;
@@ -781,15 +781,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Clear and populate menu
     sidebarMenuList.innerHTML = '';
-    
+
     let isFirstItem = true;
-    
+
     roleData.menu.forEach((item, index) => {
       if (item.group) {
         // Group Header Clickable Category
         const itemEl = document.createElement('div');
         itemEl.className = `sidebar-menu-item${isFirstItem ? ' active' : ''}`;
-        
+
         let badgeHtml = '';
         if (role === 'ceo' && item.group === 'Finance') {
           badgeHtml = `<span class="item-badge pending">Checker</span>`;
@@ -800,7 +800,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (role === 'emp' && item.group === 'Dashboard') {
           badgeHtml = `<span class="item-badge new">Online</span>`;
         }
-        
+
         // Pick an icon based on category group
         let icon = "📁";
         if (item.group === 'Dashboard') icon = "📊";
@@ -828,16 +828,16 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           ${badgeHtml}
         `;
-        
+
         // Listen to sidebar clicks
         itemEl.addEventListener('click', () => {
           document.querySelectorAll('.sidebar-menu-item').forEach(el => el.classList.remove('active'));
           itemEl.classList.add('active');
           renderWorkspaceCategory(role, item);
         });
-        
+
         sidebarMenuList.appendChild(itemEl);
-        
+
         if (isFirstItem) {
           renderWorkspaceCategory(role, item);
           isFirstItem = false;
@@ -866,7 +866,7 @@ document.addEventListener('DOMContentLoaded', () => {
     html = html.replace(/__TL_START__(.*?)__TL_END__/g, '<span class="actor-badge-inline tl">👨‍💻 $1</span>');
     html = html.replace(/__EMP_START__(.*?)__EMP_END__/g, '<span class="actor-badge-inline emp">👷 $1</span>');
     html = html.replace(/__SYS_START__(.*?)__SYS_END__/g, '<span class="actor-badge-inline sys">🔐 $1</span>');
-    
+
     return html;
   }
 
@@ -905,7 +905,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderWorkspaceCategory(role, item) {
     if (!workspaceTitle || !workspaceDesc || !workspaceBadge || !workspaceItemsList || !workspacePipeline || !workspaceRules || !workspaceExplainer) return;
-    
+
     // Set Header Info
     let icon = "📁";
     if (item.group === 'Dashboard') icon = "📊";
@@ -928,7 +928,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     workspaceTitle.innerHTML = `${icon} ${item.group} Portal View`;
     workspaceDesc.textContent = `Detailed blueprint and actionable modules for ${item.group}. ${item.desc}`;
-    
+
     // Set Badge based on active role
     const roleData = roleSidebars[role];
     workspaceBadge.textContent = roleData.badge;
@@ -959,7 +959,7 @@ document.addEventListener('DOMContentLoaded', () => {
     item.pipeline.forEach((step, index) => {
       const stepEl = document.createElement('div');
       stepEl.className = 'pipeline-step';
-      
+
       const arrowHtml = index < item.pipeline.length - 1 ? `<div class="step-arrow" style="margin: 0 8px; color:var(--text3);">→</div>` : '';
       stepEl.innerHTML = `
         <div class="step-bubble" style="--step-color:${roleData.textColor}; background:color-mix(in srgb, ${roleData.textColor} 10%, transparent); border:1.5px solid ${roleData.textColor}; border-radius:8px; padding:8px 12px; font-size:11px; font-weight:600; color:${roleData.textColor}; text-align:center; min-width:120px;">
@@ -987,7 +987,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (item.explainer) {
       let explainerHtml = `<div class="explainer-container">`;
       explainerHtml += `<div class="explainer-timeline">`;
-      
+
       item.explainer.forEach((stepText, idx) => {
         const highlightedText = highlightRoles(stepText);
         explainerHtml += `
@@ -998,9 +998,9 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         `;
       });
-      
+
       explainerHtml += `</div>`; // Close timeline
-      
+
       // Get the Zero Doubt bottom-line description or use fallback description
       const summaryText = zeroDoubtSummaries[item.group] || item.desc;
       explainerHtml += `
@@ -1013,7 +1013,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         </div>
       `;
-      
+
       explainerHtml += `</div>`; // Close container
       workspaceExplainer.innerHTML = explainerHtml;
     } else {
@@ -1026,7 +1026,7 @@ document.addEventListener('DOMContentLoaded', () => {
     tab.addEventListener('click', () => {
       roleTabs.forEach(t => t.classList.remove('active'));
       tab.classList.add('active');
-      
+
       const selectedRole = tab.getAttribute('data-role');
       renderSidebar(selectedRole);
     });
@@ -1076,5 +1076,744 @@ document.addEventListener('DOMContentLoaded', () => {
     pipeline.style.overflowY = 'hidden';
   });
 
-  console.log('✅ NSG ERP Diagrammatic Flow loaded — 12 sections ready.');
+  console.log('✅ NSG ERP Diagrammatic Flow loaded — 12 sections + Dev Spec ready.');
 });
+
+/* ══════════════════════════════════════════════════════════════
+   DEV SPEC ENGINE — Developer Specification Blueprint
+   Reads from devSpecDatabase (devspec-data.js) and renders all
+   5 spec sections dynamically for the selected role + module.
+══════════════════════════════════════════════════════════════ */
+
+(function initDevSpec() {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', _boot);
+  } else {
+    _boot();
+  }
+
+  function _boot() {
+    if (!document.getElementById('devspec') || typeof devSpecDatabase === 'undefined') return;
+
+    let currentRole = 'ceo';
+    let currentModule = null;
+
+    const roleColors = {
+      ceo: { color: 'hsl(45,100%,70%)', bg: 'hsla(45,100%,55%,0.12)', border: 'hsl(45,100%,55%)' },
+      hr: { color: 'hsl(0,80%,75%)', bg: 'hsla(0,80%,60%,0.12)', border: 'hsl(0,80%,60%)' },
+      tl: { color: 'hsl(210,80%,75%)', bg: 'hsla(210,80%,55%,0.12)', border: 'hsl(210,80%,55%)' },
+      emp: { color: 'hsl(150,70%,70%)', bg: 'hsla(150,70%,45%,0.12)', border: 'hsl(150,70%,45%)' }
+    };
+
+    const roleLabels = {
+      ceo: '👑 CEO / Admin', hr: '🧑‍💼 HR Manager',
+      tl: '👨‍💻 Team Lead', emp: '👷 Employee (ESS)'
+    };
+
+    const moduleIcons = {
+      'Dashboard': '📊', 'Company Setup': '🏢', 'People': '👥', 'Finance': '💰', 'Approvals': '✅',
+      'Projects': '📁', 'Reports': '📈', 'Settings': '⚙️', 'Announcements': '📢',
+      'Strategy & OKRs': '🎯', 'Messaging & Meet': '💬', 'Recruitment': '🔍',
+      'Employees': '🗂️', 'Onboarding': '🎓', 'Attendance': '🕐', 'Leave': '🏖️',
+      'Payroll': '💳', 'Appraisals': '⭐', 'Exits': '🚪', 'Learning & L&D': '📚',
+      'Team': '👥', 'Tasks': '📋', 'Timesheets': '⏱️', 'Escalations': '🚨',
+      'Timesheet': '⏱️', 'Expenses': '🧾', 'Profile': '👤', 'Resignation': '📝',
+      'Help': '🆘', 'Asset Requests': '💻'
+    };
+
+    // Role tab switcher
+    document.querySelectorAll('.devspec-role-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.devspec-role-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentRole = btn.dataset.role;
+        currentModule = null;
+        renderSidebar(currentRole);
+        showEmptyState();
+      });
+    });
+
+    // Initial render
+    renderSidebar('ceo');
+
+    function renderSidebar(role) {
+      const list = document.getElementById('devspecSidebarList');
+      const data = devSpecDatabase[role];
+      if (!list || !data) return;
+      const modules = Object.keys(data);
+      list.innerHTML = modules.map((mod, i) => {
+        const icon = moduleIcons[mod] || '📄';
+        const spec = data[mod];
+        const count = ((spec.uiComponents || []).length) + ((spec.apiEndpoints || []).length);
+        return `<div class="devspec-nav-item" data-module="${mod}">
+          <span class="nav-icon">${icon}</span>
+          <span>${mod}</span>
+          <span class="nav-count">${count}</span>
+        </div>`;
+      }).join('');
+      list.querySelectorAll('.devspec-nav-item').forEach(item => {
+        item.addEventListener('click', () => {
+          list.querySelectorAll('.devspec-nav-item').forEach(n => n.classList.remove('active'));
+          item.classList.add('active');
+          currentModule = item.dataset.module;
+          renderSpec(currentRole, currentModule);
+        });
+      });
+    }
+
+    function showEmptyState() {
+      document.getElementById('devspecEmpty').style.display = 'flex';
+      ['specUIComponents', 'specDBSchema', 'specAPIEndpoints', 'specConnections', 'specPermissions']
+        .forEach(id => { const el = document.getElementById(id); if (el) el.style.display = 'none'; });
+      document.getElementById('devspecWsTitle').textContent = 'Developer Specification';
+      document.getElementById('devspecBreadcrumb').textContent = 'Select a module from the left panel';
+      const badge = document.getElementById('devspecWsRoleBadge');
+      if (badge) { badge.textContent = ''; badge.style.cssText = ''; }
+    }
+
+    function renderSpec(role, moduleName) {
+      const data = devSpecDatabase[role];
+      if (!data || !data[moduleName]) return;
+      const spec = data[moduleName];
+      const rc = roleColors[role];
+
+      document.getElementById('devspecBreadcrumb').textContent = roleLabels[role] + ' \u2192 ' + moduleName;
+      document.getElementById('devspecWsTitle').textContent = (moduleIcons[moduleName] || '\ud83d\udcc4') + ' ' + moduleName;
+      const badge = document.getElementById('devspecWsRoleBadge');
+      badge.textContent = roleLabels[role];
+      badge.style.color = rc.color;
+      badge.style.borderColor = rc.border;
+      badge.style.background = rc.bg;
+
+      document.getElementById('devspecEmpty').style.display = 'none';
+
+      renderUIComponents(spec.uiComponents || []);
+      renderDBSchema(spec.dbSchema || []);
+      renderAPIEndpoints(spec.apiEndpoints || []);
+      renderConnections(spec.connections || []);
+      renderPermissions(spec.permissions || []);
+    }
+
+    // Section 1: UI Components
+    function renderUIComponents(components) {
+      const sec = document.getElementById('specUIComponents');
+      const body = document.getElementById('specUIComponentsBody');
+      if (!components.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+      body.innerHTML = components.map((c, i) =>
+        `<div class="ui-comp-card">
+          <div class="ui-comp-num">${i + 1}</div>
+          <div class="ui-comp-name">${c.name}<span class="ui-comp-type-badge">${c.type}</span></div>
+          <div class="ui-comp-props">${c.props}</div>
+        </div>`).join('');
+    }
+
+    // Section 2: Database Schema
+    function renderDBSchema(tables) {
+      const sec = document.getElementById('specDBSchema');
+      const body = document.getElementById('specDBSchemaBody');
+      if (!tables.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+      body.innerHTML = tables.map(t =>
+        `<div class="db-table-block">
+          <div class="db-table-name">\ud83d\uddc4 ${t.table}<span>TABLE</span></div>
+          <table class="db-fields-table">
+            <thead><tr><th>Column Name</th><th>Data Type</th></tr></thead>
+            <tbody>${t.fields.map((f, i) =>
+          `<tr><td>${f}</td><td>${renderTypeChip(t.types[i] || '')}</td></tr>`
+        ).join('')}</tbody>
+          </table>
+        </div>`).join('');
+    }
+
+    function renderTypeChip(typeStr) {
+      return typeStr.split(' ').map(p =>
+        `<span class="field-chip ${getChipClass(p)}">${p}</span>`
+      ).join(' ');
+    }
+
+    function getChipClass(t) {
+      if (t === 'PK') return 'chip-pk';
+      if (t.startsWith('FK')) return 'chip-fk';
+      if (t.startsWith('VARCHAR')) return 'chip-varchar';
+      if (t === 'INT' || t === 'BIGINT') return 'chip-int';
+      if (t === 'DATETIME' || t === 'DATE' || t === 'TIME') return 'chip-datetime';
+      if (t === 'BOOL' || t === 'BOOLEAN') return 'chip-bool';
+      if (t.startsWith('ENUM')) return 'chip-enum';
+      if (t.startsWith('DECIMAL')) return 'chip-decimal';
+      if (t.startsWith('JSON')) return 'chip-json';
+      if (t === 'TEXT') return 'chip-text';
+      if (t.startsWith('TINYINT')) return 'chip-tinyint';
+      if (t === 'YEAR') return 'chip-year';
+      return 'chip-varchar';
+    }
+
+    // Section 3: API Endpoints
+    function renderAPIEndpoints(endpoints) {
+      const sec = document.getElementById('specAPIEndpoints');
+      const body = document.getElementById('specAPIEndpointsBody');
+      if (!endpoints.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+      body.innerHTML = endpoints.map(ep =>
+        `<div class="api-card">
+          <div class="api-card-top">
+            <span class="method-badge method-${ep.method.toLowerCase()}">${ep.method}</span>
+            <span class="api-route">${ep.route}</span>
+          </div>
+          <div class="api-desc">${ep.desc}</div>
+        </div>`).join('');
+    }
+
+    // Section 4: Cross-Module Connections
+    function renderConnections(connections) {
+      const sec = document.getElementById('specConnections');
+      const body = document.getElementById('specConnectionsBody');
+      if (!connections.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      function getRoleFromLabel(label) {
+        const l = label.toLowerCase();
+        if (l.includes('ceo') || l.includes('admin') || l.includes('strategic') || l.includes('company') || l.includes('setup') || l.includes('finance') || l.includes('announcement') || l.includes('okr')) return 'ceo';
+        if (l.includes('hr') || l.includes('onboard') || l.includes('recruit') || l.includes('appraisal') || l.includes('exit')) return 'hr';
+        if (l.includes('tl') || l.includes('lead') || l.includes('sprint') || l.includes('task') || l.includes('escalat') || l.includes('team')) return 'tl';
+        if (l.includes('emp') || l.includes('ess') || l.includes('timesheet') || l.includes('leave') || l.includes('payroll') || l.includes('expense') || l.includes('profile')) return 'emp';
+        return 'sys';
+      }
+
+      function getIconFromLabel(label) {
+        const l = label.toLowerCase();
+        if (l.includes('dashboard')) return '📊';
+        if (l.includes('setup') || l.includes('company')) return '🏢';
+        if (l.includes('people') || l.includes('employees')) return '👥';
+        if (l.includes('finance') || l.includes('payroll') || l.includes('statutory') || l.includes('tds')) return '💰';
+        if (l.includes('approval')) return '✅';
+        if (l.includes('project')) return '📁';
+        if (l.includes('task') || l.includes('timesheet') || l.includes('code')) return '👨‍💻';
+        if (l.includes('report')) return '📈';
+        if (l.includes('settings') || l.includes('rbac') || l.includes('audit')) return '⚙️';
+        if (l.includes('announcement')) return '📢';
+        if (l.includes('onboard')) return '📋';
+        if (l.includes('recruitment') || l.includes('ats')) return '🔍';
+        if (l.includes('leave')) return '🏖️';
+        if (l.includes('attendance')) return '🕐';
+        if (l.includes('appraisal')) return '⭐';
+        if (l.includes('exit') || l.includes('resignation') || l.includes('settle') || l.includes('fnf')) return '🚪';
+        if (l.includes('help') || l.includes('escalat') || l.includes('blocker')) return '🚨';
+        if (l.includes('messaging') || l.includes('chat') || l.includes('meet') || l.includes('huddle')) return '💬';
+        return '🔐';
+      }
+
+      const dirIcons = { incoming: '⬅️', outgoing: '➡️', bidirectional: '↔️', self: '🔄' };
+      body.innerHTML = connections.map(c => {
+        const rawDir = (c.dir || 'outgoing').replace(/[^a-z]/gi, '').toLowerCase();
+        const dirKey = ['incoming', 'outgoing', 'bidirectional', 'self'].includes(rawDir) ? rawDir : 'outgoing';
+
+        let fromLabel = c.from || 'System';
+        let toLabel = c.to || 'Module';
+
+        if (c.from.includes('→')) {
+          const parts = c.from.split('→');
+          fromLabel = parts[0].trim();
+          toLabel = parts[1].trim();
+        }
+
+        const roleFrom = getRoleFromLabel(fromLabel);
+        const roleTo = getRoleFromLabel(toLabel);
+        const iconFrom = getIconFromLabel(fromLabel);
+        const iconTo = getIconFromLabel(toLabel);
+
+        return `<div class="conn-diagram-row dir-${dirKey}">
+          <div class="conn-node" data-role="${roleFrom}">
+            <span class="node-icon">${iconFrom}</span>
+            <span class="node-text">${fromLabel}</span>
+          </div>
+          
+          <div class="conn-line-container">
+            <div class="conn-line-label">${c.label}</div>
+            <div class="conn-svg-line-wrap">
+              <svg class="conn-svg-line" viewBox="0 0 100 10" preserveAspectRatio="none">
+                <line x1="0" y1="5" x2="100" y2="5" stroke="var(--border2)" stroke-width="2" stroke-dasharray="3 3" />
+                <circle class="pulse-packet" cx="0" cy="5" r="4" />
+              </svg>
+            </div>
+            <div class="conn-line-dir dir-badge-${dirKey}">${dirIcons[dirKey]} ${dirKey}</div>
+          </div>
+
+          <div class="conn-node" data-role="${roleTo}">
+            <span class="node-icon">${iconTo}</span>
+            <span class="node-text">${toLabel}</span>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    // Section 5: Permission Matrix
+    function renderPermissions(permissions) {
+      const sec = document.getElementById('specPermissions');
+      const body = document.getElementById('specPermissionsBody');
+      if (!permissions.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+      const rows = permissions.map(p =>
+        `<tr>
+          <td class="perm-action">${p.action}</td>
+          <td class="${permCls(p.ceo)}">${p.ceo}</td>
+          <td class="${permCls(p.hr)}">${p.hr}</td>
+          <td class="${permCls(p.tl)}">${p.tl}</td>
+          <td class="${permCls(p.emp)}">${p.emp}</td>
+        </tr>`).join('');
+      body.innerHTML = `<table class="perm-matrix-table">
+        <thead><tr>
+          <th>Action</th>
+          <th class="col-ceo">\ud83d\udc51 CEO</th>
+          <th class="col-hr">\ud83e\uddd1\u200d\ud83d\udcbc HR</th>
+          <th class="col-tl">\ud83d\udc68\u200d\ud83d\udcbb TL</th>
+          <th class="col-emp">\ud83d\udc77 Employee</th>
+        </tr></thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+    }
+
+    function permCls(val) {
+      const v = (val || '').toString().trim();
+      if (!v || v === '\u274c' || v.toLowerCase().startsWith('block') || v.toLowerCase() === 'no') return 'perm-no';
+      if (v === '\u2705' || v.toLowerCase().startsWith('\u2705') || v.toLowerCase() === 'yes') return 'perm-yes';
+      return 'perm-partial';
+    }
+  }
+})();
+
+/* ══════════════════════════════════════════════════════════════
+   FRONTEND SPEC ENGINE — Figma Specification Blueprint
+   Reads from frontendSpecDatabase (frontend-data.js) and renders
+   all 8 visual sections dynamically for selected role + screen.
+══════════════════════════════════════════════════════════════ */
+
+(function initFrontendSpec() {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', _boot);
+  } else {
+    _boot();
+  }
+
+  function _boot() {
+    if (!document.getElementById('frontendspec') || typeof frontendSpecDatabase === 'undefined') return;
+
+    let currentRole = 'ceo';
+    let currentModule = null;
+
+    const roleColors = {
+      ceo: { color: 'hsl(45,100%,70%)', bg: 'hsla(45,100%,55%,0.12)', border: 'hsl(45,100%,55%)' },
+      hr: { color: 'hsl(0,80%,75%)', bg: 'hsla(0,80%,60%,0.12)', border: 'hsl(0,80%,60%)' },
+      tl: { color: 'hsl(210,80%,75%)', bg: 'hsla(210,80%,55%,0.12)', border: 'hsl(210,80%,55%)' },
+      emp: { color: 'hsl(150,70%,70%)', bg: 'hsla(150,70%,45%,0.12)', border: 'hsl(150,70%,45%)' }
+    };
+
+    const roleLabels = {
+      ceo: '👑 CEO / Admin', hr: '🧑‍💼 HR Manager',
+      tl: '👨‍💻 Team Lead', emp: '👷 Employee (ESS)'
+    };
+
+    const moduleIcons = {
+      'Dashboard': '📊', 'Company Setup': '🏢', 'People': '👥', 'Finance': '💰', 'Approvals': '✅',
+      'Projects': '📁', 'Reports': '📈', 'Settings': '⚙️', 'Announcements': '📢',
+      'Strategy & OKRs': '🎯', 'Messaging & Meet': '💬', 'Recruitment': '🔍',
+      'Employees': '🗂️', 'Onboarding': '🎓', 'Attendance': '🕐', 'Leave': '🏖️',
+      'Payroll': '💳', 'Appraisals': '⭐', 'Exits': '🚪', 'Learning & L&D': '📚',
+      'Team': '👥', 'Tasks': '📋', 'Timesheets': '⏱️', 'Escalations': '🚨',
+      'Timesheet': '⏱️', 'Expenses': '🧾', 'Profile': '👤', 'Resignation': '📝',
+      'Help': '🆘', 'Asset Requests': '💻'
+    };
+
+    // Role tab switcher
+    document.querySelectorAll('.frontendspec-role-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.frontendspec-role-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentRole = btn.dataset.role;
+        currentModule = null;
+        renderSidebar(currentRole);
+        showEmptyState();
+      });
+    });
+
+    // Initial render
+    renderSidebar('ceo');
+
+    function renderSidebar(role) {
+      const list = document.getElementById('frontendspecSidebarList');
+      const data = frontendSpecDatabase[role];
+      if (!list || !data) return;
+      const modules = Object.keys(data);
+      list.innerHTML = modules.map((mod, i) => {
+        const icon = moduleIcons[mod] || '📄';
+        const spec = data[mod];
+        const count = 8; // Always 8 visual sections per screen
+        return `<div class="frontendspec-nav-item" data-module="${mod}">
+          <span class="nav-icon">${icon}</span>
+          <span>${mod}</span>
+          <span class="nav-count">${count}</span>
+        </div>`;
+      }).join('');
+      list.querySelectorAll('.frontendspec-nav-item').forEach(item => {
+        item.addEventListener('click', () => {
+          list.querySelectorAll('.frontendspec-nav-item').forEach(n => n.classList.remove('active'));
+          item.classList.add('active');
+          currentModule = item.dataset.module;
+          renderSpec(currentRole, currentModule);
+        });
+      });
+    }
+
+    function showEmptyState() {
+      document.getElementById('frontendspecEmpty').style.display = 'flex';
+      ['fspecWireframe', 'fspecComponents', 'fspecTokens', 'fspecStates', 'fspecInteractions', 'fspecFormFields', 'fspecResponsive', 'fspecBuildNotes']
+        .forEach(id => { const el = document.getElementById(id); if (el) el.style.display = 'none'; });
+      document.getElementById('frontendspecWsTitle').textContent = 'Frontend Specification';
+      document.getElementById('frontendspecBreadcrumb').textContent = 'Select a screen from the left panel';
+      const badge = document.getElementById('frontendspecWsRoleBadge');
+      if (badge) { badge.textContent = ''; badge.style.cssText = ''; }
+    }
+
+    function renderSpec(role, moduleName) {
+      const data = frontendSpecDatabase[role];
+      if (!data || !data[moduleName]) return;
+      const spec = data[moduleName];
+      const rc = roleColors[role];
+
+      document.getElementById('frontendspecBreadcrumb').textContent = roleLabels[role] + ' \u2192 ' + moduleName;
+      document.getElementById('frontendspecWsTitle').textContent = (moduleIcons[moduleName] || '\ud83d\udcc4') + ' ' + moduleName;
+      const badge = document.getElementById('frontendspecWsRoleBadge');
+      badge.textContent = roleLabels[role];
+      badge.style.color = rc.color;
+      badge.style.borderColor = rc.border;
+      badge.style.background = rc.bg;
+
+      document.getElementById('frontendspecEmpty').style.display = 'none';
+
+      renderWireframe(spec.wireframe, role);
+      renderComponents(spec.components || []);
+      renderTokens(spec.tokens || {});
+      renderStates(spec.states || []);
+      renderInteractions(spec.interactions || []);
+      renderFormFields(spec.formFields || []);
+      renderResponsive(spec.responsive || []);
+      renderBuildNotes(spec.buildNotes || []);
+    }
+
+    // Section 1: Screen Layout Wireframe
+    function renderWireframe(wf, role) {
+      const sec = document.getElementById('fspecWireframe');
+      const body = document.getElementById('fspecWireframeBody');
+      if (!wf) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      let gridStyle = '';
+      if (wf.gridTemplate) {
+        gridStyle = `style="grid-template: ${wf.gridTemplate.replace(/\n/g, ' ').replace(/"/g, "'")};"`;
+      } else {
+        gridStyle = `style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));"`;
+      }
+
+      // Dynamically define brand theme variables based on role for an incredibly premium cohesive look
+      let colorStyle = '';
+      if (role === 'ceo') {
+        colorStyle = `--wf-bg: hsla(45,100%,55%,0.05); --wf-border: hsla(45,100%,55%,0.3); --wf-text: hsl(45,100%,80%); --wf-bg-hover: hsla(45,100%,55%,0.12); --wf-shadow: hsla(45,100%,55%,0.2);`;
+      } else if (role === 'hr') {
+        colorStyle = `--wf-bg: hsla(0,80%,60%,0.05); --wf-border: hsla(0,80%,60%,0.3); --wf-text: hsl(0,80%,80%); --wf-bg-hover: hsla(0,80%,60%,0.12); --wf-shadow: hsla(0,80%,60%,0.2);`;
+      } else if (role === 'tl') {
+        colorStyle = `--wf-bg: hsla(210,80%,55%,0.05); --wf-border: hsla(210,80%,55%,0.3); --wf-text: hsl(210,80%,80%); --wf-bg-hover: hsla(210,80%,55%,0.12); --wf-shadow: hsla(210,80%,55%,0.2);`;
+      } else if (role === 'emp') {
+        colorStyle = `--wf-bg: hsla(150,70%,45%,0.05); --wf-border: hsla(150,70%,45%,0.3); --wf-text: hsl(150,70%,75%); --wf-bg-hover: hsla(150,70%,45%,0.12); --wf-shadow: hsla(150,70%,45%,0.2);`;
+      }
+
+      let zonesHtml = (wf.zones || []).map(z => `
+        <div class="wireframe-zone-box" style="${wf.gridTemplate ? 'grid-area: ' + z.area + ';' : ''}">
+          <div class="zone-header">
+            <span class="zone-label">${z.label}</span>
+            <span class="zone-type-badge">${z.type}</span>
+          </div>
+          <div class="zone-note">${z.note}</div>
+          <div class="zone-grid-area-badge">grid-area: ${z.area}</div>
+        </div>
+      `).join('');
+
+      body.innerHTML = `
+        <div class="wireframe-preview-container" style="${colorStyle}">
+          <div class="wireframe-info"><strong>Layout Pattern:</strong> ${wf.description}</div>
+          <div class="wireframe-grid-visual" ${gridStyle}>
+            ${zonesHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    // Section 2: Component Architecture
+    function renderComponents(components) {
+      const sec = document.getElementById('fspecComponents');
+      const body = document.getElementById('fspecComponentsBody');
+      if (!components.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      // ── RENDER DYNAMIC COMPONENT TREE DIAGRAM ──
+      let treeHtml = '';
+      const rootComp = components.find(c => c.type === 'Page');
+      if (rootComp) {
+        function buildTreeText(comp, prefix = '', isLast = true) {
+          const branch = prefix ? (isLast ? '└── ' : '├── ') : '';
+          let str = `<div class="tree-branch-line">${prefix}${branch}<span class="tree-node-name">&lt;${comp.name} /&gt;</span> <span class="tree-node-type-badge">${comp.type}</span></div>`;
+
+          const childNames = comp.children || [];
+          childNames.forEach((cName, idx) => {
+            const cleanName = cName.split(' ')[0]; // Handle "KpiCard x4" -> "KpiCard"
+            const isChildLast = idx === childNames.length - 1;
+            const nextPrefix = prefix + (prefix ? (isLast ? '    ' : '│   ') : '');
+
+            const childObj = components.find(item => item.name === cleanName);
+            if (childObj) {
+              str += buildTreeText(childObj, nextPrefix, isChildLast);
+            } else {
+              const childBranch = isChildLast ? '└── ' : '├── ';
+              str += `<div class="tree-branch-line">${nextPrefix}${childBranch}<span class="tree-node-leaf-name">&lt;${cName} /&gt;</span></div>`;
+            }
+          });
+          return str;
+        }
+
+        treeHtml = `
+          <div class="comp-tree-container" style="margin-bottom: 20px;">
+            <div class="comp-tree-title">📐 Diagrammatic React Component Tree</div>
+            <div class="comp-tree-body">
+              ${buildTreeText(rootComp, '', true)}
+            </div>
+          </div>
+        `;
+      }
+
+      // Render default component detail cards
+      let cardsHtml = components.map(c => {
+        let hooksHtml = (c.hooks || []).map(h => `<span class="comp-arch-chip">${h}</span>`).join(' ');
+        let propsHtml = (c.props || []).map(p => `<span class="comp-arch-chip">${p}</span>`).join(' ');
+        let childrenHtml = (c.children || []).map(ch => `<span class="comp-arch-chip">${ch}</span>`).join(' ');
+
+        return `
+          <div class="comp-arch-card">
+            <div class="comp-arch-header">
+              <span class="comp-arch-name">&lt;${c.name} /&gt;</span>
+              <span class="comp-arch-type">${c.type}</span>
+            </div>
+            <div class="comp-arch-file">📄 ${c.file}</div>
+            <div class="comp-arch-meta-grid">
+              ${c.props && c.props.length ? `<div class="comp-arch-meta-item"><strong>Props / Interface</strong><div>${propsHtml}</div></div>` : ''}
+              ${c.hooks && c.hooks.length ? `<div class="comp-arch-meta-item"><strong>Hooks &amp; Mutations</strong><div>${hooksHtml}</div></div>` : ''}
+              ${c.children && c.children.length ? `<div class="comp-arch-meta-item"><strong>Children Components</strong><div>${childrenHtml}</div></div>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      body.innerHTML = treeHtml + cardsHtml;
+    }
+
+    // Section 3: Design Tokens
+    function renderTokens(tokens) {
+      const sec = document.getElementById('fspecTokens');
+      const body = document.getElementById('fspecTokensBody');
+      if (!tokens.colors && !tokens.typography && !tokens.spacing) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      let colorsHtml = (tokens.colors || []).map(t => {
+        let parts = t.split(':');
+        let varName = (parts[0] || '').trim();
+        let varVal = (parts[1] || '').trim();
+        return `
+          <div class="token-color-item">
+            <div class="token-color-swatch" style="background: ${varVal || '#fff'}"></div>
+            <div class="token-color-info">
+              <span class="token-color-var">${varName}</span>
+              <span class="token-color-val">${varVal}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // ── RENDER LIVE TYPOGRAPHY TOKEN SAMPLES ──
+      let typographyHtml = (tokens.typography || []).map(t => {
+        let size = '13px';
+        let weight = '400';
+        let textTransform = 'none';
+        let letterSpacing = 'normal';
+        let previewText = 'Live Design Preview';
+
+        if (t.toLowerCase().includes('px')) {
+          const match = t.match(/(\d+)px/);
+          if (match) size = match[1] + 'px';
+        }
+        if (t.toLowerCase().includes('weight')) {
+          const match = t.match(/(\d+)\s*weight/);
+          if (match) weight = match[1];
+        } else {
+          const match = t.match(/\b([3-9]00)\b/);
+          if (match) weight = match[1];
+        }
+        if (t.toLowerCase().includes('uppercase')) {
+          textTransform = 'uppercase';
+          previewText = 'UPPERCASE PREVIEW';
+        }
+        if (t.toLowerCase().includes('letter-spacing')) {
+          const match = t.match(/letter-spacing:\s*([0-9.]+\s*[a-z%]+)/);
+          if (match) letterSpacing = match[1];
+        }
+
+        const label = t.split(':')[0] || 'Text';
+        if (label.toLowerCase().includes('kpi') || label.toLowerCase().includes('gross') || label.toLowerCase().includes('value') || label.toLowerCase().includes('ctc') || label.toLowerCase().includes('payroll')) {
+          previewText = '₹85,250.00';
+        } else if (label.toLowerCase().includes('header') || label.toLowerCase().includes('title') || label.toLowerCase().includes('heading')) {
+          previewText = 'Visual Page Header';
+        } else if (label.toLowerCase().includes('tab') || label.toLowerCase().includes('chip') || label.toLowerCase().includes('label')) {
+          previewText = 'ACTIVE PRESENCE';
+        }
+
+        return `
+          <div class="token-generic-item">
+            <div class="token-typography-label">${t}</div>
+            <div class="token-typography-preview" style="font-size: ${size}; font-weight: ${weight}; text-transform: ${textTransform}; letter-spacing: ${letterSpacing}; color: var(--text); padding-top: 4px; font-family: 'Inter', sans-serif;">
+              ${previewText}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      let spacingHtml = (tokens.spacing || []).map(t => `
+        <div class="token-generic-item">${t}</div>
+      `).join('');
+
+      body.innerHTML = `
+        <div class="token-grid">
+          <div class="token-col">
+            <div class="token-col-title">\ud83c\udfa8 Color Palette</div>
+            ${colorsHtml || '<div class="token-generic-item">No color tokens defined</div>'}
+          </div>
+          <div class="token-col">
+            <div class="token-col-title">\ud83d\udcdd Typography Scale</div>
+            ${typographyHtml || '<div class="token-generic-item">No typography tokens defined</div>'}
+          </div>
+          <div class="token-col">
+            <div class="token-col-title">\u2194\ufe0f Spacing &amp; Layout</div>
+            ${spacingHtml || '<div class="token-generic-item">No spacing tokens defined</div>'}
+          </div>
+        </div>
+      `;
+    }
+
+    // Section 4: States & Loading
+    function renderStates(states) {
+      const sec = document.getElementById('fspecStates');
+      const body = document.getElementById('fspecStatesBody');
+      if (!states.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      body.innerHTML = states.map((s, idx) => `
+        <div class="state-card">
+          <div class="state-icon-box">${idx + 1}</div>
+          <div class="state-info">
+            <div class="state-title-line">
+              <span class="state-comp-name">&lt;${s.component} /&gt;</span>
+              <span class="state-badge">${s.state}</span>
+            </div>
+            <div class="state-visual">${s.visual}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Section 5: Interactions & Animations
+    function renderInteractions(interactions) {
+      const sec = document.getElementById('fspecInteractions');
+      const body = document.getElementById('fspecInteractionsBody');
+      if (!interactions.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      body.innerHTML = interactions.map(i => `
+        <div class="interaction-card">
+          <div class="interaction-trigger">${i.trigger}</div>
+          <div class="interaction-details">
+            <div class="interaction-detail-box">
+              <strong>Animation Spec</strong>
+              <span class="interaction-flow-arrow">${i.animation}</span>
+            </div>
+            <div class="interaction-detail-box">
+              <strong>Expected Behavior</strong>
+              <div>${i.behavior}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Section 6: Form Fields & Validation
+    function renderFormFields(fields) {
+      const sec = document.getElementById('fspecFormFields');
+      const body = document.getElementById('fspecFormFieldsBody');
+      if (!fields.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      let rows = fields.map(f => `
+        <tr>
+          <td class="form-field-name">${f.name}</td>
+          <td><span class="form-field-type">${f.type}</span></td>
+          <td><span class="form-field-val">${f.validation}</span></td>
+          <td>${f.placeholder || '-'}</td>
+          <td>${f.options && f.options.length ? f.options.map(o => `<span class="comp-arch-chip">${o}</span>`).join(' ') : '-'}</td>
+        </tr>
+      `).join('');
+
+      body.innerHTML = `
+        <table class="form-fields-table">
+          <thead>
+            <tr>
+              <th>Field Key</th>
+              <th>Control Type</th>
+              <th>Zod Validation Rules</th>
+              <th>Placeholder Spec</th>
+              <th>Options / Config</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows}
+          </tbody>
+        </table>
+      `;
+    }
+
+    // Section 7: Responsive Breakpoints
+    function renderResponsive(responsive) {
+      const sec = document.getElementById('fspecResponsive');
+      const body = document.getElementById('fspecResponsiveBody');
+      if (!responsive.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      body.innerHTML = responsive.map(r => `
+        <div class="responsive-card">
+          <div class="responsive-bp">\ud83d\udcf1 ${r.bp}</div>
+          <div class="responsive-layout-desc">${r.layout}</div>
+        </div>
+      `).join('');
+    }
+
+    // Section 8: Build Notes & Patterns
+    function renderBuildNotes(notes) {
+      const sec = document.getElementById('fspecBuildNotes');
+      const body = document.getElementById('fspecBuildNotesBody');
+      if (!notes.length) { sec.style.display = 'none'; return; }
+      sec.style.display = 'block';
+
+      body.innerHTML = notes.map(n => `
+        <div class="build-note-item">
+          <span class="build-note-icon">\u2714\ufe0f</span>
+          <span>${n}</span>
+        </div>
+      `).join('');
+    }
+
+  }
+})();
